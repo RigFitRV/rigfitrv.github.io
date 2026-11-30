@@ -1,17 +1,11 @@
-# 1. Force single-hop HTTPS + non-www
-http://rigfitrv.com/* https://rigfitrv.com/:splat 301!
-http://www.rigfitrv.com/* https://rigfitrv.com/:splat 301!
-https://www.rigfitrv.com/* https://rigfitrv.com/:splat 301!
+# 1. Legacy state page
+/state.html /states/ 301
 
-# 2. Legacy state query URLs (/state.html?st=NJ -> /states/nj/)
-/state.html st=:state /states/:state/ 301!
-/state.html /states/ 301!
+# 2. Specific legacy NJ campground URLs
+/c/parvin-state-park.html /c/parvin-state-park/ 301
+/c/wharton-state-forest.html /c/wharton-state-forest/ 301
+/c/wading-pines-camping-resort.html /c/wading-pines-campground/ 301
 
-# 3. Specific legacy NJ campground URLs
-/c/parvin-state-park.html /c/parvin-state-park/ 301!
-/c/wharton-state-forest.html /c/wharton-state-forest/ 301!
-/c/wading-pines-camping-resort.html /c/wading-pines-campground/ 301!
-
-# 4. Catch-all 301 redirects for all legacy .html campground & guide URLs
-/c/:slug.html /c/:slug/ 301!
-/g/:slug.html /g/:slug/ 301!
+# 3. Catch-all 301 redirects for all legacy .html campground & guide URLs
+/c/:slug.html /c/:slug/ 301
+/g/:slug.html /g/:slug/ 301
