@@ -82,8 +82,22 @@ permalink: /widget-generator.html
         <textarea id="code-snippet-box" readonly placeholder="Select a campground above to generate your HTML embed code..." style="width: 100%; box-sizing: border-box; height: 155px; font-family: monospace; font-size: 0.85rem; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #f1f5f9; color: #0f172a; resize: vertical;"></textarea>
       </div>
 
-      <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 1rem; font-size: 0.9rem; color: #1e40af; line-height: 1.45;">
+      <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 1rem; font-size: 0.9rem; color: #1e40af; line-height: 1.45; margin-bottom: 1.5rem;">
         <strong>How it works:</strong> Paste this HTML snippet anywhere on your campground website. Owner-Verified campgrounds automatically display the official Owner-Verified Rig-Fit seal and link directly to your full guide on RigFitRV.
+      </div>
+
+      <!-- Partner Program Expansion Callout -->
+      <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; border-radius: 8px; padding: 1.35rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
+        <div style="flex: 1; min-width: 240px;">
+          <span style="font-size: 0.75rem; font-weight: bold; color: #15803d; text-transform: uppercase; letter-spacing: 0.04em;">Single Parks &amp; Multi-Property Portfolios</span>
+          <h3 style="margin: 0.25rem 0 0.4rem 0; font-size: 1.1rem; color: #0f172a;">Want Featured Regional Placement &amp; Direct Booking Traffic?</h3>
+          <p style="margin: 0; font-size: 0.9rem; color: #475569; line-height: 1.5;">
+            Embedding our scorecard widget qualifies your park for <strong>Tier 1 Verified Partner</strong> status automatically. Explore our 3-tier operator network for zero-commission direct links, affiliate perks, and #1 regional guide placement.
+          </p>
+        </div>
+        <a href="/partners/" style="background: #0f172a; color: #ffffff; font-weight: bold; font-size: 0.9rem; padding: 0.7rem 1.2rem; border-radius: 6px; text-decoration: none; white-space: nowrap;">
+          Explore Partner Tiers &rarr;
+        </a>
       </div>
 
     </div>
@@ -221,7 +235,7 @@ permalink: /widget-generator.html
       const maxLen = camp.maxRigLength || 'See Guide';
       const toad = camp.toadFriendliness || 'See Guide';
       const tree = camp.treeClearance || 'See Guide';
-      const guideUrl = `https://rigfitrv.com/c/${camp.id}.html`;
+      const guideUrl = `https://rigfitrv.com/c/${camp.id}/`;
       const badgeUrl = 'https://rigfitrv.com/images/owner-verified-badge.svg';
 
       // Theme tokens: Owner-Verified (emerald seal + green accent) vs Standard (RigFit blue)
@@ -313,3 +327,6 @@ permalink: /widget-generator.html
   </script>
 </body>
 </html>
+```[cite: 1]
+
+*(Remember to also add `<url><loc>[https://rigfitrv.com/partners/](https://rigfitrv.com/partners/)</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>` to `src/sitemap.njk` whenever you deploy `partners.njk`.)*
