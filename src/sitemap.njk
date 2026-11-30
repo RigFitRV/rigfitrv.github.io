@@ -9,24 +9,26 @@ eleventyExcludeFromCollections: true
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  {%- for st in campgrounds | uniqueStates %}
+  {%- for state in campgrounds | uniqueStates %}
   <url>
-    <loc>https://rigfitrv.com/states/{{ st | lower }}.html</loc>
+    <loc>https://rigfitrv.com/states/{{ state | lower }}/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   {%- endfor %}
   {%- for guide in guides %}
   <url>
-    <loc>https://rigfitrv.com/g/{{ guide.slug }}.html</loc>
+    <loc>https://rigfitrv.com/g/{{ guide.id }}/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   {%- endfor %}
   {%- for camp in campgrounds %}
   <url>
-    <loc>https://rigfitrv.com/c/{{ camp.id }}.html</loc>
-    <lastmod>{{ camp.addedDate }}</lastmod>
+    <loc>https://rigfitrv.com/c/{{ camp.id }}/</loc>
+    {%- if camp.updatedDate or camp.addedDate %}
+    <lastmod>{{ camp.updatedDate or camp.addedDate }}</lastmod>
+    {%- endif %}
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
