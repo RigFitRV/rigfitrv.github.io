@@ -1,5 +1,6 @@
 # 1. Legacy state page
 /state.html /states/ 301
+/states/:state.html /states/:state/ 301
 
 # 2. Specific legacy NJ campground URLs
 /c/parvin-state-park.html /c/parvin-state-park/ 301
