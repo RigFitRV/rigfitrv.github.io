@@ -1,5 +1,6 @@
 module.exports = function(eleventyConfig) {
-  // Pass static assets straight through to _site
+  // Pass static assets & Cloudflare _redirects straight through to _site
+  eleventyConfig.addPassthroughCopy("_redirects");
   eleventyConfig.addPassthroughCopy("style.css");
   eleventyConfig.addPassthroughCopy("favicon.ico");
   eleventyConfig.addPassthroughCopy("images");
