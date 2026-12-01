@@ -225,7 +225,7 @@ permalink: "guides.html"
               <span class="guide-region-badge">{{ guide.region }} ({{ guide.state }})</span>
               <h3>{{ guide.title }}</h3>
               <p>{{ guide.summary }}</p>
-              <a href="/g/{{ guide.slug }}.html" class="guide-card-btn">Read Regional Guide ({{ guide.featuredCampgroundIds.length }} Campgrounds) &rarr;</a>
+              <a href="/g/{{ guide.slug }}/" class="guide-card-btn">Read Regional Guide ({{ guide.featuredCampgroundIds.length }} Campgrounds) &rarr;</a>
             </div>
           </div>
           {% endif %}
@@ -244,7 +244,7 @@ permalink: "guides.html"
               <span class="guide-region-badge">{{ guide.region }}</span>
               <h3>{{ guide.title }}</h3>
               <p>{{ guide.summary }}</p>
-              <a href="/g/{{ guide.slug }}.html" class="guide-card-btn">Open Technical Guide &rarr;</a>
+              <a href="/g/{{ guide.slug }}/" class="guide-card-btn">Open Technical Guide &rarr;</a>
             </div>
           </div>
           {% endif %}
@@ -323,7 +323,7 @@ permalink: "guides.html"
               <div class="map-popup-info">
                 <h3>${g.title}</h3>
                 <p>${g.summary}</p>
-                <a href="/g/${g.slug}.html" class="btn">Explore Guide (${g.count} Parks) &rarr;</a>
+                <a href="/g/${g.slug}/" class="btn">Explore Guide (${g.count} Parks) &rarr;</a>
               </div>
             </div>
           `;
