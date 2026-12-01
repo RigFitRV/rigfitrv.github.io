@@ -1,5 +1,5 @@
 ---
-permalink: "search.html"
+permalink: "search/"
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -221,7 +221,7 @@ permalink: "search.html"
         <p class="search-count" id="search-status">Enter a campground name, city, state, or keyword below.</p>
       </div>
 
-      <form class="search-inline-form" id="search-form" action="/search.html" method="get">
+      <form class="search-inline-form" id="search-form" action="/search/" method="get">
         <input type="text" name="q" id="inline-search-input" placeholder="Search campgrounds, cities, states, or travel guides..." autocomplete="off">
         <button type="submit">Search</button>
       </form>
@@ -237,7 +237,7 @@ permalink: "search.html"
       <div class="search-cta-box">
         <h2>Have Ground-Truth Intelligence?</h2>
         <p>Don't see a campground listed or have tips on low clearance, toad unhooking, or big-rig sites?</p>
-        <a href="/submit.html" class="search-cta-btn">+ Submit a New Campground</a>
+        <a href="/submit/" class="search-cta-btn">+ Submit a New Campground</a>
       </div>
     </div>
   </div>
@@ -481,7 +481,7 @@ permalink: "search.html"
         formEl.addEventListener("submit", function(e) {
           e.preventDefault();
           const val = inputEl ? inputEl.value.trim() : "";
-          const newUrl = val ? `/search.html?q=${encodeURIComponent(val)}` : "/search.html";
+          const newUrl = val ? `/search/?q=${encodeURIComponent(val)}` : "/search/";
           window.history.replaceState({}, "", newUrl);
           runSearch(val);
         });
