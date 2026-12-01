@@ -9,7 +9,7 @@
     }
   },
   permalink: function(data) {
-    return `states/${String(data.stateCode).toLowerCase()}.html`;
+    return `states/${String(data.stateCode).toLowerCase()}/`;
   }
 }
 ---
@@ -264,7 +264,7 @@
         data-rig="{{ camp.scorecard.maxRigLength }}"
         data-owner="{{ camp.ownertype | lower }}"
         data-verified="{{ 'true' if camp.ownerVerified else 'false' }}">
-        <a href="/c/{{ camp.id }}.html" class="camp-grid-media">
+        <a href="/c/{{ camp.id }}/" class="camp-grid-media">
           <img class="camp-grid-thumb"
                src="{{ camp.image or '/images/' + camp.id + '.jpg' }}"
                alt="{{ camp.name }} in {{ camp.city }}, {{ camp.state }}"
@@ -280,7 +280,7 @@
           <h2>{{ camp.name }}</h2>
           <div class="camp-grid-meta">{{ camp.city }}, {{ camp.state }} &bull; {{ camp.ownertype }}</div>
           <p class="camp-grid-summary">{{ camp.summary }}</p>
-          <a href="/c/{{ camp.id }}.html" class="camp-grid-btn">View Rig-Fit Guide</a>
+          <a href="/c/{{ camp.id }}/" class="camp-grid-btn">View Rig-Fit Guide</a>
         </div>
       </article>
       {% endfor %}
@@ -299,7 +299,7 @@
     <div class="intel-banner">
       <h3>Have Ground-Truth Intelligence?</h3>
       <p>Don't see a campground listed or have tips on low clearance, toad unhooking, or big-rig sites?</p>
-      <a href="/submit.html" class="intel-btn">+ Submit a New Campground</a>
+      <a href="/submit/" class="intel-btn">+ Submit a New Campground</a>
     </div>
   </div>
 
