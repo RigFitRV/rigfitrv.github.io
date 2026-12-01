@@ -1,5 +1,57 @@
 [
   {
+  "id": "knoebels-campground",
+  "name": "Knoebels Campground",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-01",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "PA",
+  "city": "Elysburg",
+  "featured": true,
+  "lat": 40.876600,
+  "lng": -76.504812,
+  "image": "/images/knoebels-campground.jpg",
+  "mapImage": "/images/knoebels-campground-map.jpg",
+  "address": "391 Knoebels Blvd, Elysburg, PA 17824",
+  "gps": "40.8766° N, 76.5048° W",
+  "phone": "+1 (570) 672-9555",
+  "website": "https://www.knoebels.com/stay",
+  "summary": "Heavily wooded family campground directly adjacent to Knoebels Amusement Resort in Central Pennsylvania's Roaring Creek Valley. Best navigated via PA-487 South from I-80 to avoid steep mountain backroads, with tight tree-lined interior loops that reward careful site selection for Class A/C motorhomes and fifth-wheels.",
+  "scorecard": {
+    "maxRigLength": "Up to 45 ft (select full-hookup and wider perimeter sites; verify specific site pad dimensions when booking)",
+    "toadFriendliness": "Moderate (disconnect in main resort/campground check-in staging area before entering tight wooded loops)",
+    "treeClearance": "Low-to-Moderate (dense mature hardwood canopy throughout interior loops; watch low limbs on non-main lanes)",
+    "bestBigRigLoops": "Full-Hookup Section & Outer Perimeter Lanes (Sites near main campground road with wider swing radiuses)",
+    "bestSmallRigLoops": "Interior Wooded Water/Electric Loops & Creekside Sites (ideal for Class B, Class C under 30 ft, and pop-ups)"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "Approach from I-80 Exit 232 (Buckhorn) via PA-42 South to PA-487 South into Elysburg, turning onto Knoebels Blvd (SR 2019). Avoid GPS shortcuts over Bear Gap Road or steep township ridge roads from the south or east, which feature sharp switchbacks, narrow shoulders, and tight creek bridges.",
+    "recommendedGear": {
+      "gearKey": "garmin-rv-890",
+      "reason": "Custom RV routing keeps Class A/C motorhomes and fifth-wheels on PA-487 and off steep Central PA township mountain roads."
+    }
+  },
+  "toadStrategy": {
+    "text": "Pull into the Campground Registration / Main Resort Overflow Staging Area off Knoebels Blvd before entering the wooded campground loops. Interior roads are narrow, two-way lanes lined with mature trees and parked vehicles, leaving minimal room to unhook a tow dolly or flat-towed vehicle once inside.",
+    "recommendedGear": {
+      "gearKey": "rv-dash-cam-backup-camera",
+      "reason": "Essential for backing into wooded pads between mature hardwoods and monitoring rear clearance on narrow loop turns."
+    }
+  },
+  "content": {
+    "overview": "Classic, shady Central Pennsylvania campground offering direct walking access to Knoebels Amusement Resort, with a mix of full-hookup, water/electric, and tent/RV sites nestled under dense forest canopy. Because wooded pads can have uneven gravel or root crowns, bring extra leveling blocks and watch overhead branches when extending slide-outs and awnings.",
+    "recommendedGear": {
+      "gearKey": "heavy-duty-surge-protector",
+      "reason": "Protects sensitive RV electronics against voltage drops during peak summer air-conditioning demand across older wooded loops."
+    },
+    "loopC": "Full-hookup and wider-access sites along the primary campground lanes offer the easiest swing radiuses and 30/50-amp service for 30–45 ft motorhomes and fifth-wheels.",
+    "loopsAB": "Tighter, heavily shaded water/electric interior loops suited for Class C rigs up to ~30 ft, smaller travel trailers, and campers prioritizing proximity to the creek and park walkway."
+  }
+},
+  {
     "id": "virginias-beach-campground",
     "name": "Virginia's Beach Campground",
     "ownertype": "Private Campground",
