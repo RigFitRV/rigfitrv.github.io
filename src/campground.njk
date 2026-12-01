@@ -3,7 +3,7 @@ pagination:
   data: campgrounds
   size: 1
   alias: camp
-permalink: "c/{{ camp.id }}.html"
+permalink: "c/{{ camp.id }}/"
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -470,9 +470,9 @@ permalink: "c/{{ camp.id }}.html"
         <h3>🛠️ Verified Rig-Fit Utilities &amp; Systems Check</h3>
         <p>Before pulling onto regional highways or into tight back-in loops, verify your RV systems against local site infrastructure:</p>
         <div class="systems-pills">
-          <a href="/g/rv-towing-routing-logistics.html" class="sys-pill sys-pill-blue">✅ Towing &amp; Routing</a>
-          <a href="/g/rv-electrical-power-management.html" class="sys-pill sys-pill-amber">⚡ Power &amp; Surge</a>
-          <a href="/g/rv-water-plumbing-management.html" class="sys-pill sys-pill-teal">💧 Sewer &amp; Water</a>
+          <a href="/g/rv-towing-routing-logistics/" class="sys-pill sys-pill-blue">✅ Towing &amp; Routing</a>
+          <a href="/g/rv-electrical-power-management/" class="sys-pill sys-pill-amber">⚡ Power &amp; Surge</a>
+          <a href="/g/rv-water-plumbing-management/" class="sys-pill sys-pill-teal">💧 Sewer &amp; Water</a>
         </div>
       </div>
 
@@ -542,7 +542,7 @@ permalink: "c/{{ camp.id }}.html"
           <h3>📣 RVer Community Intelligence: Help Us Keep This Updated!</h3>
           <p>Recently stayed at {{ camp.name }}? Share updated branch clearances or approach route notes.</p>
         </div>
-        <a href="/submit.html?campground={{ camp.id }}" class="btn-primary-sm">+ Submit a Ground-Truth Update</a>
+        <a href="/submit/?campground={{ camp.id }}" class="btn-primary-sm">+ Submit a Ground-Truth Update</a>
       </div>
 
       {% set matchingGuides = guides | guidesForCamp(camp.id) %}
@@ -553,7 +553,7 @@ permalink: "c/{{ camp.id }}.html"
           <span>This campground is curated in our regional RV trip &amp; route guides:</span>
         </div>
         {% for guide in matchingGuides %}
-        <a href="/g/{{ guide.slug or guide.id }}.html" class="featured-hub-link">
+        <a href="/g/{{ guide.slug or guide.id }}/" class="featured-hub-link">
           <span>{{ guide.title }}</span>
           <span class="featured-hub-arrow">Explore Guide &rarr;</span>
         </a>
@@ -563,13 +563,13 @@ permalink: "c/{{ camp.id }}.html"
 
       <div class="owner-claim-box">
         {% if camp.ownerVerified %}
-        <a href="/widget-generator.html?id={{ camp.id }}" class="btn-purple-sm">Update Listing &amp; Get Badge</a>
+        <a href="/widget-generator/?id={{ camp.id }}" class="btn-purple-sm">Update Listing &amp; Get Badge</a>
         <div class="owner-claim-text">
           <h3>✔ Verified Owner Portal</h3>
           <p>Keep your seasonal road clearances, loop specs, and park manager tips fresh—or grab your embeddable RigFitRV Verified badge.</p>
         </div>
         {% else %}
-        <a href="/widget-generator.html?id={{ camp.id }}" class="btn-purple-sm">Claim &amp; Highlight Your Campground</a>
+        <a href="/widget-generator/?id={{ camp.id }}" class="btn-purple-sm">Claim &amp; Highlight Your Campground</a>
         <div class="owner-claim-text">
           <h3>🏢 Own or Manage This Campground?</h3>
           <p>Claim your official RigFitRV listing to verify site dimensions, update seasonal amenities, and highlight big-rig friendly loops.</p>
@@ -592,7 +592,7 @@ permalink: "c/{{ camp.id }}.html"
             <h3>{{ other.name }}</h3>
             <div class="nearby-card-meta">{{ other.city }}, {{ other.state }}</div>
             <div class="nearby-card-rig"><strong>Max Length:</strong> {{ other.scorecard.maxRigLength }}</div>
-            <a href="/c/{{ other.id }}.html" class="nearby-btn">View Rig-Fit Guide</a>
+            <a href="/c/{{ other.id }}/" class="nearby-btn">View Rig-Fit Guide</a>
           </div>
         </div>
         {% endfor %}
