@@ -1,5 +1,5 @@
 ---
-permalink: /submit.html
+permalink: /submit/
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -103,7 +103,7 @@ permalink: /submit.html
 
       <form id="rigfit-submit-form" class="submit-form" action="https://formspree.io/f/mjygepzn" method="POST">
         
-        <input type="hidden" name="_next" value="https://rigfitrv.com/thank-you.html">
+        <input type="hidden" name="_next" value="https://rigfitrv.com/thank-you/">
         <input type="hidden" name="_subject" value="New RigFitRV Intelligence Submission">
 
         <div class="form-group">
@@ -164,7 +164,7 @@ permalink: /submit.html
         });
 
         if (response.ok) {
-          window.location.href = '/thank-you.html';
+          window.location.href = '/thank-you/';
         } else {
           const data = await response.json().catch(() => ({}));
           errorBox.textContent = data.errors
