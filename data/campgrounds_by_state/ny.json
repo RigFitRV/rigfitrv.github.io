@@ -1,5 +1,57 @@
 [
   {
+  "id": "black-river-bay-campground",
+  "name": "Black River Bay Campground",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-07",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "NY",
+  "city": "Dexter",
+  "featured": true,
+  "lat": 44.001256,
+  "lng": -76.049123,
+  "image": "/images/black-river-bay-campground.jpg",
+  "mapImage": null,
+  "address": "16129 Foster Park Rd, Dexter, NY 13634",
+  "gps": "44.0013° N, 76.0491° W",
+  "phone": "+1 (315) 639-3735",
+  "website": "https://www.blackriverbaycamp.com/",
+  "summary": "Waterfront RV campground along the Black River and Black River Bay in Dexter, reached off I-81 Exit 157 via NY-12F West and Mallard Rd with dockage, boat launch, and full-hookup grass/gravel sites.",
+  "scorecard": {
+    "maxRigLength": "Up to 45+ ft (level grass/gravel pull-through and back-in sites)",
+    "toadFriendliness": "Moderate-to-High — rural approach via NY-12F West and Mallard Rd with staging room near the main office/store before entering waterfront rows",
+    "treeClearance": "Good on main entry drive and open bayfront rows; moderate mature shade trees along interior loops",
+    "bestBigRigLoops": "Main Entry Pull-Throughs (30/50-amp), Open Bayfront & Riverfront Sites",
+    "bestSmallRigLoops": "Interior Tree-Lined Water/Electric Sites"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "From I-81, take Exit 157 onto NY-12F West and continue approximately 6 miles, then turn right onto Mallard Rd to reach Foster Park Rd and the campground entrance. Avoid cutting through narrow residential village streets in downtown Dexter with long fifth-wheels or Class A coaches.",
+    "recommendedGear": {
+      "gearKey": "garmin-rv-890",
+      "reason": "Routes big rigs cleanly off I-81 via NY-12F West and Mallard Rd while avoiding tight village turns in Dexter."
+    }
+  },
+  "toadStrategy": {
+    "text": "Pull off Foster Park Rd into the main check-in area by the office/camp store and unhook your towed vehicle before maneuvering onto bayfront back-in pads or interior loops.",
+    "recommendedGear": {
+      "gearKey": "rv-dash-cam-backup-camera",
+      "reason": "Helpful when backing near shoreline bulkheads, boat trailers, and mature shade trees."
+    }
+  },
+  "content": {
+    "overview": "Open May through mid-October where the Black River meets Lake Ontario's Black River Bay, Black River Bay Campground offers 30/50-amp full-hookup and water/electric sites, transient dockage, boat launch, propane, laundry, and bathhouses. Pet-friendly with leash rules.",
+    "recommendedGear": {
+      "gearKey": "heavy-duty-surge-protector",
+      "reason": "Protects 30-amp and 50-amp pedestals against voltage drops on rural peninsula power lines."
+    },
+    "loopC": "Bayfront & Pull-Through Sites offer level 30/50-amp full-hookup grass and gravel pads with direct water views, easy boat-dock access, and generous slide-out spacing for larger rigs.",
+    "loopsAB": "Interior Shaded & Water/Electric Sites provide quiet, tree-shaded 30-amp full-hookup and water/electric pads set back from the waterfront, suited to travel trailers, Class C motorhomes, and fishing rigs."
+  }
+},
+  {
   "id": "merry-knoll-campground",
   "name": "Merry Knoll Campground",
   "ownertype": "Private Campground",
