@@ -1,5 +1,57 @@
 [
   {
+  "id": "hidden-harbor-campground-and-marina",
+  "name": "Hidden Harbor Campground and Marina",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-07",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "NY",
+  "city": "Three Mile Bay",
+  "featured": true,
+  "lat": 43.974132,
+  "lng": -76.274629,
+  "image": "/images/hidden-harbor-campground-and-marina.jpg",
+  "mapImage": "/images/hidden-harbor-campground-and-marina-map.jpg",
+  "address": "4813 Hidden Harbor Rd, Three Mile Bay, NY 13693",
+  "gps": "43.9741° N, 76.2746° W",
+  "phone": "+1 (315) 783-1201",
+  "website": "https://hiddenharborcamp.com/",
+  "summary": "Protected Point Peninsula marina and seasonal RV campground on eastern Lake Ontario near Three Mile Bay, reached via Hwy 57 South and Shore Rd with 41 full-hookup sites, boat launch, and sheltered dockage.",
+  "scorecard": {
+    "maxRigLength": "Up to 40+ ft (spacious level full-hookup seasonal pads across a 29-acre peninsula tract)",
+    "toadFriendliness": "Moderate — long rural peninsula drive along Hwy 57 South and Shore Rd; stage near the main harbor entrance before navigating interior gravel lanes",
+    "treeClearance": "Good — open peninsula meadow and shoreline clearing with minimal low canopy on main lanes",
+    "bestBigRigLoops": "Harbor-Side & Open Meadow Full-Hookup Rows",
+    "bestSmallRigLoops": "Interior Wooded-Edge Full-Hookup Sites"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "From NY-12E, take Hwy 57 South, stay left at the intersection with Hwy 6 to continue south on Hwy 57, then stay right at State Park Rd to remain on Hwy 57 South as it continues onto Shore Rd; turn right onto Hidden Harbor Rd. Point Peninsula roads are narrow two-lane rural stretches with soft shoulders and lake winds—keep speeds conservative and avoid unnumbered farm cut-throughs.",
+    "recommendedGear": {
+      "gearKey": "garmin-rv-890",
+      "reason": "Keeps large rigs on primary county routes onto Point Peninsula and prevents turns onto narrow cottage dead-ends."
+    }
+  },
+  "toadStrategy": {
+    "text": "Pull off Hidden Harbor Rd into the main marina/office staging area upon arrival and unhook your towed vehicle before backing onto peninsula pads or maneuvering near boat trailers.",
+    "recommendedGear": {
+      "gearKey": "rv-dash-cam-backup-camera",
+      "reason": "Essential when backing near marina bulkheads, parked boats, and shoreline boundaries."
+    }
+  },
+  "content": {
+    "overview": "Situated on a 29-acre tract on Point Peninsula overlooking eastern Lake Ontario and Chaumont Bay, Hidden Harbor Campground and Marina offers 41 spacious full-hookup seasonal RV sites, a protected harbor with launch ramp, floating and bulkhead boat slips (up to 30 ft), and charter fishing access. Pet-friendly with leash rules.",
+    "recommendedGear": {
+      "gearKey": "heavy-duty-surge-protector",
+      "reason": "Protects RV electrical systems on exposed Lake Ontario peninsula feeder lines."
+    },
+    "loopC": "Harbor & Lake-Side Full-Hookup Rows provide wide, level full-hookup sites closest to the protected marina basin and launch ramp, offering easy access for seasonal coaches and tow vehicles with boats.",
+    "loopsAB": "Interior Meadow & Wooded-Edge Sites offer quiet, spacious full-hookup pads set back on the 29-acre tract with wind shelter off open Lake Ontario and room for decks and storage sheds."
+  }
+},
+  {
   "id": "black-river-bay-campground",
   "name": "Black River Bay Campground",
   "ownertype": "Private Campground",
