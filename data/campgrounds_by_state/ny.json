@@ -1,5 +1,57 @@
 [
   {
+  "id": "1000-islands-campground",
+  "name": "1000 Islands Campground",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-07",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "NY",
+  "city": "Alexandria Bay",
+  "featured": true,
+  "lat": 44.276849,
+  "lng": -75.997237,
+  "image": "/images/1000-islands-campground.jpg",
+  "mapImage": "/images/1000-islands-campground-map.jpg",
+  "address": "42099 NY-12, Alexandria Bay, NY 13607",
+  "gps": "44.2768° N, 75.9972° W",
+  "phone": "+1 (315) 686-2600",
+  "website": "https://www.1000islandscampground.com/",
+  "summary": "Family-owned Thousand Islands RV campground situated directly on NY-12 between Clayton and Alexandria Bay, featuring open level full-hookup pull-through and back-in sites minutes from I-81 Exit 50S and St. Lawrence River boat launches.",
+  "scorecard": {
+    "maxRigLength": "Up to 45 ft (open level grass/gravel pull-through and back-in full-hookup pads)",
+    "toadFriendliness": "High — wide direct entrance off NY-12 with easy check-in lane staging and pull-through access",
+    "treeClearance": "Good — open meadow layout with scattered shade trees and clear overhead lines on main drives",
+    "bestBigRigLoops": "Main Center Pull-Through Row (50-amp FHU), Perimeter Open Back-Ins",
+    "bestSmallRigLoops": "Wooded Edge Water/Electric Sites"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "Take I-81 North to Exit 50S (NY-12 South toward Clayton / Alexandria Bay) and continue southwest along NY-12 for approximately 3.2 miles to the campground entrance on the inland side. NY-12 is a wide, straight two-lane state highway with generous shoulders and zero low bridges between I-81 and Clayton.",
+    "recommendedGear": {
+      "gearKey": "garmin-rv-890",
+      "reason": "Keeps big rigs on NY-12 from I-81 Exit 50S and prevents shortcuts onto narrow county roads toward Omar or Plessis."
+    }
+  },
+  "toadStrategy": {
+    "text": "Pull off NY-12 directly into the main registration driveway; if assigned a center pull-through site, drive straight onto your pad before unhooking, or unhook in the wide entrance staging lane prior to backing into perimeter rows.",
+    "recommendedGear": {
+      "gearKey": "rv-dash-cam-backup-camera",
+      "reason": "Helpful when lining up back-in sites and unhooking near the NY-12 front row."
+    }
+  },
+  "content": {
+    "overview": "Open mid-May through mid-October between Clayton and Alexandria Bay, 1000 Islands Campground offers 50/30-amp full-hookup and water/electric sites, a heated outdoor swimming pool, playground, camp store, laundry, and modern bathhouses. Pet-friendly with leash rules and open walking areas.",
+    "recommendedGear": {
+      "gearKey": "heavy-duty-surge-protector",
+      "reason": "Protects 50-amp and 30-amp RV electrical systems during peak summer river-corridor A/C loads."
+    },
+    "loopC": "Center Full-Hookup Pull-Throughs provide extra-long, level gravel/grass pull-through sites with 50-amp electric, water, and sewer hookups built to handle 40–45 ft Class A motorhomes and fifth-wheels with towed vehicles.",
+    "loopsAB": "Perimeter Back-Ins & Wooded Edge Sites offer a mix of 30/50-amp full-hookup and water/electric back-in pads with additional shade along the tree line and quieter spacing away from NY-12."
+  }
+},
+  {
   "id": "association-island-rv-resort",
   "name": "Association Island RV Resort",
   "ownertype": "Private Campground",
