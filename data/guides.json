@@ -1,5 +1,34 @@
 [
   {
+  "id": "northwest-nj-skylands-camping",
+  "slug": "northwest-nj-skylands",
+  "eyebrow": "Regional RV Travel Guide • Northwest New Jersey & Skylands",
+  "title": "Northwest NJ & Skylands RV Navigation & Camping Guide",
+  "subtitle": "Big-Rig Routing, Kittatinny Ridge Clearances & Sussex County Campground Guide",
+  "lead": "Navigate the Kittatinny Valley, Delaware Water Gap approaches, and Sussex County's premier wooded RV resorts with verified big-rig clearances and highway routing.",
+  "region": "Northwest NJ & Skylands",
+  "state": "NJ",
+  "lat": 41.0534,
+  "lng": -74.7527,
+  "image": "/images/northwest-nj-skylands-guide.jpg",
+  "summary": "Expert RV camping guide for Northwest New Jersey and the Skylands region. Verified I-80 and Route 206 big-rig routing, steep-grade warnings, and Sussex County campground reviews.",
+  "featuredCampgroundIds": [
+    "the-great-divide-campground",
+    "triple-brook-camping-resort",
+    "panther-lake-camping-resort",
+    "harmony-ridge-campground"
+  ],
+  "introHtml": "<h2>🌲 Why Northwest NJ &amp; Skylands is an Elite RV Destination</h2><p>Tucked into Sussex and Warren Counties along the Kittatinny Ridge and the New Jersey side of the Delaware Water Gap, the Skylands region feels worlds away from the I-95 corridor while remaining under two hours from Philadelphia and New York City. RVers get direct access to High Point State Park, Stokes State Forest, the Appalachian Trail, and the Paulinskill Valley Rail Trail alongside well-equipped family resorts.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>While Interstate 80 provides a wide, multi-lane backbone across northern New Jersey, reaching Sussex County campgrounds requires transitioning onto two-lane state and county roads with rolling grades, sharp lake-basin turns, and dense summer tree canopies.</p><h3>Key Highway Approaches</h3><ul><li><strong>I-80 West / East to Route 206 North (Exits 25 &amp; 34B):</strong> The primary big-rig artery into Newton, Branchville, and Stokes State Forest. Route 206 features generous lane widths and modern intersection turn radii, though traffic bottlenecks through Newton's town square during Friday afternoon arrivals.</li><li><strong>I-80 Exit 19 (Allamuchy / Route 517 North):</strong> Best direct approach for Panther Lake and Tranquility-area resorts. Expect steady climbing grades north of the interchange with well-marked passing zones.</li><li><strong>I-80 Exit 12 (Hope / Blairstown — County Route 521):</strong> Standard gateway for TripleBrook and Delaware Water Gap-adjacent parks. Stay strictly on CR-521 through Hope rather than taking back-road shortcuts around Jenny Jump State Forest.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Avoid GPS shortcuts onto unnumbered Sussex County township roads (such as local routes cutting between Route 94 and Route 206), where narrow stone bridge abutments, 10%+ grades, and low-hanging oak limbs frequently trap Class A motorhomes and tall fifth-wheels.</blockquote>",
+  "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Most major private resorts in Sussex County offer 50-amp full-hookup loops, though heavily wooded legacy sections often run on 30-amp service where afternoon summer A/C demand can trigger voltage sags.</li><li><strong>Water Pressure &amp; Filtration:</strong> Skylands campgrounds rely predominantly on deep limestone well systems. Static pressure typically sits between 45–60 PSI, with moderately hard mineral content—bring a sediment pre-filter and inline carbon filter.</li><li><strong>Cellular Coverage:</strong> Verizon and AT&amp;T maintain reliable 5G/LTE coverage along the Route 206 and Route 94 corridors, while T-Mobile signals drop sharply inside wooded valleys near Stokes State Forest and Wallkill River lowlands.</li></ul>",
+  "recommendedGearKeys": [
+    "garmin-rv-890",
+    "heavy-duty-surge-protector"
+  ],
+  "gearNote": "Essential height-aware GPS routing for Sussex County backroads and EMS voltage protection for 30-amp wooded loops.",
+  "updatePrompt": "Encountered a new low-hanging branch, Route 206 construction detours, or updated site layouts in the Northwest NJ & Skylands area?",
+  "publishedDate": "2026-12-07"
+},
+  {
   "id": "berkshires-camping",
   "slug": "berkshires",
   "eyebrow": "Regional RV Travel Guide • The Berkshires, MA",
