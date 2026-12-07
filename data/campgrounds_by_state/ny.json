@@ -1,5 +1,57 @@
 [
   {
+  "id": "merry-knoll-campground",
+  "name": "Merry Knoll Campground",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-07",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "NY",
+  "city": "Clayton",
+  "featured": true,
+  "lat": 44.22028,
+  "lng": -76.12776,
+  "image": "/images/merry-knoll-campground.jpg",
+  "mapImage": null,
+  "address": "38115 NY-12E, Clayton, NY 13624",
+  "gps": "44.2203° N, 76.1278° W",
+  "phone": "+1 (315) 686-3055",
+  "website": "https://www.merryknollcampground.com/",
+  "summary": "St. Lawrence River main-channel campground roughly 2 miles west of downtown Clayton along NY-12E, offering river-view full-hookup and shaded RV sites with direct shipping-channel views.",
+  "scorecard": {
+    "maxRigLength": "Up to 40+ ft (big-rig friendly river-view and interior full-hookup sites)",
+    "toadFriendliness": "Moderate-to-High — direct entrance off NY-12E with staging space near the main office before entering terraced river-view rows",
+    "treeClearance": "Good on main entry drive and open riverfront terrace; moderate hardwood shade on wooded back-in loops",
+    "bestBigRigLoops": "River-View Full-Hookup Terrace Sites, Upper Open Full-Hookup Rows",
+    "bestSmallRigLoops": "Shaded Interior Water/Electric & Back-In Sites"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "From I-81, take Exit 47 (NY-12 North toward Clayton) or Exit 50S (NY-12 South into Clayton), then transition onto NY-12E West (toward Cape Vincent) through downtown Clayton for approximately 2 miles to the campground entrance on the river side. Watch carefully for tight downtown Clayton street corners and seasonal pedestrian traffic when turning from NY-12 onto NY-12E.",
+    "recommendedGear": {
+      "gearKey": "garmin-rv-890",
+      "reason": "Guides big rigs cleanly through the NY-12 / NY-12E junction in Clayton without cutting onto narrow residential river streets."
+    }
+  },
+  "toadStrategy": {
+    "text": "Pull off NY-12E into the registration check-in lane by the main office and unhook your towed vehicle before backing onto tiered river-view pads or navigating shaded interior loops.",
+    "recommendedGear": {
+      "gearKey": "rv-dash-cam-backup-camera",
+      "reason": "Essential when backing onto terraced river-view sites while watching overhead branches and terrace edges."
+    }
+  },
+  "content": {
+    "overview": "Open May 1 through mid-October on the main shipping channel of the St. Lawrence River near Clayton, Merry Knoll Campground features 50/30-amp full-hookup sites, a swimming pool, fishing pier, sundeck overlooking passing ocean vessels, boat rentals, laundry, and bathhouses. Pet-friendly with leash rules.",
+    "recommendedGear": {
+      "gearKey": "tri-lynx-blocks",
+      "reason": "Useful for fine-tuning side-to-side leveling on terraced St. Lawrence River bluff sites."
+    },
+    "loopC": "River-View Full-Hookup Terrace sites provide elevated full-hookup 50/30-amp pads overlooking the St. Lawrence River main channel with open slide-out clearance and direct views of freighters passing Clayton.",
+    "loopsAB": "Shaded Interior & Water/Electric Loops offer tree-lined 30/50-amp full-hookup and water/electric sites tucked closer to the pool, game room, and laundry facilities with extra wind shelter off the river."
+  }
+},
+  {
   "id": "1000-islands-campground",
   "name": "1000 Islands Campground",
   "ownertype": "Private Campground",
