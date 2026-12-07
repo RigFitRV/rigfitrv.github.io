@@ -1,5 +1,57 @@
 [
   {
+  "id": "association-island-rv-resort",
+  "name": "Association Island RV Resort",
+  "ownertype": "RV Resort",
+  "addedDate": "2026-12-07",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "NY",
+  "city": "Henderson",
+  "featured": true,
+  "lat": 43.892585,
+  "lng": -76.217054,
+  "image": "/images/association-island-rv-resort.jpg",
+  "mapImage": "/images/association-island-rv-resort-map.jpg",
+  "address": "15530 Snowshoe Rd, Henderson, NY 13650",
+  "gps": "43.8926° N, 76.2171° W",
+  "phone": "+1 (315) 938-5000",
+  "website": "https://www.sunoutdoors.com/new-york/sun-outdoors-association-island",
+  "summary": "Private Lake Ontario island RV resort near Henderson Harbor accessed via Military Rd and Snowshoe Rd across a dedicated causeway, offering ~295 full-hookup waterfront and interior sites for big rigs.",
+  "scorecard": {
+    "maxRigLength": "Up to 45 ft (open level lakefront and interior grass/gravel full-hookup sites)",
+    "toadFriendliness": "Moderate-to-High — spacious check-in lot just past the causeway, though the narrow entrance causeway requires single-file attention",
+    "treeClearance": "Good — predominantly open island peninsula with minimal overhead tree canopy on main drives",
+    "bestBigRigLoops": "Lakefront Perimeter Sites (West & North Shore), Central Pull-Throughs",
+    "bestSmallRigLoops": "Harbor-Side Back-Ins & Interior Creekside Sites"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "From I-81, take Exit 41 (Adams / NY-178 West) and follow NY-178 West to NY-3 North toward Henderson Harbor. From NY-3, turn right onto Military Rd, then turn right onto Snowshoe Rd directly to the island causeway entrance. Avoid narrow lakeside cottage lanes in Henderson Harbor and watch for oncoming traffic before entering the single-lane causeway bridge onto the island.",
+    "recommendedGear": {
+      "gearKey": "garmin-rv-890",
+      "reason": "Keeps rigs on primary state and county routes (NY-178, NY-3, Military Rd) and avoids narrow Henderson Harbor cottage roads."
+    }
+  },
+  "toadStrategy": {
+    "text": "Cross the causeway slowly and pull straight into the main registration parking area by the marina/clubhouse to check in and unhook your towed vehicle before navigating narrow perimeter turns to your lakefront pad.",
+    "recommendedGear": {
+      "gearKey": "rv-dash-cam-backup-camera",
+      "reason": "Essential when backing long motorhomes or fifth-wheels onto waterfront pads along the rocky Lake Ontario shoreline."
+    }
+  },
+  "content": {
+    "overview": "Situated on a 65-acre private island in Lake Ontario's Henderson Bay, Sun Outdoors Association Island features 50/30-amp full-hookup sites, a protected marina with boat launch and slips, heated swimming pool, general store, laundry, and bathhouses. Pet-friendly with leash rules and designated pet areas.",
+    "recommendedGear": {
+      "gearKey": "heavy-duty-surge-protector",
+      "reason": "Protects 50-amp and 30-amp electrical systems from voltage fluctuations on exposed island feeder lines."
+    },
+    "loopC": "Lakefront Perimeter & Central Pull-Through Sites offer open, level waterfront back-in pads and central pull-throughs with 50-amp full hookups, unobstructed Lake Ontario sunset views, and room for 40–45 ft coaches with slide-outs.",
+    "loopsAB": "Interior & Harbor-Side Sites provide full-hookup 30/50-amp grass and gravel pads closer to the marina basin, pool, and camp store with sheltered wind protection off the open lake."
+  }
+},
+  {
   "id": "swan-bay-resort",
   "name": "Swan Bay Resort",
   "ownertype": "RV Resort",
