@@ -1,5 +1,57 @@
 [
   {
+  "id": "wellesley-island-state-park",
+  "name": "Wellesley Island State Park",
+  "ownertype": "State Park",
+  "addedDate": "2026-12-07",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "NY",
+  "city": "Fineview",
+  "featured": true,
+  "lat": 44.317267,
+  "lng": -76.021350,
+  "image": "/images/wellesley-island-state-park.jpg",
+  "mapImage": "/images/wellesley-island-state-park-map.jpg",
+  "address": "44927 Cross Island Rd, Fineview, NY 13640",
+  "gps": "44.3173° N, 76.0214° W",
+  "phone": "+1 (315) 482-2722",
+  "website": "https://parks.ny.gov/parks/wellesleyisland",
+  "summary": "Large St. Lawrence River island state park accessible directly off I-81 via the Thousand Islands International Bridge, offering 432 total campsites including 56 paved full-hookup pads and spacious electric loops for big rigs.",
+  "scorecard": {
+    "maxRigLength": "Up to 40 ft (paved pads in Fox, Coyote, and Heron loops; Deer loop capped around 20 ft)",
+    "toadFriendliness": "High — wide paved loop roads with pull-off space near the check-in office and marina parking area",
+    "treeClearance": "Good on main paved boulevards and Fox/Coyote loops; tighter mixed-hardwood canopy in older wooded sections (Acorn, Blue Jay, Deer)",
+    "bestBigRigLoops": "Fox Loop (only loop with full water/sewer/30A hookups), Coyote Loop, Heron Loop",
+    "bestSmallRigLoops": "Deer Loop, Acorn Loop, Blue Jay Loop"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "Follow I-81 North straight onto Wellesley Island across the Thousand Islands International Bridge (toll plaza on approach; 13'6\"+ commercial/RV clearances), then immediately take Exit 51 onto County Route 191 / Cross Island Rd directly into the park entrance. Avoid unnumbered island backroads around Fineview and Thousand Island Park where narrow lanes and low cottage overhangs restrict tall rigs.",
+    "recommendedGear": {
+      "gearKey": "garmin-rv-890",
+      "reason": "Custom rig-height and bridge-clearance routing for I-81 Thousand Islands crossings and narrow island roads."
+    }
+  },
+  "toadStrategy": {
+    "text": "Pull past the main registration booths into the wide staging shoulder near the park office or overflow marina lot before entering your loop to unhook your towed vehicle—especially important if backing into wooded sites in Acorn or Blue Jay loops.",
+    "recommendedGear": {
+      "gearKey": "rv-dash-cam-backup-camera",
+      "reason": "Clear rear visibility when maneuvering tight wooded back-in pads and lining up hitch connections."
+    }
+  },
+  "content": {
+    "overview": "Operating mid-May through mid-October on the St. Lawrence River, Wellesley Island State Park features 432 campsites alongside a 150-slip full-service marina, swimming beach, 9-hole golf course, and Minna Anthony Common Nature Center. Pet-friendly (up to 2 pets on a 6-ft leash with rabies certificate; prohibited on beaches and inside Eel Bay cottages).",
+    "recommendedGear": {
+      "gearKey": "heavy-duty-surge-protector",
+      "reason": "Protects RV electronics on 30-amp and 50-amp state park pedestals during peak summer riverfront demand."
+    },
+    "loopC": "Fox Loop contains the park's only 56 full-hookup (30-amp electric, water, sewer) asphalt sites. Because Fox Loop does not have an internal bathhouse, it is restricted to self-contained RVs and books out fastest for Class A and fifth-wheel travelers.",
+    "loopsAB": "Coyote and Heron loops provide spacious 30/50-amp electric-only paved sites ideal for larger rigs (fill your fresh water tank at the park fill station prior to setup), while Acorn, Blue Jay, and Deer loops offer shaded 20/30-amp electric and non-electric wooded sites suited to smaller trailers and campers."
+  }
+},
+  {
   "id": "lake-george-riverview-campground",
   "name": "Lake George Riverview Campground",
   "ownertype": "Private Campground",
