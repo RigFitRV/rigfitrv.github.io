@@ -1,5 +1,57 @@
 [
   {
+  "id": "back-bay-campground",
+  "name": "Back Bay Campground",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-07",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "NY",
+  "city": "Hammond",
+  "featured": true,
+  "lat": 44.4104,
+  "lng": -75.6567,
+  "image": "/images/back-bay-campground.jpg",
+  "mapImage": null,
+  "address": "302 Chapman Point Rd, Hammond, NY 13646",
+  "gps": "44.4104° N, 75.6567° W",
+  "phone": "+1 (315) 888-5795",
+  "website": "https://backbaycampground.com/",
+  "summary": "Waterfront RV campground and cottage resort tucked onto the southern end of Black Lake in Hammond, reached via I-81 Exit 49, NY-411, NY-37, and ~1.75 miles of gravel road along Chapman Point Rd with 30/50-amp full-hookup pull-through and back-in sites.",
+  "scorecard": {
+    "maxRigLength": "Up to 40+ ft (level gravel/grass full-hookup pull-through and back-in sites)",
+    "toadFriendliness": "Moderate — final ~1.75 miles into the resort is a rural gravel road (Chapman Point Rd); stage near the main office/store upon arrival before maneuvering into lakeside rows",
+    "treeClearance": "Good on main entry lane and open lakeside meadow rows; moderate mixed-hardwood canopy along wooded back-in sites",
+    "bestBigRigLoops": "Main Meadow Pull-Throughs (30/50-amp FHU), Open Bay-View Full-Hookup Row",
+    "bestSmallRigLoops": "Wooded Lakeside & Creekside Back-In Sites"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "Take I-81 North to Exit 49 (NY-411 East), turn right onto NY-411 for 3 miles to NY-37, then turn left onto NY-37 North and follow for approximately 17.5 miles to County Route 3 (Rossie Rd); turn right onto County Route 3 for 3.25 miles, then take the second left onto Chapman Point Rd (approximately 1.5–1.75 miles of gravel road directly to the campground entrance on Black Lake). Keep speeds low on the final gravel stretch and avoid unnumbered seasonal camp lanes around Black Lake.",
+    "recommendedGear": {
+      "gearKey": "garmin-rv-890",
+      "reason": "Keeps big rigs on NY-411, NY-37, and County Route 3 while avoiding narrow lakeside camp tracks around Black Lake."
+    }
+  },
+  "toadStrategy": {
+    "text": "Pull off Chapman Point Rd into the wide main registration/store staging area upon arrival and unhook your towed vehicle before backing onto bayfront sites or navigating near parked boat trailers.",
+    "recommendedGear": {
+      "gearKey": "rv-dash-cam-backup-camera",
+      "reason": "Helpful when backing near shoreline bulkheads, boat trailers, and gravel pad edges."
+    }
+  },
+  "content": {
+    "overview": "Situated on the southern end of Black Lake just east of the Thousand Islands corridor, Back Bay Campground & Cottages offers 30/50-amp full-hookup pull-through and back-in RV sites, free boat launching for registered guests, pontoon and fishing boat rentals, seasonal heated pool, playground, and bathhouses. Pet-friendly with leash rules.",
+    "recommendedGear": {
+      "gearKey": "tri-lynx-blocks",
+      "reason": "Useful for leveling coaches and trailers on lakeside gravel and grass pads."
+    },
+    "loopC": "Pull-Through & Bay-View Full-Hookup Sites provide level 30/50-amp full-hookup gravel/grass pull-through and bay-view pads with easy access to the boat launch, marina docks, and heated pool.",
+    "loopsAB": "Wooded & Interior Back-In Sites offer shaded 30/50-amp full-hookup and water/electric pads set back from the shoreline with wind protection and quiet spacing."
+  }
+},
+  {
   "id": "hidden-harbor-campground-and-marina",
   "name": "Hidden Harbor Campground and Marina",
   "ownertype": "Private Campground",
