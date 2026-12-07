@@ -1,5 +1,57 @@
 [
   {
+  "id": "swan-bay-resort",
+  "name": "Swan Bay Resort",
+  "ownertype": "RV Resort",
+  "addedDate": "2026-12-07",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "NY",
+  "city": "Alexandria Bay",
+  "featured": true,
+  "lat": 44.298832,
+  "lng": -75.963644,
+  "image": "/images/swan-bay-resort.jpg",
+  "mapImage": "/images/swan-bay-resort-map.jpg",
+  "address": "43615 NY-12, Alexandria Bay, NY 13607",
+  "gps": "44.2988° N, 75.9636° W",
+  "phone": "+1 (315) 482-7926",
+  "website": "https://www.swanbayresort.com/",
+  "summary": "Upscale St. Lawrence River waterfront RV resort right off I-81 Exit 50S on NY-12 in Alexandria Bay, featuring wide paved full-hookup pull-through and riverfront back-in sites built specifically for large Class A motorhomes and fifth-wheels.",
+  "scorecard": {
+    "maxRigLength": "Up to 45+ ft (spacious paved pull-through and riverfront pads designed for big rigs)",
+    "toadFriendliness": "High — wide paved interior avenues, generous site aprons, and easy check-in lane staging off NY-12",
+    "treeClearance": "Excellent — open resort layout with minimal overhead canopy obstructions on main drives and pad approaches",
+    "bestBigRigLoops": "Riverfront Waterfront Row (Sites 1–20), Upper Marina & Resort Pull-Throughs",
+    "bestSmallRigLoops": "Interior Back-In & Patio Sites (all loops accommodate both big and mid-size rigs)"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "Take I-81 North to Exit 50S (NY-12 South toward Clayton / Alexandria Bay), then travel approximately 0.5 miles south on NY-12 to the wide resort entrance on the river side. NY-12 is a wide two-lane state highway with generous shoulders and zero low-clearance bridges on the approach from I-81.",
+    "recommendedGear": {
+      "gearKey": "garmin-rv-890",
+      "reason": "Verifies I-81 Exit 50S interchange routing and flags low-clearance village streets in downtown Alexandria Bay."
+    }
+  },
+  "toadStrategy": {
+    "text": "Pull straight into the wide check-in staging lane off NY-12; if assigned a long pull-through pad, you can drive directly onto your site before unhooking, or unhook in the check-in lane prior to backing into a riverfront pad.",
+    "recommendedGear": {
+      "gearKey": "rv-dash-cam-backup-camera",
+      "reason": "Helpful when backing large rigs onto riverfront pads near seawall edges."
+    }
+  },
+  "content": {
+    "overview": "Located directly on the St. Lawrence River minutes from Boldt Castle and downtown Alexandria Bay, Swan Bay Resort offers 50/30-amp full-hookup paved sites, transient boat slips, a heated pool and hot tub, tiki bar, laundry facilities, and modern bathhouses. Pet-friendly with designated dog-walking areas.",
+    "recommendedGear": {
+      "gearKey": "heavy-duty-surge-protector",
+      "reason": "Safeguards 50-amp coaches during peak summer waterfront air-conditioning loads."
+    },
+    "loopC": "Riverfront Waterfront Row (Sites 1–20) and Marina Sites offer prime concrete/paved back-in and pull-through pads facing the St. Lawrence River with full 50-amp, water, and sewer hookups, ideal for 40–45 ft Class A coaches and luxury fifth-wheels.",
+    "loopsAB": "Upper Resort Pull-Throughs and Interior Patio Sites provide full-hookup 50-amp paved pads with easy pull-through entry, concrete patios, and quick access to the pool, clubhouse, and laundry facilities."
+  }
+},
+  {
   "id": "wellesley-island-state-park",
   "name": "Wellesley Island State Park",
   "ownertype": "State Park",
