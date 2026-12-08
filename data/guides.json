@@ -1,5 +1,39 @@
 [
   {
+  "id": "thousand-islands-eastern-lake-ontario-camping",
+  "slug": "thousand-islands-eastern-lake-ontario",
+  "eyebrow": "Regional RV Travel Guide • Thousand Islands & Eastern Lake Ontario",
+  "title": "Thousand Islands & Eastern Lake Ontario RV Navigation & Camping Guide",
+  "subtitle": "I-81 St. Lawrence River Crossings, Peninsula Approaches & Big-Rig Campground Guide",
+  "lead": "Navigate the St. Lawrence River seaway, Wellesley Island, Black Lake, and eastern Lake Ontario peninsulas with verified big-rig highway routing and waterfront campground logistics.",
+  "region": "Thousand Islands & Eastern Lake Ontario",
+  "state": "NY",
+  "lat": 44.2768,
+  "lng": -75.9972,
+  "image": "/images/thousand-islands-eastern-lake-ontario-guide.jpg",
+  "summary": "Expert RV camping guide for New York's Thousand Islands, Black Lake, and Eastern Lake Ontario shoreline. Verified I-81 bridge clearances, peninsula road guidance, and 8 curated campground reviews.",
+  "featuredCampgroundIds": [
+    "wellesley-island-state-park",
+    "swan-bay-resort",
+    "1000-islands-campground",
+    "merry-knoll-campground",
+    "association-island-rv-resort",
+    "black-river-bay-campground",
+    "hidden-harbor-campground-and-marina",
+    "back-bay-campground"
+  ],
+  "introHtml": "<h2>🌊 Why the Thousand Islands &amp; Eastern Lake Ontario is an Elite RV Destination</h2><p>Stretching from Henderson Harbor and Black River Bay north along the St. Lawrence River shipping channel to Alexandria Bay and Black Lake, New York's Thousand Islands and Eastern Lake Ontario corridor pairs deep-water boating and trophy fishing with wide-open I-81 highway access. RVers can stage a 40-to-45-foot Class A coach or fifth-wheel within minutes of Boldt Castle boat tours, island state parks, and protected Lake Ontario marinas.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>Interstate 81 runs straight to the Canadian border at the Thousand Islands International Bridge, giving big rigs a clean multi-lane spine. Once you exit onto state routes and peninsula roads, narrow cottage lanes, single-lane island causeways, and soft shoreline shoulders require deliberate turn-by-turn routing.</p><h3>Key Highway Approaches</h3><ul><li><strong>I-81 Exits 50S &amp; 51 (Alexandria Bay, Clayton &amp; Wellesley Island):</strong> Exit 50S feeds directly onto wide two-lane NY-12 toward Swan Bay Resort, 1000 Islands Campground, and Clayton. Continuing north across the Thousand Islands International Bridge (toll plaza; 13'6&quot;+ commercial/RV clearance) puts you immediately at Exit 51 for Wellesley Island State Park.</li><li><strong>I-81 Exit 49 to NY-37 &amp; County Route 3 (Black Lake Corridor):</strong> The primary heavy-rig route north toward Hammond and Back Bay Campground—stay on state and county routes until the final graded gravel approach on Chapman Point Rd.</li><li><strong>I-81 Exits 41 &amp; 157 to NY-3, NY-12F &amp; NY-12E (Eastern Lake Ontario Peninsulas):</strong> Use NY-178 West to NY-3 North and Military Rd for Association Island's single-lane causeway, NY-12F West to Mallard Rd for Black River Bay, and NY-12E to Hwy 57 South / Shore Rd for Point Peninsula.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Avoid cutting through downtown Clayton (NY-12 to NY-12E) or village residential streets in Dexter and Alexandria Bay during peak midday summer ferry and tourist traffic—stage your arrival outside peak midday windows and unhook towed vehicles in main resort check-in lanes before entering peninsula or waterfront rows.</blockquote>",
+  "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Private St. Lawrence River resorts (such as Swan Bay and 1000 Islands Campground) offer modern 50-amp pedestals, while older peninsula parks and state park loops run predominantly on 30-amp service where afternoon summer A/C loads can cause voltage dips.</li><li><strong>Water Pressure &amp; Hookup Availability:</strong> Exposed island and peninsula campgrounds rely on municipal or deep-well systems averaging 45–60 PSI; note that Wellesley Island State Park only offers full hookups on Fox Loop (56 sites), so fill your fresh water tank at the park station before entering electric-only loops.</li><li><strong>Cellular Coverage:</strong> Verizon and AT&amp;T deliver solid 5G/LTE along the I-81, NY-12, and Alexandria Bay riverfront corridors, while signals weaken noticeably out on Point Peninsula, Association Island, and the southern end of Black Lake—carry a roof-mounted booster or Starlink if working remotely.</li></ul>",
+  "recommendedGearKeys": [
+    "garmin-rv-890",
+    "heavy-duty-surge-protector",
+    "tri-lynx-blocks"
+  ],
+  "gearNote": "Essential height-aware GPS routing for peninsula causeways, EMS voltage protection for island feeder lines, and leveling blocks for terraced riverfront pads.",
+  "updatePrompt": "Encountered a new low-hanging branch, Thousand Islands bridge construction, or updated site layouts in the Thousand Islands & Eastern Lake Ontario area?",
+  "publishedDate": "2026-12-07"
+},
+  {
   "id": "northwest-nj-skylands-camping",
   "slug": "northwest-nj-skylands",
   "eyebrow": "Regional RV Travel Guide • Northwest New Jersey & Skylands",
