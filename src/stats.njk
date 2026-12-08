@@ -1,0 +1,147 @@
+---
+layout: base.njk
+title: "RigFitRV Site Inventory & Live Stats"
+permalink: /stats.html
+eleventyExcludeFromCollections: true
+noindex: true
+---
+
+{# Fallback meta tag in case base.njk doesn't read the noindex frontmatter flag #}
+<meta name="robots" content="noindex, nofollow">
+
+{% set totalCampgrounds = campgrounds | length %}
+{% set totalGuides = guides | length %}
+
+{# Build unique sorted list of states and count categories #}
+{% set statesList = [] %}
+{% set verifiedCount = 0 %}
+{% set featuredCount = 0 %}
+{% set privateCount = 0 %}
+{% set stateParkCount = 0 %}
+{% set withMapCount = 0 %}
+
+{% for camp in campgrounds %}
+  {% if camp.state and (camp.state not in statesList) %}
+    {% set statesList = (statesList.push(camp.state), statesList) %}
+  {% endif %}
+  {% if camp.ownerVerified %}
+    {% set verifiedCount = verifiedCount + 1 %}
+  {% endif %}
+  {% if camp.featured %}
+    {% set featuredCount = featuredCount + 1 %}
+  {% endif %}
+  {% if camp.ownertype == "Private Campground" %}
+    {% set privateCount = privateCount + 1 %}
+  {% elif camp.ownertype == "State Park" %}
+    {% set stateParkCount = stateParkCount + 1 %}
+  {% endif %}
+  {% if camp.mapImage %}
+    {% set withMapCount = withMapCount + 1 %}
+  {% endif %}
+{% endfor %}
+{% set sortedStates = statesList | sort %}
+
+<div class="container" style="max-width: 960px; margin: 2rem auto; padding: 0 1rem;">
+  <div class="article-card">
+    <h1 style="margin-top: 0;">RigFitRV Live Site Stats &amp; Directory Index</h1>
+    <p style="color: #64748b; font-size: 0.9rem; margin-bottom: 1.5rem;">
+      Internal reference page • Auto-generated live at build time from <code>campgrounds.json</code> and <code>guides.json</code>.
+    </p>
+
+    {# Minimal Stats Table #}
+    <table style="width: 100%; border-collapse: collapse; margin-bottom: 2rem; font-size: 0.95rem;">
+      <thead>
+        <tr style="background: #f1f5f9; text-align: left;">
+          <th style="padding: 0.6rem 0.75rem; border: 1px solid #cbd5e1;">Metric</th>
+          <th style="padding: 0.6rem 0.75rem; border: 1px solid #cbd5e1; width: 120px;">Count</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;"><strong>Total Campgrounds Listed</strong></td>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;"><strong>{{ totalCampgrounds }}</strong></td>
+        </tr>
+        <tr>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;"><strong>Total States Covered</strong></td>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;"><strong>{{ sortedStates | length }}</strong></td>
+        </tr>
+        <tr>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;"><strong>Total Regional Guides Published</strong></td>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;"><strong>{{ totalGuides }}</strong></td>
+        </tr>
+        <tr>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;">Private Campgrounds</td>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;">{{ privateCount }}</td>
+        </tr>
+        <tr>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;">State Parks</td>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;">{{ stateParkCount }}</td>
+        </tr>
+        <tr>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;">Owner-Verified Listings</td>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;">{{ verifiedCount }}</td>
+        </tr>
+        <tr>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;">Featured Campgrounds</td>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;">{{ featuredCount }}</td>
+        </tr>
+        <tr>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;">Listings with Custom Approach Map Image</td>
+          <td style="padding: 0.5rem 0.75rem; border: 1px solid #e2e8f0;">{{ withMapCount }} / {{ totalCampgrounds }}</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 1.5rem 0;">
+
+    {# State Pages Quick Links #}
+    <h2>State Pages ({{ sortedStates | length }})</h2>
+    <ul style="line-height: 1.7;">
+      {% for st in sortedStates %}
+        {% set stCount = 0 %}
+        {% for c in campgrounds %}
+          {% if c.state == st %}{% set stCount = stCount + 1 %}{% endif %}
+        {% endfor %}
+        <li>
+          <a href="/states/{{ st | lower }}.html"><strong>{{ st }}</strong></a> — {{ stCount }} campground{% if stCount != 1 %}s{% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+
+    <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 1.5rem 0;">
+
+    {# Regional Guides Quick Links #}
+    <h2>Regional Guides ({{ totalGuides }})</h2>
+    <ul style="line-height: 1.7;">
+      {% for guide in guides %}
+        <li>
+          <a href="/g/{{ guide.slug }}.html">{{ guide.title }}</a>
+          <span style="color: #64748b; font-size: 0.85rem;">({{ guide.state }} • {{ guide.featuredCampgroundIds | length }} campgrounds • Published {{ guide.publishedDate }})</span>
+        </li>
+      {% endfor %}
+    </ul>
+
+    <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 1.5rem 0;">
+
+    {# Campgrounds Grouped by State #}
+    <h2>All Campgrounds by State ({{ totalCampgrounds }})</h2>
+    {% for st in sortedStates %}
+      <h3 style="margin-bottom: 0.4rem;">{{ st }}</h3>
+      <ul style="line-height: 1.7; margin-top: 0.25rem;">
+        {% for camp in campgrounds | sort(false, false, "name") %}
+          {% if camp.state == st %}
+            <li>
+              <a href="/c/{{ camp.id }}.html">{{ camp.name }}</a>
+              <span style="color: #64748b; font-size: 0.85rem;">
+                — {{ camp.city }}, {{ camp.state }} ({{ camp.ownertype }})
+                {% if camp.ownerVerified %} • <strong>Owner-Verified</strong>{% endif %}
+                {% if not camp.mapImage %} • No Map Image{% endif %}
+              </span>
+            </li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+    {% endfor %}
+
+  </div>
+</div>
