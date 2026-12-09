@@ -1,5 +1,57 @@
 [
   {
+  "id": "sweetwater-forest-cape-cod-family-campground",
+  "name": "Sweetwater Forest Cape Cod Family Campground",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-09",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "MA",
+  "city": "Brewster",
+  "featured": true,
+  "lat": 41.742219,
+  "lng": -70.081137,
+  "image": "/images/sweetwater-forest-cape-cod-family-campground.jpg",
+  "mapImage": "/images/sweetwater-forest-cape-cod-family-campground-map.jpg",
+  "address": "676 Harwich Rd, Brewster, MA 02631",
+  "gps": "41.7422° N, 70.0811° W",
+  "phone": "+1 (508) 896-3773",
+  "website": "https://www.sweetwaterforest.com/",
+  "summary": "Heavily wooded 60-acre Mid-Cape family campground set along kettle ponds off MA-124 in Brewster, offering 30/50-amp full-hookup and water/electric sites up to 42 feet with direct access to Nickerson State Park and the Cape Cod Rail Trail.",
+  "scorecard": {
+    "maxRigLength": "Up to 42 ft (select 50-amp full-hookup sites; most wooded interior pads fit 30–38 ft rigs best)",
+    "toadFriendliness": "Moderate — use the check-in staging lane just inside the MA-124 entrance before navigating the wooded interior loops",
+    "treeClearance": "Tight-to-moderate — dense Cape pine and oak canopy overhangs interior loop roads and requires careful roof-A/C watching",
+    "bestBigRigLoops": "Outer full-hookup perimeter and wider cross-lane sites near the front/central section",
+    "bestSmallRigLoops": "Shaded kettle-pond and interior wooded loops (ideal for Class C motorhomes, vans, and sub-30 ft travel trailers)"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "Cross the Sagamore Bridge onto US-6 East and continue to Exit 78 (old Exit 10) for MA-124 North toward Harwich/Brewster. Follow MA-124 North (Harwich Road) for roughly 2.8 miles; the campground entrance is on the left (east) side just north of the Brewster town line and Long Pond. Do not follow consumer GPS shortcuts onto narrow residential pond roads like Tubman Road, Slough Road, or Satucket Road. Stay strictly on US-6 to MA-124 North, which is a standard state two-lane highway without low overpasses, though shoulder clearance is tight near utility poles.",
+    "recommendedGear": {
+      "gearKey": "garmin-rv-890",
+      "reason": "Keeps big rigs on US-6 and MA-124 rather than routing onto narrow Brewster kettle-pond lanes."
+    }
+  },
+  "toadStrategy": {
+    "text": "Pull into the registration staging lane immediately off MA-124 (Harwich Road) to check in and unhook your toad before entering the wooded campground roads. Interior loops feature sharp 90-degree turns around mature pines and sandy/gravel road edges where backing up with a toad attached is difficult.",
+    "recommendedGear": {
+      "gearKey": "rv-dash-cam-backup-camera",
+      "reason": "Essential for watching high tree limbs and tight corner swing radiuses inside the wooded loops."
+    }
+  },
+  "content": {
+    "overview": "Classic, heavily forested Cape Cod family campground spanning 60 acres around freshwater kettle ponds with swimming beaches, canoe/kayak rentals, mini-golf, camp store, and 30/50-amp hookups (note: pets are not permitted at Sweetwater Forest Cape Cod Family Campground—only service animals).",
+    "recommendedGear": {
+      "gearKey": "tri-lynx-blocks",
+      "reason": "Useful for leveling on natural sandy and pine-needle Cape Cod terrain."
+    },
+    "loopC": "Wider 50-amp full-hookup sites near the main spine road accommodate 36–42 ft Class A motorhomes and fifth wheels, though site width for multiple slide-outs and awnings should be confirmed by exact site number when booking.",
+    "loopsAB": "Classic sandy/pine-needle shaded sites best suited for Class B/C motorhomes, pop-ups, and travel trailers under 32 ft; bring leveling blocks for natural kettle-pond terrain undulations."
+  }
+},
+  {
   "id": "atlantic-oaks-rv-resort",
   "name": "Atlantic Oaks RV Resort",
   "ownertype": "Private Campground",
