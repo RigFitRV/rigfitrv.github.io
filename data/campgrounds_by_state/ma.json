@@ -1,5 +1,57 @@
 [
   {
+  "id": "atlantic-oaks-rv-resort",
+  "name": "Atlantic Oaks RV Resort",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-09",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "MA",
+  "city": "Eastham",
+  "featured": true,
+  "lat": 41.84531,
+  "lng": -69.984547,
+  "image": "/images/atlantic-oaks-rv-resort.jpg",
+  "mapImage": "/images/atlantic-oaks-rv-resort-map.jpg",
+  "address": "3700 State Hwy, Eastham, MA 02642",
+  "gps": "41.8453° N, 69.9845° W",
+  "phone": "+1 (508) 255-1437",
+  "website": "https://www.atlanticoaks.com/",
+  "summary": "Wooded Outer Cape RV resort directly on US-6 in Eastham adjacent to the Cape Cod Rail Trail, offering 50-amp full-hookup pull-throughs up to 65 feet with easy highway ingress and zero narrow village detours.",
+  "scorecard": {
+    "maxRigLength": "Up to 65 ft (select full-hookup pull-through and deep back-in sites)",
+    "toadFriendliness": "High — wide paved entrance off US-6 with an office check-in pull-off lane for unhooking",
+    "treeClearance": "Good along the main gravel spine roads, though mature pitch pines and oaks overhang select interior back-in pads",
+    "bestBigRigLoops": "Main pull-through rows near the front and center section (50-amp full hookups)",
+    "bestSmallRigLoops": "Wooded perimeter back-in sites near the Cape Cod Rail Trail access"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "Take US-6 East across the Sagamore Bridge (do not attempt the Bourne Bridge / MA-28 rotary route with a big rig if heading straight to the Outer Cape) and stay on US-6 North/East through Orleans. After passing the Orleans rotary, US-6 narrows to a two-lane commercial highway through Eastham. Watch for the resort entrance on the right (east) side of US-6 roughly 1.5 miles north of the Salt Pond Visitor Center. There are no low bridges on the US-6 corridor from the Sagamore Bridge to Eastham, though summer weekend traffic congestion through the Orleans rotary requires steady lane discipline; avoid cutting onto residential side roads off Brackett Road or Nauset Road.",
+    "recommendedGear": {
+      "gearKey": "garmin-rv-890",
+      "reason": "Routes cleanly through the Sagamore Bridge and Orleans rotary while flagging seasonal local road restrictions."
+    }
+  },
+  "toadStrategy": {
+    "text": "Pull straight off US-6 into the wide paved entrance apron alongside the registration office to check in and unhook your toad before entering the gravel interior loops. If the front check-in lane is full during peak Friday afternoon arrivals, staff will stage you just inside the main entrance road before the first cross-aisle.",
+    "recommendedGear": {
+      "gearKey": "rv-dash-cam-backup-camera",
+      "reason": "Useful for watching rear-bumper swing when re-entering fast-moving US-6 traffic on departure."
+    }
+  },
+  "content": {
+    "overview": "Family-run, clean wooded RV resort minutes from Cape Cod National Seashore beaches (Coast Guard Beach and Nauset Light Beach) and bordering the paved Cape Cod Rail Trail bike path. Features 30/50-amp full hookups, water/electric sites, laundry, camp store, and dog-friendly walking areas.",
+    "recommendedGear": {
+      "gearKey": "heavy-duty-surge-protector",
+      "reason": "Outer Cape summer coastal humidity and peak A/C loads make surge and low-voltage protection essential."
+    },
+    "loopC": "Front and central pull-through sites accommodate 40–45 ft Class A motorhomes and large fifth wheels with 50-amp service and enough width for dual or quad slide-outs.",
+    "loopsAB": "Shaded pine-needle and packed-gravel back-in sites best suited for Class C motorhomes, travel trailers, and rigs under 35 ft; watch low pine limbs when backing into corner pads."
+  }
+},
+  {
   "id": "peaceful-pines-campground",
   "name": "Peaceful Pines Campground",
   "ownertype": "Private Campground",
