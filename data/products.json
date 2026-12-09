@@ -1,4 +1,24 @@
 {
+  "starlink-rv-ladder-mount": {
+    "title": "Recommended Satellite Mounting Gear",
+    "productName": "Flagpole Buddy Starlink Gen 3 / Mini RV Ladder Mounting Kit",
+    "affiliateUrl": "https://link.amazon/B0g8Y1qdu"
+  },
+  "peplink-br1-mini-5g": {
+    "title": "Recommended Dual-WAN Failover Router",
+    "productName": "Peplink MAX BR1 Mini 5G Mobile Router",
+    "affiliateUrl": "https://link.amazon/B0gy1buFm"
+  },
+  "weboost-drive-reach-rv": {
+    "title": "Recommended Rural Cell Signal Booster",
+    "productName": "weBoost Drive Reach RV Cell Phone Signal Booster Kit",
+    "affiliateUrl": "https://link.amazon/B04gTAwh4"
+  },
+  "starlink-12v-dc-power-kit": {
+    "title": "Recommended 12V Off-Grid Starlink Power",
+    "productName": "12V DC Step-Up Power Supply & Cable Kit for Starlink",
+    "affiliateUrl": "https://link.amazon/B0e2u10GB"
+  },
   "garmin-rv-890": {
     "title": "Recommended Rig Routing Gear",
     "productName": "Garmin RV 895 GPS Navigator",
