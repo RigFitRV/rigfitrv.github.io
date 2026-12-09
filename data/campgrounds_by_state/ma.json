@@ -1,5 +1,57 @@
 [
   {
+  "id": "nickerson-state-park",
+  "name": "Nickerson State Park",
+  "ownertype": "State Park",
+  "addedDate": "2026-12-09",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "MA",
+  "city": "Brewster",
+  "featured": true,
+  "lat": 41.775306,
+  "lng": -70.030820,
+  "image": "/images/nickerson-state-park.jpg",
+  "mapImage": "/images/nickerson-state-park-map.jpg",
+  "address": "3488 Main St, Brewster, MA 02631",
+  "gps": "41.7753° N, 70.0308° W",
+  "phone": "+1 (508) 896-3491",
+  "website": "https://www.mass.gov/locations/nickerson-state-park",
+  "summary": "Expansive 1,900-acre Massachusetts DCR state park on MA-6A in Brewster featuring 400+ dry-camping sites among pitch pines and freshwater kettle ponds, accommodating RVs up to 35 feet with direct paved access to the Cape Cod Rail Trail.",
+  "scorecard": {
+    "maxRigLength": "Up to 35 ft (select RV-designated sites across Areas 1, 2, 4, 5, 6, and 6X; most wooded pads fit 24–32 ft rigs best)",
+    "toadFriendliness": "Moderate — check in at the main entrance contact station off MA-6A and unhook before navigating the narrow one-way wooded loops",
+    "treeClearance": "Tight-to-moderate — dense pitch pine and scrub oak canopy overhangs loop roads; watch roof A/C units and slide-outs against trunks",
+    "bestBigRigLoops": "Area 6 / 6X and select outer sites in Area 1 and Area 2 (best turning radiuses and 30–35 ft pad lengths)",
+    "bestSmallRigLoops": "Area 3, Area 4, and Area 7 kettle-pond loops (ideal for Class B campervans, small Class C motorhomes, and teardrop/pop-up trailers)"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "Cross the Sagamore Bridge onto US-6 East and take Exit 89 in Orleans for MA-6A West toward Brewster (or Exit 82 for MA-6A West via Brewster). Follow MA-6A West (Main Street) to the main park entrance on the left (south) side. MA-6A (Old King's Highway) is a scenic, historic two-lane corridor with narrow shoulders, overhanging trees, and tight village corners in West Brewster and Dennis—approaching from the east via US-6 Exit 89 or Exit 82 avoids village pinch points and has no low railroad bridges.",
+    "recommendedGear": {
+      "gearKey": "garmin-rv-890",
+      "reason": "Routes big rigs via US-6 to MA-6A West rather than sending them down narrow historic MA-6A village segments or residential kettle-pond lanes."
+    }
+  },
+  "toadStrategy": {
+    "text": "Pull up to the park headquarters/contact station parking pull-off immediately inside the MA-6A entrance to register and unhook your toad before entering the numbered camping areas. Many interior loop roads are narrow one-way lanes with tight turns and zero turnaround space once committed.",
+    "recommendedGear": {
+      "gearKey": "rv-dash-cam-backup-camera",
+      "reason": "Essential for backing into tight pitch-pine pads without clipping low branches or neighboring site posts."
+    }
+  },
+  "content": {
+    "overview": "Premier 1,900-acre Cape Cod state park offering dry camping (no water, electric, or sewer hookups at individual sites) across 400+ wooded campsites with potable water spigots, comfort stations/showers, a central dump station near the entrance, freshwater kettle-pond swimming/paddling (Cliff Pond, Flax Pond), and direct paved connection to the Cape Cod Rail Trail.",
+    "recommendedGear": {
+      "gearKey": "tri-lynx-blocks",
+      "reason": "Must-have for leveling on uneven sandy and pine-needle state park pads without hookups."
+    },
+    "loopC": "Area 6, Area 6X, and select perimeter pads in Areas 1 and 2 accommodate Class A/C motorhomes and travel trailers up to 35 ft; verify exact pad length and slide-out clearance on ReserveAmerica before booking, as several sites have tight pine-tree envelopes.",
+    "loopsAB": "Areas 3, 4, 5, and 7 feature classic sandy/pine-needle dry campsites best suited for rigs under 28 ft, Class B vans, and tents, with rolling kettle-pond terrain requiring leveling blocks."
+  }
+},
+  {
   "id": "sun-retreats-peters-pond",
   "name": "Sun Retreats Peters Pond",
   "ownertype": "Private Campground",
