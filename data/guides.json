@@ -1,5 +1,30 @@
 [
   {
+  "id": "rv-internet-starlink-setup",
+  "slug": "rv-internet-starlink-setup",
+  "eyebrow": "Technical Pillar Guide • RV Systems & Infrastructure",
+  "title": "RV Internet, Starlink & Rural Cell Connectivity Guide",
+  "subtitle": "Technical Guide to Satellite Tree-Canopy Clearance, Dual-WAN Failover, Cell Boosters & 12V DC Power",
+  "lead": "A technical blueprint for reliable off-grid RV internet: clearing northern-sky tree obstructions, bonding Starlink with cellular failover, boosting weak rural towers, and running 12V DC power without inverter losses.",
+  "region": "Technical Pillars",
+  "state": "US",
+  "image": "/images/rv_internet_starlink_setup.jpg",
+  "summary": "Technical guide to RV Starlink mounting, dual-WAN cellular failover routers, 50 dB rural cell boosters, and 12V DC power budgeting.",
+  "description": "Technical guide to RV Starlink mounting, dual-WAN cellular failover routers, 50 dB rural cell boosters, and 12V DC power budgeting.",
+  "featuredCampgroundIds": [],
+  "introHtml": "<h2>🛰️ Starlink Hardware &amp; 12V Power Budgeting: Mini vs. Standard Gen 3</h2><p>In wooded state parks and boondocking sites without shore power, choosing the wrong Starlink dish or running an AC inverter continuously can deplete a 100Ah lithium house bank overnight. Starlink Mini accepts native 12V–48V DC input directly, whereas Standard Gen 3 requires 120V AC or a dedicated 12V-to-57V PoE step-up converter.</p><div class=\"guide-table-wrap\"><table class=\"guide-tech-table\"><thead><tr><th>Hardware Model</th><th>Active Power Draw</th><th>Native Power Input</th><th>Best RV Deployment Profile</th></tr></thead><tbody><tr><td><strong>Starlink Mini</strong></td><td>25 – 40 W (18 – 22 W idle)</td><td>12V – 48V DC Barrel / USB-C PD</td><td>Boondocking, solar-only rigs, frequent camp moves</td></tr><tr><td><strong>Starlink Standard Gen 3</strong></td><td>75 – 100 W (Up to 150 W snow melt)</td><td>100 – 240V AC (or 57V DC PoE step-up)</td><td>Shore-power resorts, full-time remote work, multi-device families</td></tr><tr><td><strong>Inverter Overhead Penalty</strong></td><td>+10 – 15 W continuous idle draw</td><td>12V DC to 120V AC conversion</td><td>Eliminated by wiring direct 12V DC step-up supplies</td></tr></tbody></table></div><h3>Clearing Campground Tree Canopies</h3><p>Phased-array satellite dishes require an unobstructed 110-degree northern-sky field of view (in the Northern Hemisphere). Ground-level tripods fail quickly in densely forested Northeast and Pacific Northwest loops because surrounding pines and roof A/C shrouds block low-elevation satellite passes. Deploying a <strong>telescoping rear-ladder aluminum pole mount</strong> elevates the dish 8 to 12 feet above the roofline without requiring you to climb onto the roof membrane at every stop.</p><blockquote><strong>Pro Connectivity Tip:</strong> Before unhooking your tow vehicle or setting stabilizer jacks at a wooded site, run the Starlink app's sky-obstruction scan from the exact spot where your rear ladder or roof mount will sit. Moving forward or backward by 10 feet often clears a critical northern-sky gap.</blockquote><hr><h2>📡 Dual-WAN Failover vs. Rural Cell Boosters</h2><p>Even with an elevated mast, heavy old-growth tree canopies in state parks can cause 5-to-15-second satellite dropouts that disconnect Zoom calls or VPN sessions. Pairing Starlink with cellular data eliminates single-point connectivity failure.</p><ul><li><strong>Dual-WAN Routers (Peplink):</strong> Enterprise mobile routers accept Starlink via Ethernet WAN (with the Starlink router in Bypass Mode) alongside dual cellular SIM cards. When tree cover interrupts Starlink packets, SpeedFusion hot failover shifts traffic to cellular in milliseconds without dropping active calls.</li><li><strong>50 dB Cell Signal Boosters (weBoost):</strong> FCC-maximum +50 dB mobile boosters amplify weak, distant tower signals inside the RV cabin using an exterior omnidirectional mast antenna—ideal when you have 1 bar of outside LTE/5G signal and need reliable voice calls or phone hotspot data.</li><li><strong>MIMO Roof Antennas vs. Boosters:</strong> A signal booster amplifies single-channel signal strength for phones inside the coach, while a 2x2 or 4x4 MIMO roof antenna wired directly to a cellular router maximizes data throughput when moderate tower signal is already present.</li></ul><hr><h2>🔋 Eliminating Inverter Draw on 12V House Banks</h2><p>Running a standard 1000W–2000W pure sine wave inverter 24/7 just to power a Starlink AC brick wastes 25 to 45 amp-hours per day in inverter idle overhead alone.</p><ul><li><strong>Direct 12V DC Conversion:</strong> Wire a fused 12V-to-48V/57V DC step-up power supply directly to your RV's 12V distribution panel with a dedicated toggle switch.</li><li><strong>Overnight Sleep Scheduling:</strong> Use the Starlink app's built-in sleep schedule between midnight and 6:00 AM during dry-camping trips to cut 24-hour battery consumption by roughly 25%.</li></ul>",
+  "utilityHtml": "<h2>🛠️ Essential RV Internet, Mounting &amp; Signal Gear</h2><p>Build a redundant, off-grid RV internet stack capable of clearing campground tree canopies and holding signal in rural dead zones:</p>",
+  "recommendedGearKeys": [
+    "starlink-rv-ladder-mount",
+    "peplink-br1-mini-5g",
+    "weboost-drive-reach-rv",
+    "starlink-12v-dc-power-kit"
+  ],
+  "gearNote": "Complete off-grid connectivity stack: elevated ladder mounting, dual-WAN failover routing, 50 dB rural cell boosting, and direct 12V DC power.",
+  "updatePrompt": "Have you tested a new Starlink roof/ladder mount or dual-carrier cellular setup in heavily wooded campgrounds?",
+  "publishedDate": "2026-12-09"
+},
+  {
   "id": "cape-cod-camping",
   "slug": "cape-cod-rv-camping",
   "eyebrow": "Regional RV Travel Guide • Cape Cod & Islands Gateway",
