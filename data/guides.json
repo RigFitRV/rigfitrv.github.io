@@ -1,5 +1,36 @@
 [
   {
+  "id": "cape-cod-camping",
+  "slug": "cape-cod-rv-camping",
+  "eyebrow": "Regional RV Travel Guide • Cape Cod & Islands Gateway",
+  "title": "Cape Cod & Islands Gateway RV Navigation & Camping Guide",
+  "subtitle": "Big-Rig Bridge Approaches, Kettle-Pond State Parks & Full-Hookup Resorts",
+  "lead": "Navigate the Sagamore Bridge, US-6 Mid-Cape Highway, and historic MA-6A with verified big-rig clearances across Upper, Mid, and Outer Cape campgrounds.",
+  "region": "Cape Cod & Islands Gateway",
+  "state": "MA",
+  "lat": 41.7422,
+  "lng": -70.0811,
+  "image": "/images/cape-cod-rv-camping-guide.jpg",
+  "summary": "Expert RV camping guide for Cape Cod, Massachusetts. Verified Sagamore Bridge and US-6 routing, MA-6A tree-canopy warnings, toad unhook strategies, and top campgrounds from Sandwich to Eastham.",
+  "featuredCampgroundIds": [
+    "atlantic-oaks-rv-resort",
+    "sweetwater-forest-cape-cod-family-campground",
+    "sun-retreats-peters-pond",
+    "nickerson-state-park"
+  ],
+  "introHtml": "<h2>🌲 Why Cape Cod &amp; Islands Gateway is an Elite RV Destination</h2><p>Stretching 65 miles into the Atlantic from the Cape Cod Canal to Provincetown, Cape Cod combines glacial freshwater kettle ponds, pitch-pine forests, the 25-mile paved Cape Cod Rail Trail, and fast ferry access to Martha's Vineyard and Nantucket. With campgrounds spanning full-service 50-amp resorts and 1,900-acre dry-camping state parks, proper route planning makes the peninsula accessible even for 40-to-65-foot motorhomes and fifth wheels.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>Getting onto Cape Cod cleanly comes down to bridge selection and avoiding consumer GPS shortcuts onto historic town lanes or narrow residential pond roads. Both canal bridges—the <strong>Sagamore Bridge (US-6)</strong> and <strong>Bourne Bridge (MA-28)</strong>—carry standard interstate-grade vertical clearance with no low arch restrictions.</p><h3>Key Highway Approaches</h3><ul><li><strong>US-6 East (Mid-Cape Highway — Primary Big-Rig Artery):</strong> Cross the Sagamore Bridge directly onto US-6 East. Although the stretch between Dennis and Orleans narrows to a two-lane undivided highway (formerly known as Suicide Alley, now protected with centerline rumble strips and flex-posts), it remains the widest, cleanest corridor for Class A motorhomes and fifth wheels heading to Sandwich, Brewster, and Eastham.</li><li><strong>MA-6A (Old King's Highway — Scenic &amp; Tight):</strong> Runs parallel to US-6 along the Cape Cod Bay side. While free of low railroad bridges between Orleans and Brewster, MA-6A features narrow shoulders, historic stone walls, tight village turns, and low pitch-pine overhangs—use US-6 to the closest exit before jumping onto MA-6A.</li><li><strong>MA-124 &amp; Cotuit Road Connectors:</strong> Use Exit 59 (MA-130 South to Cotuit Rd) for Sandwich kettle-pond resorts and Exit 78 (MA-124 North) for Brewster campgrounds rather than cutting through residential pond lanes.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Never let a standard car GPS route your rig onto residential kettle-pond roads (such as Tubman Rd, Slough Rd, or Satucket Rd in Brewster) or historic cranberry-bog lanes. Stage and unhook your toad in the main check-in lanes off US-6, MA-124, MA-6A, or Cotuit Rd before entering wooded interior loops.</blockquote>",
+  "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Peak July and August heatwaves across Cape Cod put heavy afternoon air-conditioning demand on 50-amp and 30-amp resort pedestals—always run a dedicated surge protector with EMS voltage monitoring, and note that Nickerson State Park offers dry camping only (no electric, water, or sewer hookups).</li><li><strong>Water Pressure &amp; Filtration:</strong> Municipal and private well systems across the Cape are sandy-aquifer fed; use an inline sediment filter and brass pressure regulator at full-hookup pedestals.</li><li><strong>Cellular Coverage:</strong> Strong 5G/LTE coverage along the US-6 corridor in Sandwich, Brewster, and Eastham, though signals can dip inside heavily forested kettle-pond hollows at Nickerson State Park and Sweetwater Forest.</li></ul>",
+  "recommendedGearKeys": [
+    "garmin-rv-890",
+    "heavy-duty-surge-protector",
+    "rv-dash-cam-backup-camera",
+    "tri-lynx-blocks"
+  ],
+  "gearNote": "Essential RV GPS routing, 50-amp pedestal protection, and leveling gear for Cape Cod highways and sandy kettle-pond sites.",
+  "updatePrompt": "Encountered a new low-hanging branch, US-6 construction detour, or updated site layout in the Cape Cod area?",
+  "publishedDate": "2026-12-09"
+},
+  {
   "id": "thousand-islands-eastern-lake-ontario-camping",
   "slug": "thousand-islands-eastern-lake-ontario",
   "eyebrow": "Regional RV Travel Guide • Thousand Islands & Eastern Lake Ontario",
