@@ -1,5 +1,57 @@
 [
   {
+  "id": "sun-retreats-peters-pond",
+  "name": "Sun Retreats Peters Pond",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-09",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "MA",
+  "city": "Sandwich",
+  "featured": true,
+  "lat": 41.690804,
+  "lng": -70.480275,
+  "image": "/images/sun-retreats-peters-pond.jpg",
+  "mapImage": "/images/sun-retreats-peters-pond-map.jpg",
+  "address": "185 Cotuit Rd, Sandwich, MA 02563",
+  "gps": "41.6908° N, 70.4803° W",
+  "phone": "+1 (508) 477-1775",
+  "website": "https://www.sunoutdoors.com/massachusetts/sun-retreats-peters-pond",
+  "summary": "Large 400+ site Upper-Cape RV resort set along a 136-acre spring-fed kettle pond in Sandwich, offering 50-amp full-hookup pull-through and back-in sites up to 45 feet with straightforward Exit 59 access off US-6.",
+  "scorecard": {
+    "maxRigLength": "Up to 45 ft (select 50-amp full-hookup pull-through, lake-area, and waterfront back-in sites)",
+    "toadFriendliness": "High — wide check-in lanes off Cotuit Road just inside the resort gate for unhooking",
+    "treeClearance": "Moderate-to-good — main resort avenues are wide and open, while select wooded back-in loops have mature pitch pine overhangs",
+    "bestBigRigLoops": "Full Hookup 50-amp Pull-Throughs and newer 50-amp Lake Area back-in sites",
+    "bestSmallRigLoops": "Economy Water/Electric 30-amp and Lake Area 30-amp sites (suited for Class B/C vans, pop-ups, and rigs under 22–28 ft)"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "Cross the Sagamore Bridge onto US-6 East and take Exit 59 (formerly Exit 2) for MA-130 South / Forestdale toward Mashpee. Follow MA-130 South for roughly 3.3 miles, then turn left onto Cotuit Road; the well-marked resort entrance is on the right. There are no low bridges on the US-6 / MA-130 / Cotuit Road approach, and Cotuit Road is a wide two-lane collector road with gentle curves. Avoid cutting across narrow neighborhood roads around Wakeby Pond or Mashpee Neck if approaching from the south.",
+    "recommendedGear": {
+      "gearKey": "garmin-rv-890",
+      "reason": "Routes cleanly off US-6 Exit 59 onto MA-130 South and Cotuit Road without residential pond-road shortcuts."
+    }
+  },
+  "toadStrategy": {
+    "text": "Pull into the multi-lane registration check-in area immediately off Cotuit Road to complete check-in and unhook your toad before heading down to the pondside loops. With 400+ seasonal and transient sites, golf carts and pedestrian traffic are active on interior roads, so unhooking up front keeps navigation stress-free.",
+    "recommendedGear": {
+      "gearKey": "rv-dash-cam-backup-camera",
+      "reason": "Helpful for watching golf-cart traffic and rear clearance when maneuvering into wooded or waterfront pads."
+    }
+  },
+  "content": {
+    "overview": "Full-service Upper-Cape RV resort situated on spring-fed Peters Pond, featuring private sandy swimming beaches, boat launch/dock slips, mini-golf, recreation fields, camp store, on-site dining, cable TV, and 30/50-amp hookups (operates seasonally mid-April through late October).",
+    "recommendedGear": {
+      "gearKey": "heavy-duty-surge-protector",
+      "reason": "Protects electronics during peak summer 50-amp A/C demand across a large 400-site grid."
+    },
+    "loopC": "Full Hookup 50-amp Pull-Throughs (limited availability—book early) and 50-amp Full Hookup / Lake Area back-in sites with grass-and-gravel pads accommodate Class A motorhomes and fifth wheels up to 45 ft with slide-outs.",
+    "loopsAB": "Lake Area 30-amp and Economy Water/Electric sites accommodate rigs up to 20–28 ft; select 30-amp Waterfront Full Hookup sites accommodate up to 45 ft (bring a 50-to-30-amp adapter if booking waterfront 30-amp)."
+  }
+},
+  {
   "id": "sweetwater-forest-cape-cod-family-campground",
   "name": "Sweetwater Forest Cape Cod Family Campground",
   "ownertype": "Private Campground",
