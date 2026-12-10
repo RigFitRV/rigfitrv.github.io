@@ -1,4 +1,56 @@
 [
+       {
+    "id": "niagara-falls-north-lewiston-koa",
+    "name": "Niagara Falls North / Lewiston KOA Journey",
+    "ownertype": "Private Campground",
+    "addedDate": "2026-12-10",
+    "updatedDate": null,
+    "ownerVerified": false,
+    "ownerTip": null,
+    "state": "NY",
+    "city": "Youngstown",
+    "featured": true,
+    "lat": 43.208853,
+    "lng": -78.99022,
+    "image": "/images/niagara-falls-north-lewiston-koa.jpg",
+    "mapImage": "/images/niagara-falls-north-lewiston-koa-map.jpg",
+    "address": "1250 Pletcher Rd, Youngstown, NY 14174",
+    "gps": "43.2089° N, 78.9902° W",
+    "phone": "+1 (716) 754-8013",
+    "website": "https://koa.com/campgrounds/niagara-falls-north/",
+    "summary": "Quiet, shaded 90-site KOA Journey on the northern Niagara Escarpment roughly 12 miles north of Niagara Falls and minutes from Historic Lewiston and the Lewiston-Queenston Bridge, featuring pull-through sites up to 75 feet.",
+    "scorecard": {
+      "maxRigLength": "Up to 75 ft (Level gravel pull-throughs)",
+      "toadFriendliness": "High — Long 75-foot pull-through lanes and straightforward two-lane entry off Pletcher Road let you unhook on-site before heading south into Lewiston or Niagara Falls.",
+      "treeClearance": "Moderate-to-Good — Mature shade trees throughout the park with cleared central pull-through lanes; perimeter sites have heavier canopy.",
+      "bestBigRigLoops": "Main 50-Amp Full-Hookup Pull-Through Rows (longest 75-ft pads with easiest turning angles and open sky slots).",
+      "bestSmallRigLoops": "Shaded Interior & Back-In 30-Amp Sites (quieter setting away from Pletcher Road and seasonal/extended-stay rows)."
+    },
+    "approach": {
+      "title": "Highway Approach & Routing Guidance",
+      "text": "Take I-190 North to Exit 25B (NY-104 / Lewiston)—note that KOA's own directions reference the Niagara Scenic Parkway, which is restricted for commercial vehicles and many RVs/trailers. For large Class A/C rigs and fifth wheels, stay on NY-104 / NY-18F North (Center St / Water St) through Lewiston and turn east onto two-lane Pletcher Road to 1250 Pletcher Rd.",
+      "recommendedGear": {
+        "gearKey": "weboost-drive-reach-rv",
+        "reason": "Stabilizes cellular data along the lower Niagara River gorge and Lewiston-Queenston border corridor where phones frequently roam onto Canadian towers."
+      }
+    },
+    "toadStrategy": {
+      "text": "Unhook your toad on your 75-foot pull-through pad at the KOA before running south into Historic Lewiston (Center Street dining/shopping), Whirlpool/Devil's Hole State Parks, or crossing the Lewiston-Queenston Bridge into Ontario.",
+      "recommendedGear": {
+        "gearKey": "wireless-tow-lights",
+        "reason": "Magnetic quick-deploy tow lights cut down hitching and unhooking time on Pletcher Road when running day trips into Lewiston or across the border."
+      }
+    },
+    "content": {
+      "overview": "A quieter, country-setting KOA Journey open mid-April through mid-October with 90 campsites, 30/50-amp full hookups, outdoor pool, KampK9 dog park, laundry, and quick access to Old Fort Niagara and Whirlpool Jet Boat Tours.",
+      "recommendedGear": {
+        "gearKey": "zero-g-rv-water-hose",
+        "reason": "Lightweight, kink-free 50-foot fresh water hose reaches setback pedestals cleanly without fighting stiff coils in spring/fall Lake Ontario temperatures."
+      },
+      "loopC": "50-Amp Full-Hookup Pull-Throughs (Up to 75 ft): Widest turning radii, cleared canopy slots, and closest proximity to the office, store, and pool.",
+      "loopsAB": "Shaded Back-In & 30-Amp Sites: Heavier mature tree canopy and tucked away from road noise."
+    }
+  },
      {
     "id": "niagaras-lazy-lakes",
     "name": "Niagara's Lazy Lakes Camping Resort",
