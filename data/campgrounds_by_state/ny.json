@@ -1,4 +1,108 @@
 [
+      {
+    "id": "htr-niagara",
+    "name": "HTR Niagara Campground & Resort",
+    "ownertype": "Private Campground",
+    "addedDate": "2026-12-10",
+    "updatedDate": null,
+    "ownerVerified": false,
+    "ownerTip": null,
+    "state": "NY",
+    "city": "Grand Island",
+    "featured": true,
+    "lat": 43.0250,
+    "lng": -78.9916,
+    "image": "/images/htr-niagara.jpg",
+    "mapImage": "/images/htr-niagara-map.jpg",
+    "address": "2659 Whitehaven Rd, Grand Island, NY 14072",
+    "gps": "43.0250° N, 78.9916° W",
+    "phone": "+1 (716) 773-7600",
+    "website": "https://www.htrresorts.com/destinations/niagara/",
+    "summary": "70-acre big-rig-friendly resort on Grand Island accommodating RVs up to 75 feet with 30/50-amp full-hookup gravel pads, lakefront views, and effortless I-190 access roughly 10–15 minutes south of Niagara Falls.",
+    "scorecard": {
+      "maxRigLength": "Up to 75 ft (Wide gravel pull-throughs and lakeview back-ins)",
+      "toadFriendliness": "High — Wide interior gravel roads and long pull-through pads let you unhook cleanly on Grand Island before crossing the North Grand Island Bridges into Niagara Falls or Canada.",
+      "treeClearance": "Good — Mostly open sky over the main gravel RV pads and lakefront sites (great for Starlink/satellite), with mature shade trees around the back wooded perimeter sites.",
+      "bestBigRigLoops": "Main Gravel Pull-Through & Lakeview 50-Amp Full-Hookup Sites (easiest turning radii and level crushed-stone pads).",
+      "bestSmallRigLoops": "Back Perimeter Shaded Sites (more tree canopy and spacing away from the front activity hub)."
+    },
+    "approach": {
+      "title": "Highway Approach & Routing Guidance",
+      "text": "Take I-190 onto Grand Island to Exit 19 (Whitehaven Rd) and head west on Whitehaven Rd directly to 2659 Whitehaven Rd—flat, wide two-lane approach with zero low clearances or tight downtown turns. Note that the North and South Grand Island Bridges on I-190 use cashless E-ZPass / Tolls by Mail.",
+      "recommendedGear": {
+        "gearKey": "garmin-rv-890",
+        "reason": "Keeps Class A/C and fifth-wheel rigs routed via I-190 Exit 19 rather than cutting across local Grand Island residential streets or restricted Niagara Scenic Parkway segments."
+      }
+    },
+    "toadStrategy": {
+      "text": "Pull onto your gravel pad or check-in staging lane on Whitehaven Rd and unhook your toad before heading north across the I-190 bridge to Niagara Falls State Park or crossing the Rainbow / Lewiston-Queenston Bridges into Ontario.",
+      "recommendedGear": {
+        "gearKey": "rv-dash-cam-backup-camera",
+        "reason": "Helpful when backing into lakeview gravel pads or monitoring your tow bar in busy weekend check-in traffic."
+      }
+    },
+    "content": {
+      "overview": "Formerly known as Branches of Niagara, this 70-acre Grand Island resort features level crushed-gravel 30/50-amp full-hookup sites, a 7-acre fishing/kayak pond, heated pools, zip lines, mini golf, and clean modern bathhouses just 10–15 minutes from the Falls.",
+      "recommendedGear": {
+        "gearKey": "heavy-duty-surge-protector",
+        "reason": "Protects sensitive RV electronics against summer peak voltage drops when running dual A/Cs across busy resort pedestals."
+      },
+      "loopC": "Front & Lakeview 50-Amp Full-Hookup Pull-Throughs: Closest to the pools, camp store, and pond with wide big-rig turning radii and open sky exposure.",
+      "loopsAB": "Back Wooded Perimeter Sites: Spaced-out, shaded pads with mature trees and a quieter evening atmosphere away from the front recreation hub."
+    }
+  },
+  {
+    "id": "niagara-falls-grand-island-koa",
+    "name": "Niagara Falls / Grand Island KOA Holiday",
+    "ownertype": "Private Campground",
+    "addedDate": "2026-12-10",
+    "updatedDate": null,
+    "ownerVerified": false,
+    "ownerTip": null,
+    "state": "NY",
+    "city": "Grand Island",
+    "featured": true,
+    "lat": 43.031661,
+    "lng": -78.972791,
+    "image": "/images/niagara-falls-grand-island-koa.jpg",
+    "mapImage": "/images/niagara-falls-grand-island-koa-map.jpg",
+    "address": "2570 Grand Island Blvd, Grand Island, NY 14072",
+    "gps": "43.0317° N, 78.9728° W",
+    "phone": "+1 (716) 773-7583",
+    "website": "https://koa.com/campgrounds/niagara-falls-new-york/",
+    "summary": "High-capacity flagship KOA along Grand Island Boulevard featuring long 50-amp full-hookup pull-throughs up to 80 feet, KOA Patio sites, resort pools, and immediate access to I-190 Exit 20A/20B just 10 minutes from Niagara Falls State Park.",
+    "scorecard": {
+      "maxRigLength": "Up to 80 ft (Long paved and gravel 50-amp pull-throughs)",
+      "toadFriendliness": "High — Dedicated check-in pull-off lanes along Grand Island Blvd and 70-to-80-foot pull-through pads let you unhook effortlessly without blocking loop traffic.",
+      "treeClearance": "Good — Broad, well-trimmed interior roads and open central pull-through rows; moderate mature tree canopy along the older back loops.",
+      "bestBigRigLoops": "Central 50-Amp Full-Hookup Pull-Throughs & KOA Patio Sites (widest approach angles and easiest slide-out clearance).",
+      "bestSmallRigLoops": "Rear Shaded Back-In & Water/Electric Loops (quieter setting away from Grand Island Blvd traffic)."
+    },
+    "approach": {
+      "title": "Highway Approach & Routing Guidance",
+      "text": "Take I-190 to Exit 20A/20B (Grand Island Blvd / NY-324) and follow Grand Island Blvd directly to 2570 Grand Island Blvd—a flat, straight two-lane commercial corridor with clear sightlines and straightforward turn-ins for 40+ ft Class A coaches and fifth wheels.",
+      "recommendedGear": {
+        "gearKey": "garmin-rv-890",
+        "reason": "Keeps big rigs on I-190 and NY-324 rather than routing onto local parkways with commercial/height restrictions near the Falls."
+      }
+    },
+    "toadStrategy": {
+      "text": "Unhook on your long pull-through pad at the KOA before crossing the North Grand Island Bridges into downtown Niagara Falls or heading across the Lewiston-Queenston Bridge into Ontario, avoiding tight city parking lots and trailer border inspections.",
+      "recommendedGear": {
+        "gearKey": "rv-dash-cam-backup-camera",
+        "reason": "Ideal for monitoring hitch alignment and rear traffic along two-lane Grand Island Blvd during check-in."
+      }
+    },
+    "content": {
+      "overview": "One of the closest full-amenity RV resorts to Niagara Falls, offering 50/30-amp full hookups, KOA Patio sites with outdoor furniture, indoor/outdoor pools, KampK9 dog park, and seasonal shuttle/tour options to the Falls.",
+      "recommendedGear": {
+        "gearKey": "heavy-duty-surge-protector",
+        "reason": "Essential protection for 50-amp pedestals during peak July/August heat waves when the park is at full capacity."
+      },
+      "loopC": "Front & Central 50-Amp Pull-Through & KOA Patio Rows: Up to 80 ft with wide paved/gravel pads and easy slide-out clearance.",
+      "loopsAB": "Rear Shaded Back-In & Standard Hookup Loops: More mature tree cover and closer to the KampK9 area."
+    }
+  },
     {
     "id": "lake-placid-whiteface-koa",
     "name": "Lake Placid / Whiteface Mtn. KOA Holiday",
