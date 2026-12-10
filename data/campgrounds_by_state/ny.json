@@ -1,4 +1,56 @@
 [
+     {
+    "id": "niagaras-lazy-lakes",
+    "name": "Niagara's Lazy Lakes Camping Resort",
+    "ownertype": "Private Campground",
+    "addedDate": "2026-12-10",
+    "updatedDate": null,
+    "ownerVerified": false,
+    "ownerTip": null,
+    "state": "NY",
+    "city": "Lockport",
+    "featured": true,
+    "lat": 43.205885,
+    "lng": -78.853096,
+    "image": "/images/niagaras-lazy-lakes.jpg",
+    "mapImage": "/images/niagaras-lazy-lakes-map.jpg",
+    "address": "4312 Church Rd, Lockport, NY 14094",
+    "gps": "43.2059° N, 78.8531° W",
+    "phone": "+1 (800) 874-2957",
+    "website": "http://www.lazylakes.com/",
+    "summary": "80-acre inland RV resort in Cambria/Lockport roughly 15–20 minutes east of Niagara Falls featuring 270+ sites with 20/30/50-amp full-hookup options, two heated outdoor pools, and two private fishing/boating lakes.",
+    "scorecard": {
+      "maxRigLength": "Up to 65+ ft (Full-hookup pull-through and lakeside back-in sites)",
+      "toadFriendliness": "High — Wide main entrance off Church Road and level pull-through lanes let you unhook your toad cleanly on-site before heading west on NY-104 toward Niagara Falls or Lewiston.",
+      "treeClearance": "Good — Open lawn and pond-side sections with clear overhead sky for slide-outs and Starlink, balanced by mature perimeter shade trees.",
+      "bestBigRigLoops": "50-Amp Full-Hookup Pull-Through & Lakeside Rows (widest turning radii and straightforward sewer/water hookup geometry).",
+      "bestSmallRigLoops": "Back Perimeter & Shaded 30-Amp Sites (quieter setting away from the main lodge and pools)."
+    },
+    "approach": {
+      "title": "Highway Approach & Routing Guidance",
+      "text": "From I-190 North, take Exit 23 (NY-104 East / Ridge Rd) and head east through Lewiston and Cambria, then turn north onto NY-425 (Cambria-Wilson Rd) and east onto two-lane Church Road to 4312 Church Rd (or take NY-104 East directly to Church Rd depending on your approach direction). Stay on primary numbered state routes (NY-104 and NY-425) rather than cutting across narrow rural town roads, and watch for slow-moving farm equipment in Cambria.",
+      "recommendedGear": {
+        "gearKey": "rv-tpms-system",
+        "reason": "Monitors coach and towed-vehicle tire pressures and heat across the rolling rural stretches of NY-104 and NY-425 in Cambria where shoulder pull-offs are narrow."
+      }
+    },
+    "toadStrategy": {
+      "text": "Unhook your toad on your pull-through pad at Lazy Lakes before driving west on NY-104 into Niagara Falls State Park or exploring Historic Lewiston and the Erie Canal locks in Lockport.",
+      "recommendedGear": {
+        "gearKey": "rvibrake3-auxiliary-brake",
+        "reason": "Provides self-calibrating proportional braking for your toad through stop-and-go traffic along NY-104 and steep approaches near the Niagara Escarpment."
+      }
+    },
+    "content": {
+      "overview": "Located in the Town of Cambria between Niagara Falls and Lockport, this 80-acre private resort offers 270+ sites (including 20/30/50-amp full-hookup and water/electric options), two heated swimming pools, a main lodge, and two lakes for fishing and non-motorized boating.",
+      "recommendedGear": {
+        "gearKey": "brass-water-pressure-regulator",
+        "reason": "Protects PEX plumbing lines from pressure spikes on long multi-branch campground water runs across an 80-acre, 270+ site resort."
+      },
+      "loopC": "50-Amp Full-Hookup Pull-Through & Lakeside Sites: Closest to the two fishing lakes, pools, and main lodge with wide big-rig turning radii.",
+      "loopsAB": "Shaded Interior & Back-In 30-Amp Sites: More mature tree canopy and quieter evening spacing away from the main recreation hub."
+    }
+  },
    {
     "id": "four-mile-creek-state-park",
     "name": "Four Mile Creek State Park",
