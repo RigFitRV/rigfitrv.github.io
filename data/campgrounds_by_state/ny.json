@@ -1,4 +1,56 @@
 [
+         {
+    "id": "niagara-falls-campground-lodging",
+    "name": "Niagara Falls Campground & Lodging",
+    "ownertype": "Private Campground",
+    "addedDate": "2026-12-10",
+    "updatedDate": null,
+    "ownerVerified": false,
+    "ownerTip": null,
+    "state": "NY",
+    "city": "Niagara Falls",
+    "featured": true,
+    "lat": 43.096569,
+    "lng": -78.91629,
+    "image": "/images/niagara-falls-campground-lodging.jpg",
+    "mapImage": "/images/niagara-falls-campground-lodging-map.jpg",
+    "address": "2405 Niagara Falls Blvd, Niagara Falls, NY 14304",
+    "gps": "43.0966° N, 78.9163° W",
+    "phone": "+1 (716) 731-3434",
+    "website": "https://www.niagarafallscampground.com/",
+    "summary": "Bridge-free mainland RV park directly along US-62 (Niagara Falls Boulevard) roughly 10 minutes east of Niagara Falls State Park, offering 30/50-amp full-hookup pull-through and back-in sites with direct commercial highway access.",
+    "scorecard": {
+      "maxRigLength": "Up to 65+ ft (Gravel 30/50-amp pull-through and back-in sites)",
+      "toadFriendliness": "High — Wide curb cut directly off US-62 (Niagara Falls Blvd) and level pull-through pads let you unhook on-site without navigating narrow residential streets or Grand Island bridge tolls.",
+      "treeClearance": "Good — Open central pull-through lanes with scattered shade trees along the back and perimeter sections.",
+      "bestBigRigLoops": "Central 50-Amp Full-Hookup Pull-Through Rows (widest entry/exit angles and easiest sewer/water hookup geometry).",
+      "bestSmallRigLoops": "Rear Shaded 30-Amp Back-In Sites (set farther back from US-62 commercial corridor traffic)."
+    },
+    "approach": {
+      "title": "Highway Approach & Routing Guidance",
+      "text": "From I-290, take Exit 3 (US-62 North / Niagara Falls Blvd) and follow US-62 north straight to 2405 Niagara Falls Blvd—a wide, flat multi-lane commercial corridor with no low railroad bridges or parkway restrictions. From I-190, take Exit 22 (US-62 South / Niagara Falls Blvd) east for roughly 3 miles.",
+      "recommendedGear": {
+        "gearKey": "peplink-br1-mini-5g",
+        "reason": "Provides dual-SIM / WAN failover along the US-62 border corridor where heavy tourist traffic congests single-carrier cell towers and prevents accidental Canadian roaming charges."
+      }
+    },
+    "toadStrategy": {
+      "text": "Unhook your toad on your pull-through pad at Niagara Falls Campground before running west on US-62 / Pine Ave straight into Niagara Falls State Park or heading north to Lewiston, keeping your daily driver nimble in downtown tourist parking zones.",
+      "recommendedGear": {
+        "gearKey": "x-chock-wheel-stabilizers",
+        "reason": "Locks tandem trailer or fifth-wheel tires securely on gravel pads so your rig stays rock-solid while you leave it unhitched for all-day Falls excursions."
+      }
+    },
+    "content": {
+      "overview": "Convenient mainland basecamp in Wheatfield featuring 30/50-amp full-hookup sites, pull-throughs, heated pool, camp store, laundry, and immediate proximity to US-62 dining, groceries, and fuel stops just 6 miles from the Falls.",
+      "recommendedGear": {
+        "gearKey": "heavy-duty-dogbone-adapter",
+        "reason": "Lets 30-amp rigs plug safely into 50-amp pull-through pedestals when standard 30-amp sites are booked out during peak summer weekends."
+      },
+      "loopC": "Central 50-Amp Full-Hookup Pull-Throughs: Best for Class A/C coaches and fifth wheels up to 65+ ft with straightforward entry/exit geometry.",
+      "loopsAB": "Rear Shaded 30-Amp Back-In Sites: More tree canopy and quieter overnight spacing away from Niagara Falls Blvd."
+    }
+  },
        {
     "id": "niagara-falls-north-lewiston-koa",
     "name": "Niagara Falls North / Lewiston KOA Journey",
