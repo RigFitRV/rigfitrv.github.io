@@ -1,4 +1,56 @@
 [
+   {
+    "id": "four-mile-creek-state-park",
+    "name": "Four Mile Creek State Park",
+    "ownertype": "State Park",
+    "addedDate": "2026-12-10",
+    "updatedDate": null,
+    "ownerVerified": false,
+    "ownerTip": null,
+    "state": "NY",
+    "city": "Youngstown",
+    "featured": true,
+    "lat": 43.273429,
+    "lng": -78.996113,
+    "image": "/images/four-mile-creek-state-park.jpg",
+    "mapImage": "/images/four-mile-creek-state-park-map.jpg",
+    "address": "1055 Lake Rd, Youngstown, NY 14174",
+    "gps": "43.2734° N, 78.9961° W",
+    "phone": "+1 (716) 745-3802",
+    "website": "https://parks.ny.gov/parks/fourmilecreek/",
+    "summary": "Scenic NY State Park perched on bluffs overlooking Lake Ontario just 20 minutes north of Niagara Falls, offering 270+ spacious electric (30/50-amp) and non-electric sites, dump station access, and bluff-top sunset views near Old Fort Niagara.",
+    "scorecard": {
+      "maxRigLength": "Up to 40+ ft (Generous state park back-in and pull-off gravel/grass pads)",
+      "toadFriendliness": "High — Wide park entrance off Lake Rd (NY-18) and long driveway pads make unhooking straightforward before running south to Lewiston or Niagara Falls.",
+      "treeClearance": "Good — Mostly open meadow and bluff-top loops with scattered shade trees; strong sky visibility for solar and Starlink, though lake breezes can pick up.",
+      "bestBigRigLoops": "Loops A, B & C (30/50-amp electric sites with wide road curves and straightforward backing angles).",
+      "bestSmallRigLoops": "Bluff-Adjacent & Loop D/E Non-Electric Sites (closer to Lake Ontario bluff overlooks and quiet wooded edges)."
+    },
+    "approach": {
+      "title": "Highway Approach & Routing Guidance",
+      "text": "Take I-190 North to Exit 25B (NY-104 / Lewiston), follow NY-104/NY-18F north through Lewiston and Youngstown, and continue onto NY-18 East (Lake Road) to 1055 Lake Rd. Do not use the Niagara Scenic Parkway north of Niagara Falls—New York parkways prohibit commercial vehicles and restrict RV/trailer access with low stone bridges.",
+      "recommendedGear": {
+        "gearKey": "starlink-12v-dc-power-kit",
+        "reason": "Takes advantage of Four Mile Creek's open Lake Ontario bluff sky views for reliable off-grid connectivity—especially on non-electric meadow loops without running a generator or inverter."
+      }
+    },
+    "toadStrategy": {
+      "text": "Unhook your toad on your spacious site pad at Four Mile Creek before driving south on NY-18F/NY-104 into Lewiston or Niagara Falls State Park, keeping your daily driver nimble for village dining and Falls parking.",
+      "recommendedGear": {
+        "gearKey": "blue-ox-tow-bar",
+        "reason": "Non-binding self-aligning arms make quick work of unhooking and re-hitching on natural state-park gravel and grass pads."
+      }
+    },
+    "content": {
+      "overview": "NY State Parks' premier Lake Ontario basecamp in the Niagara Frontier, featuring 30- and 50-amp electric sites (no water/sewer at individual sites; central water fill and dump station on-site), hiking trails, playground, and 5-minute access to Old Fort Niagara.",
+      "recommendedGear": {
+        "gearKey": "andersen-levelers",
+        "reason": "Lets you dial in exact side-to-side level up to 4 inches in one pull-up on uneven state-park gravel and turf pads without stacking blocks."
+      },
+      "loopC": "50-Amp & 30-Amp Electric Loops (Loops A–C): Best for self-contained Class A/C coaches and fifth wheels, offering wide road curves and easy access to bathhouses and the dump station.",
+      "loopsAB": "Non-Electric & Outer Meadow Loops (Loops D–G): Quieter spacing, open sky views, and closest proximity to the Lake Ontario bluff trail."
+    }
+  },
       {
     "id": "htr-niagara",
     "name": "HTR Niagara Campground & Resort",
