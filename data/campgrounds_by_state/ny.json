@@ -1,4 +1,108 @@
 [
+    {
+    "id": "lake-placid-whiteface-koa",
+    "name": "Lake Placid / Whiteface Mtn. KOA Holiday",
+    "ownertype": "Private Campground",
+    "addedDate": "2026-12-10",
+    "updatedDate": null,
+    "ownerVerified": false,
+    "ownerTip": null,
+    "state": "NY",
+    "city": "Wilmington",
+    "featured": true,
+    "lat": 44.384727,
+    "lng": -73.828240,
+    "image": "/images/lake-placid-whiteface-koa.jpg",
+    "mapImage": "/images/lake-placid-whiteface-koa-map.jpg",
+    "address": "5591 NY-86, Wilmington, NY 12997",
+    "gps": "44.3847° N, 73.8282° W",
+    "phone": "+1 (518) 946-7878",
+    "website": "https://koa.com/campgrounds/lake-placid/",
+    "summary": "Full-service Adirondack basecamp along NY-86 in Wilmington featuring Mountainside and Riverside sections with full-hookup 50-amp pull-through and back-in sites for rigs up to 45 feet, minutes from Whiteface Mountain and Lake Placid.",
+    "scorecard": {
+      "maxRigLength": "Up to 45 ft (Pull-thru and back-in full hookups)",
+      "toadFriendliness": "High — Two separate check-in entrances on NY-86 and pull-through lanes simplify unhooking before exploring Whiteface Veterans' Memorial Highway or Lake Placid.",
+      "treeClearance": "Moderate-to-Good — Open interior lanes in the expanded Riverside section; mixed pine and birch canopy on Mountainside loops requiring careful slide-out positioning.",
+      "bestBigRigLoops": "Riverside Full-Hookup Pull-Throughs (5636 NY-86 entrance) for easiest level access and 50-amp service.",
+      "bestSmallRigLoops": "Mountainside Back-In & Water/Electric sites near the camp store and KampK9 dog park."
+    },
+    "approach": {
+      "title": "Highway Approach & Routing Guidance",
+      "text": "From I-87 Exit 30, take NY-73 West, turn right onto NY-9N North through Jay, then turn left onto NY-86 West into Wilmington. Avoid shortcuts over steep local mountain passes and watch for cyclist traffic along NY-86 through Wilmington Notch.",
+      "recommendedGear": {
+        "gearKey": "garmin-rv-890",
+        "reason": "Keeps Class A/C and fifth-wheel rigs on state-numbered truck routes (NY-73/9N/86) rather than narrow Adirondack town roads."
+      }
+    },
+    "toadStrategy": {
+      "text": "Check in at the designated NY-86 office (5591 NY-86 for Mountainside; 5636 NY-86 for Riverside) and unhook your toad on your pull-through pad or staging pull-off before driving up the 5-mile Whiteface Veterans' Memorial Highway toll road (not recommended with trailers or large RVs).",
+      "recommendedGear": {
+        "gearKey": "rv-dash-cam-backup-camera",
+        "reason": "Essential for monitoring your tow bar and backing into wooded Adirondack pads along the Ausable River."
+      }
+    },
+    "content": {
+      "overview": "Split into Mountainside (5591 NY-86) and expanded Riverside (5636 NY-86) along the West Branch of the Ausable River, offering 50/30/20-amp full hookups, KampK9 dog park, and river kayak access.",
+      "recommendedGear": {
+        "gearKey": "heavy-duty-surge-protector",
+        "reason": "Protects sensitive RV electronics against summer peak voltage sags across older and expanded 50-amp Adirondack pedestals."
+      },
+      "loopC": "Riverside Section (5636 NY-86): Newer full-hookup pull-through sites with wider turning radii, 50-amp service, and direct Ausable River access.",
+      "loopsAB": "Mountainside Section (5591 NY-86): Shaded pine and birch loops closer to the main camp store, cabins, playground, and family activity zone."
+    }
+  },
+  {
+    "id": "camp-whiteface-mountain",
+    "name": "Camp Whiteface Mountain",
+    "ownertype": "Private Campground",
+    "addedDate": "2026-12-10",
+    "updatedDate": null,
+    "ownerVerified": false,
+    "ownerTip": null,
+    "state": "NY",
+    "city": "Wilmington",
+    "featured": true,
+    "lat": 44.363706,
+    "lng": -73.835589,
+    "image": "/images/camp-whiteface-mountain.jpg",
+    "mapImage": "/images/camp-whiteface-mountain-map.jpg",
+    "address": "77 Fox Farm Rd, Wilmington, NY 12997",
+    "gps": "44.3637° N, 73.8356° W",
+    "phone": "+1 (518) 946-7705",
+    "website": "https://campwhitefacemountain.com/",
+    "summary": "Classic pine-wooded Adirondack campground off Fox Farm Road in Wilmington accommodating RVs up to 70 feet with 50-amp hookups, quiet stargazing, and immediate access to Whiteface Mountain and Ausable River fishing.",
+    "scorecard": {
+      "maxRigLength": "Up to 70 ft (Spacious wooded RV and extended-stay sites)",
+      "toadFriendliness": "Moderate-to-High — Wide 70-ft pads allow keeping a toad connected overnight or unhooking cleanly on-site before heading to Lake Placid or High Falls Gorge.",
+      "treeClearance": "Moderate — Set beneath towering Adirondack pines; watch overhanging limbs along Fox Farm Road and when extending tall roof A/C units or Starlink masts.",
+      "bestBigRigLoops": "Main Gravel RV Loop (50-amp sites accommodating up to 70-ft combined rig and toad length).",
+      "bestSmallRigLoops": "Outer Wooded & Tent-Adjacent Pads for maximum pine privacy and campfire seclusion."
+    },
+    "approach": {
+      "title": "Highway Approach & Routing Guidance",
+      "text": "From I-87 (Exit 30 via NY-73/NY-9N/NY-86 from the south, or Exit 34 via NY-9N/NY-86 from the north), head out of Wilmington center onto Fox Farm Road to 77 Fox Farm Rd. Swing wide onto Fox Farm Road with long trailers or Class A coaches and watch for low pine boughs near the entrance.",
+      "recommendedGear": {
+        "gearKey": "garmin-rv-890",
+        "reason": "Prevents consumer GPS apps from routing big rigs onto narrow Adirondack seasonal roads around Wilmington and Jay."
+      }
+    },
+    "toadStrategy": {
+      "text": "Pull straight into your 70-ft pad and unhook on flat gravel before tackling the steep switchbacks of Whiteface Veterans' Memorial Highway or tight village parking in Lake Placid.",
+      "recommendedGear": {
+        "gearKey": "rv-dash-cam-backup-camera",
+        "reason": "Helps spot low pine branches and tree trunks when maneuvering long rigs under heavy timber canopy."
+      }
+    },
+    "content": {
+      "overview": "A quieter, nature-focused alternative to busy resort parks—open May 1 through October 15 with 50-amp electric, spacious wooded pads up to 70 feet, a dog park, and quick access to the Ausable River and High Falls Gorge.",
+      "recommendedGear": {
+        "gearKey": "tri-lynx-blocks",
+        "reason": "Useful for dialing in side-to-side level on natural gravel and pine-needle mountain pads."
+      },
+      "loopC": "Main 50-Amp Big-Rig & Extended-Stay Sites: Wide gravel pads up to 70 ft capable of accommodating Class A coaches, fifth wheels, and attached toads.",
+      "loopsAB": "Wooded Back-In & Primitive Tent-Adjacent Sites: Secluded pads tucked beneath mature Adirondack pines for smaller Class B/C rigs and travel trailers."
+    }
+  },
   {
   "id": "back-bay-campground",
   "name": "Back Bay Campground",
