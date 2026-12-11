@@ -1,4 +1,56 @@
 [
+          {
+    "id": "misty-mountain-camp-resort",
+    "name": "Misty Mountain Camp Resort",
+    "ownertype": "Private Campground",
+    "addedDate": "2026-12-11",
+    "updatedDate": null,
+    "ownerVerified": false,
+    "ownerTip": null,
+    "state": "VA",
+    "city": "Greenwood",
+    "featured": true,
+    "lat": 38.040036,
+    "lng": -78.739941,
+    "image": "/images/misty-mountain-camp-resort.jpg",
+    "mapImage": "/images/misty-mountain-camp-resort-map.jpg",
+    "address": "56 Misty Mountain Rd, Greenwood, VA 22943",
+    "gps": "38.0400° N, 78.7399° W",
+    "phone": "+1 (540) 456-6409",
+    "website": "https://www.mistymountaincampresort.com/",
+    "summary": "Full-hookup mountain foothill resort just 1 mile off I-64 Exit 107 at the eastern base of Afton Mountain and Rockfish Gap, serving as the premier big-rig staging camp where Skyline Drive meets the northern terminus of the Blue Ridge Parkway.",
+    "scorecard": {
+      "maxRigLength": "Up to 70+ ft (Gravel 30/50-amp full-hookup pull-throughs and hillside terrace sites)",
+      "toadFriendliness": "High — Immediate 1-mile hop from I-64 Exit 107 via US-250 makes unhooking on-site straightforward before running the toad up Afton Mountain to Rockfish Gap.",
+      "treeClearance": "Good — Open meadow and upper terrace pull-through rows offer clear overhead lanes; lower creekside and wooded loops feature mature hardwood canopy.",
+      "bestBigRigLoops": "Upper Pull-Through 50-Amp Full-Hookup Sites (longest level gravel runs and widest internal turns for 40–45 ft motorhomes and fifth wheels).",
+      "bestSmallRigLoops": "Creekside & Wooded 30-Amp Sites (shaded foothill sites suited to campervans and smaller travel trailers)."
+    },
+    "approach": {
+      "title": "Highway Approach & Routing Guidance",
+      "text": "From I-64, take Exit 107 (US-250 / Crozet / Yancey Mills), head west on US-250 (Rockfish Gap Turnpike) for 0.8 miles, and turn left onto Misty Mountain Road—avoiding the steep 6% climb over Afton Mountain until your rig is parked. Critical Warning: Do not take narrow secondary backroads (such as Route 610 / Greenwood Station Rd) with a long trailer; stay on US-250 directly from Exit 107.",
+      "recommendedGear": {
+        "gearKey": "rv-tpms-system",
+        "reason": "Essential before tackling the sustained 6% Afton Mountain grade on I-64 / US-250 between Waynesboro and Crozet."
+      }
+    },
+    "toadStrategy": {
+      "text": "Unhook your toad on your pull-through pad at Misty Mountain, then drive 6 miles west up US-250 to Rockfish Gap (Mile 0 of the Blue Ridge Parkway / Mile 105.4 of Skyline Drive) to explore both scenic parkways without hauling your coach over steep ridge grades.",
+      "recommendedGear": {
+        "gearKey": "rvibrake3-auxiliary-brake",
+        "reason": "Provides proportional braking control on your toad when descending Afton Mountain's steep grades."
+      }
+    },
+    "content": {
+      "overview": "50-acre Blue Ridge foothill resort with 30/50-amp full hookups, swimming pool, fishing pond, camp store, laundry, and easy access to Charlottesville, Monticello, and Rockfish Gap.",
+      "recommendedGear": {
+        "gearKey": "tri-lynx-blocks",
+        "reason": "Modular leveling blocks help dial in side-to-side pitch on terraced foothill gravel pads."
+      },
+      "loopC": "Upper 50-Amp Pull-Through Rows: Longest level pads and widest turning radii for big rigs.",
+      "loopsAB": "Lower Creekside & Wooded Back-In Sites: Shady foothill spots ideal for shorter rigs."
+    }
+  },
         {
     "id": "luray-rv-resort-shenandoah-river",
     "name": "Luray RV Resort on Shenandoah River",
