@@ -1,4 +1,37 @@
 [
+      {
+    "id": "shenandoah-valley-blue-ridge-camping",
+    "slug": "shenandoah-valley-blue-ridge",
+    "eyebrow": "Regional RV Travel Guide • Shenandoah Valley & Blue Ridge",
+    "title": "Shenandoah Valley & Blue Ridge Parkway RV Navigation & Camping Guide",
+    "subtitle": "Big Rig Tunnel Clearances, Mountain Grades & Full-Hookup Valley Basecamps",
+    "lead": "Navigate Skyline Drive's 12'8\" Marys Rock Tunnel restriction, sustained 6–7% mountain gap grades, and Virginia's premier Blue Ridge dry camps and riverfront RV resorts with confidence.",
+    "region": "Shenandoah Valley & Blue Ridge Parkway",
+    "state": "VA",
+    "lat": 38.5162,
+    "lng": -78.5844,
+    "image": "/images/shenandoah-valley-blue-ridge-guide.jpg",
+    "summary": "Expert RV camping and routing guide for Virginia's Shenandoah Valley and northern Blue Ridge Parkway corridor, featuring verified tunnel clearances, steep-grade bypasses, and six curated campgrounds from Luray to Bedford.",
+    "featuredCampgroundIds": [
+      "big-meadows-campground",
+      "spacious-skies-shenandoah-views",
+      "luray-rv-resort-shenandoah-river",
+      "misty-mountain-camp-resort",
+      "peaks-of-otter-campground",
+      "endless-caverns-rv-resort"
+    ],
+    "introHtml": "<h2>🌲 Why Shenandoah Valley &amp; the Blue Ridge Parkway are Elite RV Destinations</h2><p>Few corridors in the eastern United States match the pairing of Virginia's Shenandoah Valley floor and the Blue Ridge crest. RVers can stage a 40-foot coach in full hookups along the South Fork of the Shenandoah River or at the base of Massanutten Mountain, then unhook a towed vehicle to cruise 105 miles of Skyline Drive and the northern Blue Ridge Parkway—where Virginia's 217-mile stretch remains free of entrance fees and low stone tunnels.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>Success in this corridor comes down to respecting vertical tunnel limits on Skyline Drive and choosing the right east–west mountain gap when crossing between I-81 and US-340 or US-29.</p><h3>Key Highway Approaches &amp; Clearances</h3><ul><li><strong>Marys Rock Tunnel (Skyline Drive Mile 32.2):</strong> Enforces a strict <strong>12'8\" maximum clearance</strong> across both lanes just south of Thornton Gap. Tall Class A coaches, fifth wheels, and high-profile Class C rigs entering from Front Royal (Mile 0) cannot pass south to Big Meadows; enter at <strong>Thornton Gap (US-211, Mile 31.5)</strong> or <strong>Swift Run Gap (US-33, Mile 65.5, 13'6\" canopy)</strong> instead.</li><li><strong>US-211 (New Market Gap / Massanutten Mountain):</strong> Four-lane divided highway connecting I-81 Exit 264 to Luray with sustained <strong>7% grades</strong>—use low gear and engine/exhaust braking on descents.</li><li><strong>I-64 &amp; US-250 (Afton Mountain / Rockfish Gap):</strong> Sustained <strong>6% grade</strong> climbing to Skyline Drive Mile 105.4 and Blue Ridge Parkway Mile 0; stage in the eastern foothills at Greenwood before running a toad up the ridge.</li><li><strong>VA-43 (Peaks Road to Blue Ridge Parkway Mile 85.9):</strong> Steep, winding mountain approach from US-460 in Bedford to Peaks of Otter; keep speeds controlled and avoid narrow county shortcuts.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Set up basecamp in full hookups on the valley floor in Luray, New Market, or Greenwood, drop your toad on level pads, and explore Skyline Drive and the Blue Ridge Parkway unencumbered without worrying about 35 mph ridge pull-offs or steep switchbacks.</blockquote>",
+    "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Dry Camping vs. Valley Full Hookups:</strong> National Park campgrounds along Skyline Drive (Big Meadows) and the Blue Ridge Parkway (Peaks of Otter) offer zero electric, water, or sewer hookups—arrive with fresh tanks topped off and rely on solar/lithium banks or posted generator hours. Private valley resorts in Luray, New Market, and Greenwood provide 30/50-amp full hookups.</li><li><strong>Sloped Mountain &amp; Foothill Pads:</strong> Terraced mountainside resorts and ridge-top national park loops frequently feature noticeable side-to-side or fore-aft pitch; bring modular leveling ramps to stabilize refrigerators and tow-bar disconnects.</li><li><strong>Cellular Coverage &amp; Ridge Shadows:</strong> Carrier signals drop sharply inside narrow valley hollows, along the western base of Massanutten Mountain, and under dense Blue Ridge hardwood canopy—a roof-mounted cellular booster or unobstructed northern sky view for Starlink is essential for remote work and weather routing.</li></ul>",
+    "recommendedGearKeys": [
+      "rvibrake3-auxiliary-brake",
+      "garmin-rv-890",
+      "andersen-levelers",
+      "weboost-drive-reach-rv"
+    ],
+    "gearNote": "Essential toad braking for 6–7% Blue Ridge grades, RV-specific tunnel/grade GPS routing, rapid ramp leveling, and mountain cellular signal boosting.",
+    "updatePrompt": "Encountered a new low-hanging branch, road construction detour, or updated site layout in the Shenandoah Valley or Blue Ridge Parkway corridor?",
+    "publishedDate": "2026-12-11"
+  },
     {
     "id": "niagara-falls-frontier-camping",
     "slug": "niagara-falls-frontier",
