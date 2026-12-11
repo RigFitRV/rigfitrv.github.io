@@ -1,4 +1,56 @@
 [
+            {
+    "id": "peaks-of-otter-campground",
+    "name": "Peaks of Otter Campground",
+    "ownertype": "National Park",
+    "addedDate": "2026-12-11",
+    "updatedDate": null,
+    "ownerVerified": false,
+    "ownerTip": null,
+    "state": "VA",
+    "city": "Bedford",
+    "featured": true,
+    "lat": 37.443558,
+    "lng": -79.60515,
+    "image": "/images/peaks-of-otter-campground.jpg",
+    "mapImage": "/images/peaks-of-otter-campground-map.jpg",
+    "address": "10454 Peaks Rd, Bedford, VA 24523",
+    "gps": "37.4436° N, 79.6052° W",
+    "phone": "+1 (540) 586-7321",
+    "website": "https://www.recreation.gov/camping/campgrounds/233403",
+    "summary": "Flagship Virginia Blue Ridge Parkway campground at Milepost 85.9 nestled beneath Sharp Top Mountain beside Abbott Lake, offering dry camping (no hookups) with potable water spigots, an RV dump station, and dedicated oversized RV loops.",
+    "scorecard": {
+      "maxRigLength": "Up to 45–50 ft on select RV-loop pads (Verify exact site length on Recreation.gov; no electric/water/sewer hookups)",
+      "toadFriendliness": "Moderate — Winding 45 mph Blue Ridge Parkway approach and steep VA-43 grades mean unhooking on your pad before exploring Sharp Top, Bedford, or Roanoke is strongly recommended.",
+      "treeClearance": "Moderate — Mature Blue Ridge hardwood forest; outer RV-loop pads have wider driveway aprons, while inner tent loops have tight turns and low branches.",
+      "bestBigRigLoops": "RV Loops A & B (Designated RV loops with longer asphalt back-in/pull-off pads and wider turn radii near the dump station).",
+      "bestSmallRigLoops": "Loop C (Quieter interior sites suited for campervans and compact trailers)."
+    },
+    "approach": {
+      "title": "Highway Approach & Routing Guidance",
+      "text": "From US-460 in Bedford, take VA-43 North (Peaks Road) 10 miles directly to the Blue Ridge Parkway interchange at Milepost 85.9 (steep, winding mountain climb with sharp curves—use low gear and watch brakes on descent). Alternatively, enter the Blue Ridge Parkway from US-60 (Milepost 45.6) or US-501 (Milepost 63.6) and cruise the ridge to Milepost 85.9; verify your rig height against the Bluff Mountain Tunnel (Milepost 53.1) clearance before approaching from the north.",
+      "recommendedGear": {
+        "gearKey": "garmin-rv-890",
+        "reason": "Alerts drivers to Blue Ridge Parkway tunnel clearances and steep switchbacks on VA-43."
+      }
+    },
+    "toadStrategy": {
+      "text": "Unhook your toad on your designated RV-loop pad at Peaks of Otter before driving the Blue Ridge Parkway overlooks or descending VA-43 into Bedford for supplies.",
+      "recommendedGear": {
+        "gearKey": "rvibrake3-auxiliary-brake",
+        "reason": "Crucial braking support when towing down VA-43's sustained mountain grades toward US-460."
+      }
+    },
+    "content": {
+      "overview": "Operating seasonally (typically May through late October), Peaks of Otter features ~140 wooded sites, flush restrooms, potable water fill, RV dump station, and walking access to Abbott Lake, Peaks of Otter Lodge dining, and Sharp Top trailheads.",
+      "recommendedGear": {
+        "gearKey": "andersen-levelers",
+        "reason": "Essential for leveling motorhomes and trailers on sloped mountain asphalt pads."
+      },
+      "loopC": "RV Loops A & B: Wider asphalt pads and turning clearance for motorhomes and travel trailers.",
+      "loopsAB": "Loop C and Tighter Wooded Spurs: Best suited to campervans and small travel trailers."
+    }
+  },
           {
     "id": "misty-mountain-camp-resort",
     "name": "Misty Mountain Camp Resort",
