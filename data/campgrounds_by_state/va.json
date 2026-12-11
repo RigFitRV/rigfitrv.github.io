@@ -1,4 +1,56 @@
 [
+  {
+    "id": "endless-caverns-rv-resort",
+    "name": "Endless Caverns RV Resort",
+    "ownertype": "Private Campground",
+    "addedDate": "2026-12-11",
+    "updatedDate": null,
+    "ownerVerified": false,
+    "ownerTip": null,
+    "state": "VA",
+    "city": "New Market",
+    "featured": true,
+    "lat": 38.595502,
+    "lng": -78.673269,
+    "image": "/images/endless-caverns-rv-resort.jpg",
+    "mapImage": "/images/endless-caverns-rv-resort-map.jpg",
+    "address": "1800 Endless Caverns Rd, New Market, VA 22844",
+    "gps": "38.5955° N, 78.6733° W",
+    "phone": "+1 (540) 896-2283",
+    "website": "https://endlesscaverns.com/",
+    "summary": "265-acre terraced mountainside RV resort tucked against the western base of Massanutten Mountain just south of New Market, featuring full-hookup gravel pull-throughs and hillside pads with mandatory staff escorts up steep internal grades and direct cavern tours on-site.",
+    "scorecard": {
+      "maxRigLength": "Up to 65+ ft (Gravel 30/50-amp full-hookup pull-throughs and hillside terrace sites; internal grades and tight forested turns require guided staff escort)",
+      "toadFriendliness": "Moderate — Steep 1.5-mile approach climb up Endless Caverns Road and pitched internal mountainside loops make unhooking at your site essential before crossing US-211 over Massanutten Mountain into Luray and Skyline Drive.",
+      "treeClearance": "Moderate — Shaded mountain forest setting with mature hardwood canopy along upper terrace loops; lower meadow/pond pull-through rows offer wider overhead openings.",
+      "bestBigRigLoops": "Lower Meadow & Pond-Side 50-Amp Pull-Through Rows (easiest grade transition, widest turning radii, and least steep internal climb for 40–45 ft Class A coaches and fifth wheels).",
+      "bestSmallRigLoops": "Upper Hillside Terrace 30/50-Amp Sites (panoramic Shenandoah Valley sunset views suited to shorter travel trailers and campervans comfortable with steeper internal grades)."
+    },
+    "approach": {
+      "title": "Highway Approach & Routing Guidance",
+      "text": "From I-81, take Exit 257 (US-11 North / Mauzy), follow US-11 North toward New Market for roughly 4 miles, and turn right onto Endless Caverns Road (State Route 793) for a steep 1.5-mile climb into the gated resort entrance. Critical Warnings: Standard consumer GPS apps frequently route rigs from the north onto narrow backroads that dead-end at a locked secondary gate—always approach via US-11 to Endless Caverns Road, and wait at the welcome center for a staff escort before climbing the steep internal hillside loops.",
+      "recommendedGear": {
+        "gearKey": "rvibrake3-auxiliary-brake",
+        "reason": "Provides proportional braking control on your towed vehicle when climbing and descending the steep 1.5-mile Endless Caverns Road approach and nearby US-211 Massanutten Mountain grades."
+      }
+    },
+    "toadStrategy": {
+      "text": "Unhook your toad on your assigned site immediately after your staff-escorted arrival, then use your toad to run 4 miles north to New Market and climb US-211 East over Massanutten Mountain (~7% grade) to Thornton Gap (Mile 31.5) without dragging a trailer or coach across steep ridge switchbacks.",
+      "recommendedGear": {
+        "gearKey": "andersen-levelers",
+        "reason": "Fast drive-on ramp leveling lets you stabilize pitched mountainside gravel pads quickly so your tow bar unhooks cleanly without binding."
+      }
+    },
+    "content": {
+      "overview": "Operating seasonally (late March through mid-November), this 142-site mountain resort sits adjacent to the living Endless Caverns cave system and offers 30/50-amp full hookups, swimming pool, catch-and-release fishing pond, pickleball, hiking/mountain biking trails, and guided cave tours.",
+      "recommendedGear": {
+        "gearKey": "weboost-drive-reach-rv",
+        "reason": "Boosts weak cellular signals tucked against the western foothills of Massanutten Mountain where ridge shadows and heavy hardwood canopy drop carrier bars."
+      },
+      "loopC": "Lower Pond-Side & Meadow 50-Amp Pull-Throughs: Gentler grade, wider turns, and best clearance for big rigs.",
+      "loopsAB": "Upper Hillside Wooded Terrace Sites: Steeper climb and tighter wooded angles rewarded with elevated valley views."
+    }
+  },
             {
     "id": "peaks-of-otter-campground",
     "name": "Peaks of Otter Campground",
