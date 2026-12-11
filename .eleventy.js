@@ -114,29 +114,4 @@ module.exports = function(eleventyConfig) {
 
   // Format YYYY-MM-DD as "Nov 2026" for the Updated freshness pill
   eleventyConfig.addFilter("shortMonthYear", function(dateStr) {
-    if (!dateStr) return "";
-    const [year, month] = dateStr.split("-");
-    const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-    return `${months[parseInt(month, 10) - 1]} ${year}`;
-  });
-
-  return {
-    dir: {
-      input: "src",
-      includes: "_includes",
-      data: "../data",
-      output: "_site"
-    },
-    templateFormats: ["njk", "html", "md"],
-    htmlTemplateEngine: "njk"
-  };
-  eleventyConfig.addFilter("shuffle", function (array) {
-    if (!Array.isArray(array)) return [];
-    const shuffled = [...array];
-    for (let i = shuffled.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
-    }
-    return shuffled;
-  });
-};
+    if (!dateStr)
