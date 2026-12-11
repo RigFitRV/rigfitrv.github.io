@@ -256,7 +256,7 @@ permalink: "g/{{ guide.slug }}.html"
       margin: 0.35rem 0 1.75rem;
     }
 
-    /* Technical Pillar Callout Box */
+    /* Technical Pillar Callout Box (2x2 Grid for 4 Featured Technical Guides) */
     .pillar-callout-box {
       background-color: #f8fafc;
       border: 1px solid #cbd5e1;
@@ -277,7 +277,7 @@ permalink: "g/{{ guide.slug }}.html"
     }
     .pillar-links-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 0.85rem;
     }
     @media (max-width: 680px) {
@@ -290,23 +290,35 @@ permalink: "g/{{ guide.slug }}.html"
       background: #ffffff;
       border: 1px solid #e2e8f0;
       border-radius: 6px;
-      padding: 0.85rem;
-      display: block;
-      transition: border-color 0.15s ease;
+      padding: 0.9rem 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
     }
     .pillar-link-card:hover {
       border-color: #2563eb;
+      box-shadow: 0 2px 6px rgba(37, 99, 235, 0.08);
     }
-    .pillar-link-card span {
-      font-size: 0.74rem;
+    .pillar-link-kicker {
+      font-size: 0.72rem;
       font-weight: 700;
       text-transform: uppercase;
+      letter-spacing: 0.03em;
       display: block;
+      color: #2563eb;
     }
     .pillar-link-card h4 {
-      margin: 0.25rem 0 0;
+      margin: 0.3rem 0 0.35rem;
       color: #0f172a;
-      font-size: 0.94rem;
+      font-size: 0.96rem;
+      line-height: 1.32;
+    }
+    .pillar-link-card p {
+      margin: 0;
+      font-size: 0.8rem;
+      color: #64748b;
+      line-height: 1.4;
     }
 
     /* Compact Horizontal Community Intelligence Box matching Campground Pages */
@@ -431,23 +443,31 @@ permalink: "g/{{ guide.slug }}.html"
       <p class="affiliate-note"><em>Disclosure: As an Amazon Associate, RigFitRV earns from qualifying purchases at no extra cost to you.</em></p>
       {% endif %}
 
-      {% if guide.featuredCampgroundIds and guide.featuredCampgroundIds.length > 0 %}
+      {% set techGuides = [] %}
+      {% for g in guides %}
+        {% if (not g.featuredCampgroundIds or g.featuredCampgroundIds.length == 0) and g.id != guide.id %}
+          {% set techGuides = (techGuides.push(g), techGuides) %}
+        {% endif %}
+      {% endfor %}
+
+      {% if techGuides.length > 0 %}
+      {% set shuffledTechGuides = techGuides | shuffle %}
       <div class="pillar-callout-box">
         <h3>🛠️ Essential RV Systems &amp; Routing Guides</h3>
-        <p>Before hitting the road to regional campgrounds, ensure your rig's dimensions, electrical demands, and plumbing setups are verified against local infrastructure limits.</p>
+        <p>Before hitting the road, verify your rig's dimensions, power setup, water protection, and off-grid connectivity against real-world campground limits:</p>
         <div class="pillar-links-grid">
-          <a href="/g/rv-towing-routing-logistics/" class="pillar-link-card">
-            <span style="color: #2563eb;">Clearances &amp; Routing</span>
-            <h4>Towing &amp; Routing Logistics &rarr;</h4>
-          </a>
-          <a href="/g/rv-electrical-power-management/" class="pillar-link-card">
-            <span style="color: #d97706;">Power &amp; Voltage Sags</span>
-            <h4>Electrical &amp; Power Guide &rarr;</h4>
-          </a>
-          <a href="/g/rv-water-plumbing-management/" class="pillar-link-card">
-            <span style="color: #059669;">Pressure &amp; Filtration</span>
-            <h4>Water &amp; Plumbing Hub &rarr;</h4>
-          </a>
+          {% set accentColors = ["#2563eb", "#d97706", "#059669", "#7c3aed"] %}
+          {% for tech in shuffledTechGuides %}
+            {% if loop.index0 < 4 %}
+            <a href="/g/{{ tech.slug }}/" class="pillar-link-card">
+              <div>
+                <span class="pillar-link-kicker" style="color: {{ accentColors[loop.index0] }};">Technical Pillar Guide</span>
+                <h4>{{ tech.title }} &rarr;</h4>
+              </div>
+              <p>{{ tech.summary }}</p>
+            </a>
+            {% endif %}
+          {% endfor %}
         </div>
       </div>
       {% endif %}
