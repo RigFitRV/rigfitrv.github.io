@@ -19,7 +19,8 @@
   "MD": { "name": "Maryland", "intro": "Explore ground-truth RV campground guides across Maryland's Chesapeake Bay peninsula, Atlantic coast resorts, and Catoctin Mountain state parks. Verify bridge clearances, sandy pad firmness, and big-rig approach routes before you hitch up." },
   "NJ": { "name": "New Jersey", "intro": "Navigate New Jersey's Pine Barrens, Delaware Bayshore, and Cape May coastal campgrounds with verified rig length limits, tree canopy clearance notes, and highway approach guidance." },
   "NY": { "name": "New York", "intro": "Plan your New York RV trip across the Catskills, Hudson Valley, Adirondacks, and Finger Lakes with verified parkway height warnings, steep grade notes, and pull-through pad dimensions." },
-  "PA": { "name": "Pennsylvania", "intro": "Discover big-rig verified campgrounds across Lancaster Amish Country, the Pocono Mountains, Delaware Water Gap, and Central Pennsylvania with detailed mountain grade and turn-radius logistics." }
+  "PA": { "name": "Pennsylvania", "intro": "Discover big-rig verified campgrounds across Lancaster Amish Country, the Pocono Mountains, Delaware Water Gap, and Central Pennsylvania with detailed mountain grade and turn-radius logistics." },
+  "VA": { "name": "Virginia", "intro": "Plan your Virginia RV journey across the Shenandoah Valley, Skyline Drive, Blue Ridge Parkway, and Chesapeake Bay coast with verified tunnel height clearances, steep mountain grade warnings, and big-rig site dimensions." }
 } %}
 {% set currentState = stateInfo[stateCode] or { "name": stateCode, "intro": "Verified RV campground clearances, max rig lengths, and approach routing guides across " + stateCode + "." } %}
 {% set stateCamps = campgrounds | byState(stateCode) | sortByRecency %}
