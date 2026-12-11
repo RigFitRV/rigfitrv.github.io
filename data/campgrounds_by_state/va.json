@@ -1,4 +1,56 @@
 [
+      {
+    "id": "spacious-skies-shenandoah-views",
+    "name": "Spacious Skies Shenandoah Views",
+    "ownertype": "Private Campground",
+    "addedDate": "2026-12-11",
+    "updatedDate": null,
+    "ownerVerified": false,
+    "ownerTip": null,
+    "state": "VA",
+    "city": "Luray",
+    "featured": true,
+    "lat": 38.700887,
+    "lng": -78.43803,
+    "image": "/images/spacious-skies-shenandoah-views.jpg",
+    "mapImage": "/images/spacious-skies-shenandoah-views-map.jpg",
+    "address": "3402 Kimball Rd, Luray, VA 22835",
+    "gps": "38.7009° N, 78.4380° W",
+    "phone": "+1 (540) 743-7222",
+    "website": "https://spaciousskiescampgrounds.com/shenandoah-views/",
+    "summary": "Ridge-perched full-hookup RV campground northeast of Luray off US-340 and Kimball Road overlooking the Massanutten Mountain range and Page Valley, providing a tunnel-free valley basecamp minutes from Thornton Gap and Luray Caverns.",
+    "scorecard": {
+      "maxRigLength": "Up to 65+ ft (Terraced gravel 30/50-amp pull-through and back-in sites)",
+      "toadFriendliness": "High — Easy access off US-340 via Kimball Road lets you drop your toad on-site before running south to US-211 East and Thornton Gap onto Skyline Drive.",
+      "treeClearance": "Good — Terraced open-sky ridge pads have wide sightlines and minimal low canopy over main pull-through lanes; perimeter wooded rows offer heavier shade.",
+      "bestBigRigLoops": "Upper Terraced 50-Amp Full-Hookup Pull-Through Rows (longest level pads, sweeping Massanutten views, and easiest entry/exit sweep).",
+      "bestSmallRigLoops": "Lower Wooded 30-Amp Back-In Sites (tucked into the trees with quieter perimeter privacy)."
+    },
+    "approach": {
+      "title": "Highway Approach & Routing Guidance",
+      "text": "From I-81 South (Front Royal), take Exit 300 onto I-66 East to Exit 6 (US-340 South) and follow US-340 South through Rileyville to Kimball Road (State Route 660) on the east side, then turn onto Kimball Road to 3402 Kimball Rd—completely bypassing Skyline Drive's 12'8\" Marys Rock Tunnel. From I-81 North (New Market), take Exit 264 (US-211 East) over Massanutten Mountain (~7% grade) to Luray, merge onto US-340 North for ~3 miles, and turn right onto Kimball Road.",
+      "recommendedGear": {
+        "gearKey": "rv-tpms-system",
+        "reason": "Monitors tire temperatures and pressure spikes while climbing and descending Massanutten Mountain's sustained 7% grades on US-211 or rolling US-340 ridges."
+      }
+    },
+    "toadStrategy": {
+      "text": "Unhook your toad on your terraced pull-through site at Spacious Skies before running 3 miles south on US-340 to US-211 East and climbing 9 miles up to enter Skyline Drive at Thornton Gap (Mile 31.5), keeping your motorhome or fifth wheel parked in full hookups.",
+      "recommendedGear": {
+        "gearKey": "blue-ox-tow-bar",
+        "reason": "Non-binding tow bar release makes unhooking on slightly sloped mountain resort aprons fast and bind-free."
+      }
+    },
+    "content": {
+      "overview": "Full-service mountain-view resort featuring 30/50-amp full-hookup RV sites, heated swimming pool, jumping pillow, camp store, laundry, and panoramic Blue Ridge/Massanutten sunsets just minutes from Luray Caverns and Thornton Gap.",
+      "recommendedGear": {
+        "gearKey": "starlink-rv-ladder-mount",
+        "reason": "Elevated roof-ladder pole mount clears surrounding ridge lines and neighboring rigs for unobstructed northern sky visibility."
+      },
+      "loopC": "Upper Terraced 50-Amp Full-Hookup Pull-Throughs: Best for Class A coaches and fifth wheels up to 65+ ft with open sky for Starlink.",
+      "loopsAB": "Lower Wooded 30-Amp Back-In Sites: More shade and tucked into quieter wooded rows."
+    }
+  },
     {
     "id": "big-meadows-campground",
     "name": "Big Meadows Campground",
