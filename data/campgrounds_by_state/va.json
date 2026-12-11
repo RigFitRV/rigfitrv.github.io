@@ -1,0 +1,54 @@
+[
+    {
+    "id": "big-meadows-campground",
+    "name": "Big Meadows Campground",
+    "ownertype": "National Park",
+    "addedDate": "2026-12-11",
+    "updatedDate": null,
+    "ownerVerified": false,
+    "ownerTip": null,
+    "state": "VA",
+    "city": "Stanley",
+    "featured": true,
+    "lat": 38.5286,
+    "lng": -78.4369,
+    "image": "/images/big-meadows-campground.jpg",
+    "mapImage": "/images/big-meadows-campground-map.jpg",
+    "address": "304 Big Meadows Access Rd, Stanley, VA 22851",
+    "gps": "38.5286° N, 78.4369° W",
+    "phone": "+1 (540) 999-3500",
+    "website": "https://www.nps.gov/shen/planyourvisit/big-meadows-campground.htm",
+    "summary": "High-elevation (3,629 ft) central Skyline Drive campground at Mile 51.2 in Shenandoah National Park, offering dry camping (no electric/water/sewer hookups) with potable water spigots, dump station, and immediate access to Big Meadows and Dark Hollow Falls.",
+    "scorecard": {
+      "maxRigLength": "Site-specific (Select loops accommodate larger Class A/C motorhomes and trailers; verify exact pad length on Recreation.gov before booking)",
+      "toadFriendliness": "Moderate — Steep 6–7% mountain grades on US-211 and US-33 plus 35 mph winding ridge driving make unhooking on-pad ideal before exploring Skyline Drive overlooks or dropping into Luray.",
+      "treeClearance": "Moderate — Wooded mountain loops with mixed oak/pine canopy; generator-permitted loops offer better solar/satellite openings than dense interior walk-to tent loops.",
+      "bestBigRigLoops": "Loops A, D, and I (Generator-permitted loops with wider driveway aprons and straighter back-in geometry for longer RVs).",
+      "bestSmallRigLoops": "Loop B (Generator-prohibited loop for quieter overnight stays in campervans and compact trailers)."
+    },
+    "approach": {
+      "title": "Highway Approach & Routing Guidance",
+      "text": "Enter Skyline Drive via Thornton Gap (US-211, Mile 31.5) and drive south 19.7 miles to Mile 51.2, or enter via Swift Run Gap (US-33, Mile 65.7) and drive north 14.5 miles. Critical Warnings: If your rig exceeds 12'8\" tall, you cannot enter at Front Royal (Mile 0) and drive south because Marys Rock Tunnel (Mile 32.2) has a strict 12'8\" clearance across both lanes—enter at Thornton Gap or Swift Run Gap instead. Never follow consumer GPS onto Tanners Ridge Road (steep, narrow, dead-end/no access to Skyline Drive).",
+      "recommendedGear": {
+        "gearKey": "garmin-rv-890",
+        "reason": "Prevents consumer GPS apps from routing rigs onto Tanners Ridge Road or toward the 12'8\" Marys Rock Tunnel."
+      }
+    },
+    "toadStrategy": {
+      "text": "Unhook your toad on your campsite driveway at Big Meadows (Recreation.gov trailer length allowances include space for a tow vehicle up to 20 ft) before running Skyline Drive overlooks or descending US-211 into Luray.",
+      "recommendedGear": {
+        "gearKey": "rvibrake3-auxiliary-brake",
+        "reason": "Essential proportional braking when descending sustained 7% grades on US-211 (Thornton Gap) or US-33 (Swift Run Gap)."
+      }
+    },
+    "content": {
+      "overview": "Operating seasonally (typically spring through late November), Big Meadows is Shenandoah's premier central dry-camping hub with ~200 sites, flush restrooms, coin showers/laundry nearby at Big Meadows Wayside, potable water fill, and an RV dump station.",
+      "recommendedGear": {
+        "gearKey": "andersen-levelers",
+        "reason": "Rapidly levels rigs on sloped mountain asphalt pads without stacking bulky wood blocks."
+      },
+      "loopC": "Generator-Permitted Loops A, D, and I: Wider pads and turning radii suited to larger motorhomes and trailers.",
+      "loopsAB": "Generator-Prohibited Loop B & Wooded Interior Loops: Quieter overnight setting with heavier tree canopy best suited for vans and shorter travel trailers."
+    }
+  }
+]
