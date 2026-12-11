@@ -1,4 +1,56 @@
 [
+        {
+    "id": "luray-rv-resort-shenandoah-river",
+    "name": "Luray RV Resort on Shenandoah River",
+    "ownertype": "RV Resort",
+    "addedDate": "2026-12-11",
+    "updatedDate": null,
+    "ownerVerified": false,
+    "ownerTip": null,
+    "state": "VA",
+    "city": "Luray",
+    "featured": true,
+    "lat": 38.643835,
+    "lng": -78.53770,
+    "image": "/images/luray-rv-resort-shenandoah-river.jpg",
+    "mapImage": "/images/luray-rv-resort-shenandoah-river-map.jpg",
+    "address": "4253 US-211, Luray, VA 22835",
+    "gps": "38.6438° N, 78.5377° W",
+    "phone": "+1 (540) 743-5540",
+    "website": "https://www.lurayrvresortshenandoahriver.com/",
+    "summary": "Upscale riverfront RV resort along the South Fork of the Shenandoah River roughly 4 miles west of Luray on US-211, featuring oversized 50-amp full-hookup concrete and gravel pads up to 60x85 ft with wide internal roads built for 45-foot Class A coaches and fifth wheels.",
+    "scorecard": {
+      "maxRigLength": "Up to 75+ ft (Oversized 60x85 ft riverfront and interior pull-through super-sites)",
+      "toadFriendliness": "Excellent — Massive pad dimensions and wide resort boulevards let big rigs stay hooked up overnight or drop a toad cleanly without tight backing maneuvers.",
+      "treeClearance": "Excellent — Modern wide-open resort layout with high-clearance internal lanes and open sky above premium riverfront and concrete pads.",
+      "bestBigRigLoops": "Riverfront Concrete Super-Sites & 60x85 ft Pull-Through Section (level concrete pads, 50-amp full hookups, and generous turning radii).",
+      "bestSmallRigLoops": "Creekside / Wooded Back-In Sites (cozier perimeter sites suited to travel trailers and Class B/C rigs)."
+    },
+    "approach": {
+      "title": "Highway Approach & Routing Guidance",
+      "text": "From I-81, take Exit 264 (US-211 East) at New Market and travel east 9.5 miles over Massanutten Mountain (~7% grade) to 4253 US-211 on the south (river) side—avoiding Skyline Drive's 12'8\" Marys Rock Tunnel completely. From US-340 in Luray, take US-211 West for roughly 4.5 miles; the resort entrance sits on the left with a dedicated turn lane.",
+      "recommendedGear": {
+        "gearKey": "garmin-rv-890",
+        "reason": "Routes big rigs cleanly over US-211 from I-81 while flagging steep grade warnings and low Skyline Drive tunnel clearances."
+      }
+    },
+    "toadStrategy": {
+      "text": "Pull straight into your 85-foot pull-through or riverfront concrete pad, unhook your toad on level concrete, and use your toad for day trips up Thornton Gap (13.5 miles east) or south along US-340 through the Shenandoah Valley.",
+      "recommendedGear": {
+        "gearKey": "rv-dash-cam-backup-camera",
+        "reason": "Keeps full visibility of your toad and rear bumper while merging onto divided US-211 traffic."
+      }
+    },
+    "content": {
+      "overview": "Resort-style destination on the South Fork of the Shenandoah River offering 30/50-amp full hookups, paved/concrete super-sites, river kayak/tube launch, pool, pickleball courts, dog parks, and pavilion amenities.",
+      "recommendedGear": {
+        "gearKey": "heavy-duty-surge-protector",
+        "reason": "Protects sensitive coach electronics against summer peak 50-amp voltage drops across large resort pedestals."
+      },
+      "loopC": "Riverfront Concrete Super-Sites and 60x85 ft Pull-Through Rows: Maximum width, level concrete pads, and zero overhead tree interference.",
+      "loopsAB": "Interior Gravel Full-Hookup Sites and Wooded Perimeter Back-Ins: Quieter tucked-in spots for mid-sized rigs."
+    }
+  },
       {
     "id": "spacious-skies-shenandoah-views",
     "name": "Spacious Skies Shenandoah Views",
