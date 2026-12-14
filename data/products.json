@@ -1,97 +1,135 @@
 {
   "starlink-rv-ladder-mount": {
+    "category": "connectivity",
     "title": "Recommended Satellite Mounting Gear",
     "productName": "Flagpole Buddy Starlink Gen 3 / Mini RV Ladder Mounting Kit",
+    "description": "Elevates your Starlink dish above roof obstructions for clear sky alignment at wooded campsites.",
     "affiliateUrl": "https://link.amazon/B0g8Y1qdu"
   },
   "peplink-br1-mini-5g": {
+    "category": "connectivity",
     "title": "Recommended Dual-WAN Failover Router",
     "productName": "Peplink MAX BR1 Mini 5G Mobile Router",
+    "description": "Combines cellular 5G and Starlink WAN connections with automatic failover for reliable remote work.",
     "affiliateUrl": "https://link.amazon/B0gy1buFm"
   },
   "weboost-drive-reach-rv": {
+    "category": "connectivity",
     "title": "Recommended Rural Cell Signal Booster",
     "productName": "weBoost Drive Reach RV Cell Phone Signal Booster Kit",
+    "description": "Amplifies weak 4G LTE and 5G cellular signals at remote state parks and rural highway corridors.",
     "affiliateUrl": "https://link.amazon/B04gTAwh4"
   },
   "starlink-12v-dc-power-kit": {
+    "category": "connectivity",
     "title": "Recommended 12V Off-Grid Starlink Power",
     "productName": "12V DC Step-Up Power Supply & Cable Kit for Starlink",
+    "description": "Runs Starlink directly off your RV's 12V house battery bank without inverter conversion losses.",
     "affiliateUrl": "https://link.amazon/B0e2u10GB"
   },
   "garmin-rv-890": {
+    "category": "navigation",
     "title": "Recommended Rig Routing Gear",
     "productName": "Garmin RV 895 GPS Navigator",
+    "description": "Custom RV routing based on your rig's height, weight, length, and propane tunnel restrictions.",
     "affiliateUrl": "https://link.amazon/B0deSwFQR"
   },
   "tri-lynx-blocks": {
+    "category": "leveling",
     "title": "Recommended Campsite Leveling Gear",
     "productName": "Tri-Lynx 00015 Interlocking Leveling Blocks",
+    "description": "Modular interlocking blocks for stabilizing tires and tongue jacks on uneven gravel or dirt pads.",
     "affiliateUrl": "https://link.amazon/B0c9CFhIj"
   },
   "andersen-levelers": {
+    "category": "leveling",
     "title": "Recommended Rapid Leveling System",
     "productName": "Andersen Camper Leveler Kit",
+    "description": "Drive-on curved wedges that level trailers and motorhomes smoothly in increments up to 4 inches.",
     "affiliateUrl": "https://link.amazon/B0dfWdgzN"
   },
   "camco-curved-leveler": {
+    "category": "leveling",
     "title": "Recommended Curved Leveler & Chock",
     "productName": "Camco Curved Camper/RV Leveler & Wheel Chock",
+    "description": "Heavy-duty curved ramp and locking chock system for quick single-axle or tandem-axle leveling.",
     "affiliateUrl": "https://link.amazon/B07KUWh3r"
   },
   "heavy-duty-surge-protector": {
+    "category": "electrical",
     "title": "Recommended Electrical Protection",
     "productName": "Progressive Industries EMS-PT30X",
+    "description": "Full electrical management system guarding against open neutrals, reverse polarity, and voltage spikes.",
     "affiliateUrl": "https://link.amazon/B0aj4VnrI"
   },
   "blue-ox-tow-bar": {
+    "category": "towing",
     "title": "Recommended Flat Towing Setup",
     "productName": "Blue Ox Avail Tow Bar (10,000 lbs)",
+    "description": "Class IV non-binding motorhome tow bar with self-aligning arms for effortless dinghy hookups.",
     "affiliateUrl": "https://link.amazon/B09RMRAsI"
   },
   "rvibrake3-auxiliary-brake": {
+    "category": "towing",
     "title": "Recommended Toad Supplemental Braking",
     "productName": "RViBrake3 Portable Towed Vehicle Braking System",
+    "description": "Proportional portable auxiliary braking with breakaway protection for safe flat towing on steep grades.",
     "affiliateUrl": "https://link.amazon/B05l28tCo"
   },
   "wireless-tow-lights": {
+    "category": "towing",
     "title": "Recommended Towed Vehicle Lighting",
     "productName": "Blazer Wireless Magnetic Tow Light Kit",
+    "description": "Heavy-duty magnetic LED tow lights that sync wirelessly without splicing into towed vehicle wiring.",
     "affiliateUrl": "https://link.amazon/B0dN51Bji"
   },
   "rv-tpms-system": {
+    "category": "safety",
     "title": "Recommended Highway Safety Gear",
     "productName": "TireMinder Smart TPMS for RVs & Toads",
+    "description": "Real-time tire pressure and temperature monitoring for both your RV and towed vehicle.",
     "affiliateUrl": "https://link.amazon/B0dd1xh7z"
   },
   "camco-rhino-sewer-hose": {
+    "category": "water",
     "title": "Recommended Dump Station Setup",
     "productName": "Camco RhinoFLEX 20-Foot Sewer Hose Kit",
+    "description": "Crush-proof 20-foot sewer hose kit with clear swivel elbow and 4-in-1 dump station adapter.",
     "affiliateUrl": "https://link.amazon/B08LGNUFQ"
   },
   "brass-water-pressure-regulator": {
+    "category": "water",
     "title": "Recommended Campsite Plumbing Gear",
     "productName": "Camco Adjustable Water Pressure Regulator with Gauge",
+    "description": "Lead-free brass regulator with built-in pressure gauge to protect RV PEX lines from high park PSI.",
     "affiliateUrl": "https://link.amazon/B0fFQZ6sJ"
   },
   "zero-g-rv-water-hose": {
+    "category": "water",
     "title": "Recommended Fresh Water Hose",
     "productName": "Teknor Apex Zero-G 50ft Drinking Water Hose",
+    "description": "Lightweight, kink-resistant drinking-water-safe hose that coils compactly in tight wet bays.",
     "affiliateUrl": "https://link.amazon/B0iSWBVk3"
   },
   "x-chock-wheel-stabilizers": {
+    "category": "leveling",
     "title": "Recommended Campsite Stabilization",
     "productName": "BAL 28012 X-Chock Tire Locking Stabilizer",
+    "description": "Applies opposing force between tandem tires to eliminate front-to-back rig movement at camp.",
     "affiliateUrl": "https://link.amazon/B0fdpNd8J"
   },
   "heavy-duty-dogbone-adapter": {
+    "category": "electrical",
     "title": "Recommended Pedestal Power Adapter",
     "productName": "Camco 50-Amp Male to 30-Amp Female Dogbone Adapter",
+    "description": "Heavy-duty PowerGrip adapter allowing 30-amp rigs to plug into 50-amp campground pedestals safely.",
     "affiliateUrl": "https://link.amazon/B019n23il"
   },
   "rv-dash-cam-backup-camera": {
+    "category": "safety",
     "title": "Recommended Blind Spot & Rear Vision",
     "productName": "Furrion Vision S Rear Observation System",
+    "description": "Wide-angle wireless rear and side camera system for confident highway lane changes and tight backing.",
     "affiliateUrl": "https://link.amazon/B09V8iG1H"
   }
 }
