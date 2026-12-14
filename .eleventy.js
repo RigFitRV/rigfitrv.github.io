@@ -146,6 +146,30 @@ module.exports = function(eleventyConfig) {
     return pool.slice(0, count);
   });
 
+    // Filter products by category (string or array of strings), shuffle, and limit
+  eleventyConfig.addFilter("productsByCategory", function(products, category, limit = 1, excludeKeys = []) {
+    if (!products || typeof products !== "object" || !category) return [];
+    const targetCats = Array.isArray(category) ? category : [category];
+    const excluded = new Set(Array.isArray(excludeKeys) ? excludeKeys : []);
+
+    const matches = Object.entries(products)
+      .filter(([key, item]) => {
+        if (!item || excluded.has(key)) return false;
+        const itemCats = Array.isArray(item.category) ? item.category : [item.category];
+        return itemCats.some(c => targetCats.includes(c));
+      })
+      .map(([key, item]) => ({ key, ...item }));
+
+    // Shuffle matches
+    for (let i = matches.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [matches[i], matches[j]] = [matches[j], matches[i]];
+    }
+
+    return limit ? matches.slice(0, limit) : matches;
+  });
+
+
   return {
     dir: {
       input: "src",
