@@ -28,30 +28,18 @@
     },
     "approach": {
       "title": "Highway Approach & Routing Guidance",
-      "text": "From I-81, take Exit 257 (US-11 North / Mauzy), follow US-11 North toward New Market for roughly 4 miles, and turn right onto Endless Caverns Road (State Route 793) for a steep 1.5-mile climb into the gated resort entrance. Critical Warnings: Standard consumer GPS apps frequently route rigs from the north onto narrow backroads that dead-end at a locked secondary gate—always approach via US-11 to Endless Caverns Road, and wait at the welcome center for a staff escort before climbing the steep internal hillside loops.",
-      "recommendedGear": {
-        "gearKey": "rvibrake3-auxiliary-brake",
-        "reason": "Provides proportional braking control on your towed vehicle when climbing and descending the steep 1.5-mile Endless Caverns Road approach and nearby US-211 Massanutten Mountain grades."
-      }
+      "text": "From I-81, take Exit 257 (US-11 North / Mauzy), follow US-11 North toward New Market for roughly 4 miles, and turn right onto Endless Caverns Road (State Route 793) for a steep 1.5-mile climb into the gated resort entrance. Critical Warnings: Standard consumer GPS apps frequently route rigs from the north onto narrow backroads that dead-end at a locked secondary gate—always approach via US-11 to Endless Caverns Road, and wait at the welcome center for a staff escort before climbing the steep internal hillside loops."
     },
     "toadStrategy": {
-      "text": "Unhook your toad on your assigned site immediately after your staff-escorted arrival, then use your toad to run 4 miles north to New Market and climb US-211 East over Massanutten Mountain (~7% grade) to Thornton Gap (Mile 31.5) without dragging a trailer or coach across steep ridge switchbacks.",
-      "recommendedGear": {
-        "gearKey": "andersen-levelers",
-        "reason": "Fast drive-on ramp leveling lets you stabilize pitched mountainside gravel pads quickly so your tow bar unhooks cleanly without binding."
-      }
+      "text": "Unhook your toad on your assigned site immediately after your staff-escorted arrival, then use your toad to run 4 miles north to New Market and climb US-211 East over Massanutten Mountain (~7% grade) to Thornton Gap (Mile 31.5) without dragging a trailer or coach across steep ridge switchbacks."
     },
     "content": {
       "overview": "Operating seasonally (late March through mid-November), this 142-site mountain resort sits adjacent to the living Endless Caverns cave system and offers 30/50-amp full hookups, swimming pool, catch-and-release fishing pond, pickleball, hiking/mountain biking trails, and guided cave tours.",
-      "recommendedGear": {
-        "gearKey": "weboost-drive-reach-rv",
-        "reason": "Boosts weak cellular signals tucked against the western foothills of Massanutten Mountain where ridge shadows and heavy hardwood canopy drop carrier bars."
-      },
       "loopC": "Lower Pond-Side & Meadow 50-Amp Pull-Throughs: Gentler grade, wider turns, and best clearance for big rigs.",
       "loopsAB": "Upper Hillside Wooded Terrace Sites: Steeper climb and tighter wooded angles rewarded with elevated valley views."
     }
   },
-            {
+  {
     "id": "peaks-of-otter-campground",
     "name": "Peaks of Otter Campground",
     "ownertype": "National Park Service",
@@ -80,30 +68,18 @@
     },
     "approach": {
       "title": "Highway Approach & Routing Guidance",
-      "text": "From US-460 in Bedford, take VA-43 North (Peaks Road) 10 miles directly to the Blue Ridge Parkway interchange at Milepost 85.9 (steep, winding mountain climb with sharp curves—use low gear and watch brakes on descent). Alternatively, enter the Blue Ridge Parkway from US-60 (Milepost 45.6) or US-501 (Milepost 63.6) and cruise the ridge to Milepost 85.9; verify your rig height against the Bluff Mountain Tunnel (Milepost 53.1) clearance before approaching from the north.",
-      "recommendedGear": {
-        "gearKey": "garmin-rv-890",
-        "reason": "Alerts drivers to Blue Ridge Parkway tunnel clearances and steep switchbacks on VA-43."
-      }
+      "text": "From US-460 in Bedford, take VA-43 North (Peaks Road) 10 miles directly to the Blue Ridge Parkway interchange at Milepost 85.9 (steep, winding mountain climb with sharp curves—use low gear and watch brakes on descent). Alternatively, enter the Blue Ridge Parkway from US-60 (Milepost 45.6) or US-501 (Milepost 63.6) and cruise the ridge to Milepost 85.9; verify your rig height against the Bluff Mountain Tunnel (Milepost 53.1) clearance before approaching from the north."
     },
     "toadStrategy": {
-      "text": "Unhook your toad on your designated RV-loop pad at Peaks of Otter before driving the Blue Ridge Parkway overlooks or descending VA-43 into Bedford for supplies.",
-      "recommendedGear": {
-        "gearKey": "rvibrake3-auxiliary-brake",
-        "reason": "Crucial braking support when towing down VA-43's sustained mountain grades toward US-460."
-      }
+      "text": "Unhook your toad on your designated RV-loop pad at Peaks of Otter before driving the Blue Ridge Parkway overlooks or descending VA-43 into Bedford for supplies."
     },
     "content": {
       "overview": "Operating seasonally (typically May through late October), Peaks of Otter features ~140 wooded sites, flush restrooms, potable water fill, RV dump station, and walking access to Abbott Lake, Peaks of Otter Lodge dining, and Sharp Top trailheads.",
-      "recommendedGear": {
-        "gearKey": "andersen-levelers",
-        "reason": "Essential for leveling motorhomes and trailers on sloped mountain asphalt pads."
-      },
       "loopC": "RV Loops A & B: Wider asphalt pads and turning clearance for motorhomes and travel trailers.",
       "loopsAB": "Loop C and Tighter Wooded Spurs: Best suited to campervans and small travel trailers."
     }
   },
-          {
+  {
     "id": "misty-mountain-camp-resort",
     "name": "Misty Mountain Camp Resort",
     "ownertype": "Private Campground",
@@ -132,30 +108,18 @@
     },
     "approach": {
       "title": "Highway Approach & Routing Guidance",
-      "text": "From I-64, take Exit 107 (US-250 / Crozet / Yancey Mills), head west on US-250 (Rockfish Gap Turnpike) for 0.8 miles, and turn left onto Misty Mountain Road—avoiding the steep 6% climb over Afton Mountain until your rig is parked. Critical Warning: Do not take narrow secondary backroads (such as Route 610 / Greenwood Station Rd) with a long trailer; stay on US-250 directly from Exit 107.",
-      "recommendedGear": {
-        "gearKey": "rv-tpms-system",
-        "reason": "Essential before tackling the sustained 6% Afton Mountain grade on I-64 / US-250 between Waynesboro and Crozet."
-      }
+      "text": "From I-64, take Exit 107 (US-250 / Crozet / Yancey Mills), head west on US-250 (Rockfish Gap Turnpike) for 0.8 miles, and turn left onto Misty Mountain Road—avoiding the steep 6% climb over Afton Mountain until your rig is parked. Critical Warning: Do not take narrow secondary backroads (such as Route 610 / Greenwood Station Rd) with a long trailer; stay on US-250 directly from Exit 107."
     },
     "toadStrategy": {
-      "text": "Unhook your toad on your pull-through pad at Misty Mountain, then drive 6 miles west up US-250 to Rockfish Gap (Mile 0 of the Blue Ridge Parkway / Mile 105.4 of Skyline Drive) to explore both scenic parkways without hauling your coach over steep ridge grades.",
-      "recommendedGear": {
-        "gearKey": "rvibrake3-auxiliary-brake",
-        "reason": "Provides proportional braking control on your toad when descending Afton Mountain's steep grades."
-      }
+      "text": "Unhook your toad on your pull-through pad at Misty Mountain, then drive 6 miles west up US-250 to Rockfish Gap (Mile 0 of the Blue Ridge Parkway / Mile 105.4 of Skyline Drive) to explore both scenic parkways without hauling your coach over steep ridge grades."
     },
     "content": {
       "overview": "50-acre Blue Ridge foothill resort with 30/50-amp full hookups, swimming pool, fishing pond, camp store, laundry, and easy access to Charlottesville, Monticello, and Rockfish Gap.",
-      "recommendedGear": {
-        "gearKey": "tri-lynx-blocks",
-        "reason": "Modular leveling blocks help dial in side-to-side pitch on terraced foothill gravel pads."
-      },
       "loopC": "Upper 50-Amp Pull-Through Rows: Longest level pads and widest turning radii for big rigs.",
       "loopsAB": "Lower Creekside & Wooded Back-In Sites: Shady foothill spots ideal for shorter rigs."
     }
   },
-        {
+  {
     "id": "luray-rv-resort-shenandoah-river",
     "name": "Luray RV Resort on Shenandoah River",
     "ownertype": "RV Resort",
@@ -184,30 +148,18 @@
     },
     "approach": {
       "title": "Highway Approach & Routing Guidance",
-      "text": "From I-81, take Exit 264 (US-211 East) at New Market and travel east 9.5 miles over Massanutten Mountain (~7% grade) to 4253 US-211 on the south (river) side—avoiding Skyline Drive's 12'8\" Marys Rock Tunnel completely. From US-340 in Luray, take US-211 West for roughly 4.5 miles; the resort entrance sits on the left with a dedicated turn lane.",
-      "recommendedGear": {
-        "gearKey": "garmin-rv-890",
-        "reason": "Routes big rigs cleanly over US-211 from I-81 while flagging steep grade warnings and low Skyline Drive tunnel clearances."
-      }
+      "text": "From I-81, take Exit 264 (US-211 East) at New Market and travel east 9.5 miles over Massanutten Mountain (~7% grade) to 4253 US-211 on the south (river) side—avoiding Skyline Drive's 12'8\" Marys Rock Tunnel completely. From US-340 in Luray, take US-211 West for roughly 4.5 miles; the resort entrance sits on the left with a dedicated turn lane."
     },
     "toadStrategy": {
-      "text": "Pull straight into your 85-foot pull-through or riverfront concrete pad, unhook your toad on level concrete, and use your toad for day trips up Thornton Gap (13.5 miles east) or south along US-340 through the Shenandoah Valley.",
-      "recommendedGear": {
-        "gearKey": "rv-dash-cam-backup-camera",
-        "reason": "Keeps full visibility of your toad and rear bumper while merging onto divided US-211 traffic."
-      }
+      "text": "Pull straight into your 85-foot pull-through or riverfront concrete pad, unhook your toad on level concrete, and use your toad for day trips up Thornton Gap (13.5 miles east) or south along US-340 through the Shenandoah Valley."
     },
     "content": {
       "overview": "Resort-style destination on the South Fork of the Shenandoah River offering 30/50-amp full hookups, paved/concrete super-sites, river kayak/tube launch, pool, pickleball courts, dog parks, and pavilion amenities.",
-      "recommendedGear": {
-        "gearKey": "heavy-duty-surge-protector",
-        "reason": "Protects sensitive coach electronics against summer peak 50-amp voltage drops across large resort pedestals."
-      },
       "loopC": "Riverfront Concrete Super-Sites and 60x85 ft Pull-Through Rows: Maximum width, level concrete pads, and zero overhead tree interference.",
       "loopsAB": "Interior Gravel Full-Hookup Sites and Wooded Perimeter Back-Ins: Quieter tucked-in spots for mid-sized rigs."
     }
   },
-      {
+  {
     "id": "spacious-skies-shenandoah-views",
     "name": "Spacious Skies Shenandoah Views",
     "ownertype": "Private Campground",
@@ -236,30 +188,18 @@
     },
     "approach": {
       "title": "Highway Approach & Routing Guidance",
-      "text": "From I-81 South (Front Royal), take Exit 300 onto I-66 East to Exit 6 (US-340 South) and follow US-340 South through Rileyville to Kimball Road (State Route 660) on the east side, then turn onto Kimball Road to 3402 Kimball Rd—completely bypassing Skyline Drive's 12'8\" Marys Rock Tunnel. From I-81 North (New Market), take Exit 264 (US-211 East) over Massanutten Mountain (~7% grade) to Luray, merge onto US-340 North for ~3 miles, and turn right onto Kimball Road.",
-      "recommendedGear": {
-        "gearKey": "rv-tpms-system",
-        "reason": "Monitors tire temperatures and pressure spikes while climbing and descending Massanutten Mountain's sustained 7% grades on US-211 or rolling US-340 ridges."
-      }
+      "text": "From I-81 South (Front Royal), take Exit 300 onto I-66 East to Exit 6 (US-340 South) and follow US-340 South through Rileyville to Kimball Road (State Route 660) on the east side, then turn onto Kimball Road to 3402 Kimball Rd—completely bypassing Skyline Drive's 12'8\" Marys Rock Tunnel. From I-81 North (New Market), take Exit 264 (US-211 East) over Massanutten Mountain (~7% grade) to Luray, merge onto US-340 North for ~3 miles, and turn right onto Kimball Road."
     },
     "toadStrategy": {
-      "text": "Unhook your toad on your terraced pull-through site at Spacious Skies before running 3 miles south on US-340 to US-211 East and climbing 9 miles up to enter Skyline Drive at Thornton Gap (Mile 31.5), keeping your motorhome or fifth wheel parked in full hookups.",
-      "recommendedGear": {
-        "gearKey": "blue-ox-tow-bar",
-        "reason": "Non-binding tow bar release makes unhooking on slightly sloped mountain resort aprons fast and bind-free."
-      }
+      "text": "Unhook your toad on your terraced pull-through site at Spacious Skies before running 3 miles south on US-340 to US-211 East and climbing 9 miles up to enter Skyline Drive at Thornton Gap (Mile 31.5), keeping your motorhome or fifth wheel parked in full hookups."
     },
     "content": {
       "overview": "Full-service mountain-view resort featuring 30/50-amp full-hookup RV sites, heated swimming pool, jumping pillow, camp store, laundry, and panoramic Blue Ridge/Massanutten sunsets just minutes from Luray Caverns and Thornton Gap.",
-      "recommendedGear": {
-        "gearKey": "starlink-rv-ladder-mount",
-        "reason": "Elevated roof-ladder pole mount clears surrounding ridge lines and neighboring rigs for unobstructed northern sky visibility."
-      },
       "loopC": "Upper Terraced 50-Amp Full-Hookup Pull-Throughs: Best for Class A coaches and fifth wheels up to 65+ ft with open sky for Starlink.",
       "loopsAB": "Lower Wooded 30-Amp Back-In Sites: More shade and tucked into quieter wooded rows."
     }
   },
-    {
+  {
     "id": "big-meadows-campground",
     "name": "Big Meadows Campground",
     "ownertype": "National Park",
@@ -288,25 +228,13 @@
     },
     "approach": {
       "title": "Highway Approach & Routing Guidance",
-      "text": "Enter Skyline Drive via Thornton Gap (US-211, Mile 31.5) and drive south 19.7 miles to Mile 51.2, or enter via Swift Run Gap (US-33, Mile 65.7) and drive north 14.5 miles. Critical Warnings: If your rig exceeds 12'8\" tall, you cannot enter at Front Royal (Mile 0) and drive south because Marys Rock Tunnel (Mile 32.2) has a strict 12'8\" clearance across both lanes—enter at Thornton Gap or Swift Run Gap instead. Never follow consumer GPS onto Tanners Ridge Road (steep, narrow, dead-end/no access to Skyline Drive).",
-      "recommendedGear": {
-        "gearKey": "garmin-rv-890",
-        "reason": "Prevents consumer GPS apps from routing rigs onto Tanners Ridge Road or toward the 12'8\" Marys Rock Tunnel."
-      }
+      "text": "Enter Skyline Drive via Thornton Gap (US-211, Mile 31.5) and drive south 19.7 miles to Mile 51.2, or enter via Swift Run Gap (US-33, Mile 65.7) and drive north 14.5 miles. Critical Warnings: If your rig exceeds 12'8\" tall, you cannot enter at Front Royal (Mile 0) and drive south because Marys Rock Tunnel (Mile 32.2) has a strict 12'8\" clearance across both lanes—enter at Thornton Gap or Swift Run Gap instead. Never follow consumer GPS onto Tanners Ridge Road (steep, narrow, dead-end/no access to Skyline Drive)."
     },
     "toadStrategy": {
-      "text": "Unhook your toad on your campsite driveway at Big Meadows (Recreation.gov trailer length allowances include space for a tow vehicle up to 20 ft) before running Skyline Drive overlooks or descending US-211 into Luray.",
-      "recommendedGear": {
-        "gearKey": "rvibrake3-auxiliary-brake",
-        "reason": "Essential proportional braking when descending sustained 7% grades on US-211 (Thornton Gap) or US-33 (Swift Run Gap)."
-      }
+      "text": "Unhook your toad on your campsite driveway at Big Meadows (Recreation.gov trailer length allowances include space for a tow vehicle up to 20 ft) before running Skyline Drive overlooks or descending US-211 into Luray."
     },
     "content": {
       "overview": "Operating seasonally (typically spring through late November), Big Meadows is Shenandoah's premier central dry-camping hub with ~200 sites, flush restrooms, coin showers/laundry nearby at Big Meadows Wayside, potable water fill, and an RV dump station.",
-      "recommendedGear": {
-        "gearKey": "andersen-levelers",
-        "reason": "Rapidly levels rigs on sloped mountain asphalt pads without stacking bulky wood blocks."
-      },
       "loopC": "Generator-Permitted Loops A, D, and I: Wider pads and turning radii suited to larger motorhomes and trailers.",
       "loopsAB": "Generator-Prohibited Loop B & Wooded Interior Loops: Quieter overnight setting with heavier tree canopy best suited for vans and shorter travel trailers."
     }
