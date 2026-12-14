@@ -127,6 +127,124 @@
       padding: 0.25rem 0.5rem;
       font-size: 0.75rem;
     }
+
+    /* Random Technical Guides Box */
+    .tech-guides-box {
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-left: 4px solid #0d9488;
+      border-radius: 8px;
+      padding: 1.25rem 1.35rem;
+      margin: 2rem 0;
+    }
+    .tech-guides-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.85rem;
+    }
+    .tech-guides-header h2 {
+      margin: 0;
+      font-size: 1.15rem;
+      color: #115e59;
+    }
+    .tech-guides-header span {
+      font-size: 0.82rem;
+      color: #0f766e;
+    }
+    .tech-guides-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.75rem;
+    }
+    @media (max-width: 640px) {
+      .tech-guides-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .tech-guide-link {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: #ffffff;
+      border: 1px solid #5eead4;
+      border-radius: 6px;
+      padding: 0.75rem 0.95rem;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .tech-guide-link:hover {
+      background: #ccfbf1;
+      border-color: #0d9488;
+    }
+    .tech-guide-title {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: #0f766e;
+      line-height: 1.35;
+      margin-bottom: 0.35rem;
+    }
+    .tech-guide-cta {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #115e59;
+    }
+
+    /* Half-Width Campground Grid (4 cards below Technical Guides) */
+    .half-width-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+    @media (max-width: 640px) {
+      .half-width-cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .half-card {
+      border: 1px solid #e2e8f0;
+      padding: 1.15rem;
+      border-radius: 6px;
+      background-color: #ffffff;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+      display: flex;
+      flex-direction: column;
+    }
+    .half-card-img-wrap {
+      position: relative;
+      margin: 0 0 0.85rem 0;
+    }
+    .half-card-img {
+      height: 155px;
+      object-fit: cover;
+      width: 100%;
+      border-radius: 6px;
+      display: block;
+    }
+    .half-card h3 {
+      margin: 0 0 0.45rem 0;
+      font-size: 1.05rem;
+      color: #0f172a;
+    }
+    .half-card p {
+      color: #334155;
+      font-size: 0.88rem;
+      line-height: 1.45;
+      margin: 0 0 1rem 0;
+      flex: 1;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .half-card .btn {
+      align-self: flex-start;
+      font-size: 0.84rem;
+      padding: 0.45rem 0.85rem;
+    }
   </style>
 
   <!-- Google tag (gtag.js) -->
@@ -205,7 +323,7 @@
         <p style="margin-bottom: 0;">Welcome to <strong>RigFitRV</strong>. We provide RV owners—specifically motorhomes and rigs towing vehicles—with exact, verified logistical intelligence before arriving at a campground. Stop worrying about unexpected low branch overhangs, impossible tail-swing turnarounds, or tight loop geometries.</p>
       </div>
 
-      <!-- SECTION 2: FEATURED CARDS CONTAINER -->
+      <!-- SECTION 2: FEATURED FULL-WIDTH CARDS CONTAINER (TOP 3) -->
       <section style="margin-top: 2rem;">
         <h2>Recently Added &amp; Updated Campground Guides</h2>
         <div id="featured-cards-container" style="display: grid; gap: 1.5rem; margin-top: 1rem;">
@@ -213,7 +331,34 @@
         </div>
       </section>
 
-      <!-- CORE GROUND-TRUTH FOCUS BOX (MOVED DOWN) -->
+      <!-- SECTION 3: 4 RANDOM TECHNICAL GUIDES LINK BOX (SHUFFLED AT BUILD) -->
+      {% set randomGuides = guides | shuffle %}
+      {% if randomGuides and randomGuides.length > 0 %}
+      <section class="tech-guides-box">
+        <div class="tech-guides-header">
+          <h2>🧭 Regional RV Route &amp; Technical Logistics Guides</h2>
+          <span>Explore curated big-rig corridors, clearance advisories, and systems checklists</span>
+        </div>
+        <div class="tech-guides-grid">
+          {% for guide in randomGuides.slice(0, 4) %}
+          <a href="/g/{{ guide.slug or guide.id }}/" class="tech-guide-link">
+            <span class="tech-guide-title">{{ guide.title }}</span>
+            <span class="tech-guide-cta">Read Logistics Guide &rarr;</span>
+          </a>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+
+      <!-- SECTION 4: 4 HALF-WIDTH CAMPGROUND CARDS SORTED BY DATE ADDED -->
+      <section id="secondary-cards-section" style="margin-top: 2rem;">
+        <h2>More Recently Added Campground Guides</h2>
+        <div id="secondary-cards-container" class="half-width-cards-grid">
+          <p style="color: #64748b; font-style: italic;">Loading additional campground guides...</p>
+        </div>
+      </section>
+
+      <!-- CORE GROUND-TRUTH FOCUS BOX -->
       <div style="background-color: #f1f5f9; border-top: 4px solid #2563eb; border-radius: 8px; padding: 1.5rem; margin-top: 2.5rem; margin-bottom: 2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
         <h2 style="margin-top: 0; margin-bottom: 1rem; font-size: 1.25rem; color: #0f172a; text-align: center;">Our Core Ground-Truth Focus</h2>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem;">
@@ -260,6 +405,7 @@
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const MAX_HOMEPAGE_CARDS = 3;
+      const MAX_SECONDARY_CARDS = 4;
 
       // Format YYYY-MM-DD into "Nov 2026"
       function formatShortMonthYear(dateStr) {
@@ -314,9 +460,10 @@
           console.error('Error loading homepage content:', error);
           document.getElementById('featured-cards-container').innerHTML = 
             '<p style="color: #ef4444;">Unable to load campground content right now.</p>';
+          document.getElementById('secondary-cards-container').innerHTML = '';
         });
 
-      // 3. Render Function (Handles both Map Markers and Cards based on filters)
+      // 3. Render Function (Handles Map Markers, Top 3 Full-Width Cards & Next 4 Half-Width Cards)
       function renderUI() {
         const selectedOwner = document.getElementById('owner-filter').value;
         const selectedState = document.getElementById('state-select').value;
@@ -340,13 +487,11 @@
         const mapBounds = [];
         filtered.forEach(c => {
           if (c.lat && c.lng) {
-            // Assign pin colors based on ownership type
             const pinColor = c.ownertype === 'State Park' 
               ? '#15803d' 
               : (c.ownertype === 'National Park Service' ? '#e76f51' : '#2563eb');
             
             const markerIcon = createColoredMarkerIcon(pinColor);
-
             const marker = L.marker([c.lat, c.lng], { icon: markerIcon });
             const imgPath = c.image || 'favicon-96x96.png';
             
@@ -370,8 +515,11 @@
           map.fitBounds(mapBounds, { padding: [40, 40], maxZoom: 10 });
         }
 
-        // --- B. POPULATE FEATURED CARDS (Sorted by updatedDate || addedDate) ---
+        // --- B. POPULATE TOP 3 FULL-WIDTH FEATURED CARDS (Sorted by updatedDate || addedDate) ---
         const cardsContainer = document.getElementById('featured-cards-container');
+        const secondarySection = document.getElementById('secondary-cards-section');
+        const secondaryContainer = document.getElementById('secondary-cards-container');
+
         const latestCampgrounds = filtered
           .filter(c => c.featured !== false)
           .sort((a, b) => {
@@ -383,6 +531,7 @@
 
         if (latestCampgrounds.length === 0) {
           cardsContainer.innerHTML = '<p style="color: #64748b; font-style: italic;">No campgrounds match the selected filter criteria.</p>';
+          secondarySection.style.display = 'none';
           return;
         }
 
@@ -408,6 +557,45 @@
             </div>
           `;
         }).join('');
+
+        // --- C. POPULATE 4 HALF-WIDTH CARDS BELOW TECHNICAL GUIDES (Sorted by addedDate, excluding top 3) ---
+        const topIds = new Set(latestCampgrounds.map(c => c.id));
+        const nextCampgrounds = filtered
+          .filter(c => !topIds.has(c.id))
+          .sort((a, b) => {
+            const addedA = new Date(a.addedDate || 0);
+            const addedB = new Date(b.addedDate || 0);
+            return addedB - addedA;
+          })
+          .slice(0, MAX_SECONDARY_CARDS);
+
+        if (nextCampgrounds.length === 0) {
+          secondarySection.style.display = 'none';
+        } else {
+          secondarySection.style.display = 'block';
+          secondaryContainer.innerHTML = nextCampgrounds.map(c => {
+            const verifiedBadgeHtml = c.ownerVerified
+              ? `<img src="images/owner-verified-badge.svg" alt="Owner Verified Campground" style="position: absolute; top: 8px; right: 8px; width: 64px; height: auto; pointer-events: none; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.35));">`
+              : '';
+
+            const addedPillHtml = c.addedDate
+              ? `<span style="position: absolute; bottom: 8px; left: 8px; background: rgba(15, 23, 42, 0.88); color: #ffffff; font-size: 0.72rem; font-weight: 600; padding: 2px 7px; border-radius: 4px;">Added ${formatShortMonthYear(c.addedDate)}</span>`
+              : '';
+
+            return `
+              <div class="half-card">
+                <div class="half-card-img-wrap">
+                  <img src="${c.image}" alt="${c.name}" class="half-card-img" onerror="this.src='favicon-96x96.png'; this.style.objectFit='contain';">
+                  ${verifiedBadgeHtml}
+                  ${addedPillHtml}
+                </div>
+                <h3>${c.name} (${c.state})</h3>
+                <p>${c.summary}</p>
+                <a href="c/${c.id}/" class="btn">View Guide &rarr;</a>
+              </div>
+            `;
+          }).join('');
+        }
       }
 
       // 4. Attach Event Listeners to Filters
