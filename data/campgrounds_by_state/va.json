@@ -1,5 +1,45 @@
 [
   {
+  "id": "thousand-trails-williamsburg",
+  "name": "Thousand Trails Williamsburg",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-14",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "VA",
+  "city": "Williamsburg",
+  "featured": true,
+  "lat": 37.3868,
+  "lng": -76.7663,
+  "image": "/images/thousand-trails-williamsburg.jpg",
+  "mapImage": "/images/thousand-trails-williamsburg-map.jpg",
+  "address": "4301 Rochambeau Dr, Williamsburg, VA 23188",
+  "gps": "37.3868° N, 76.7663° W",
+  "phone": "+1 (757) 566-3021",
+  "website": "https://thousandtrails.com/virginia/williamsburg-rv-camping-resort",
+  "summary": "158-site wooded RV resort immediately adjacent to I-64 at Exit 231B (open seasonally April 1 through December 1), offering 30/50-amp hookups, indoor and outdoor pools, mini golf, pickleball, and open public booking without requiring a membership.",
+  "scorecard": {
+    "maxRigLength": "Up to 45–60 ft on select pull-through sites (watch tight interior tree spacing on older wooded loops)",
+    "toadFriendliness": "High — Immediate frontage off I-64 Exit 231B makes unhooking on-site straightforward before exploring the Historic Triangle.",
+    "treeClearance": "Moderate — Mature Virginia pine canopy throughout the resort; wider overhead clearance along the main entrance pull-through lanes than on older interior loops.",
+    "bestBigRigLoops": "Wider 50-Amp Pull-Through Rows near the main entrance and pool complex.",
+    "bestSmallRigLoops": "Interior Wooded Back-In Loops (shaded sites suited for travel trailers and campervans)."
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "From I-64, take Exit 231B (VA-607 North / Croaker Rd) and immediately turn onto Rochambeau Drive (parallel frontage road along I-64) to the Ranger Station at 4301 Rochambeau Dr. Critical Warning: Confirm site width and tree clearance at check-in if driving a 40+ ft coach with multiple slides, as some older wooded loops have tight interior turns."
+  },
+  "toadStrategy": {
+    "text": "Unhook your toad on your pull-through pad after checking in at the Ranger Station, then use Croaker Road South and VA-199 to reach Colonial Williamsburg, Jamestown, and Yorktown without navigating tight downtown traffic."
+  },
+  "content": {
+    "overview": "Operating seasonally (April 1 – December 1), this 158-site wooded resort welcomes both Thousand Trails members and nightly public guests, featuring 30/50-amp hookups, indoor pool with hot tub, outdoor pool, pickleball/tennis courts, mini golf, game room, camp store, and coin laundry.",
+    "loopC": "Main Entrance & Pool Complex 50-Amp Pull-Through Rows: Longest pads, wider turning radius, and cleaner overhead clearance for large rigs.",
+    "loopsAB": "Interior Wooded Back-In Loops: Shaded pine-canopy sites best suited for smaller motorhomes and travel trailers."
+  }
+},
+  {
   "id": "american-heritage-rv-park",
   "name": "American Heritage RV Park",
   "ownertype": "Private Campground",
