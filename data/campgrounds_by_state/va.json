@@ -1,5 +1,45 @@
 [
   {
+  "id": "rockahock-campground",
+  "name": "Rockahock Campground",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-14",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "VA",
+  "city": "Lanexa",
+  "featured": true,
+  "lat": 37.408776,
+  "lng": -76.937192,
+  "image": "/images/rockahock-campground.jpg",
+  "mapImage": "/images/rockahock-campground-map.jpg",
+  "address": "1428 Outpost Rd, Lanexa, VA 23089",
+  "gps": "37.4088° N, 76.9372° W",
+  "phone": "+1 (804) 966-8362",
+  "website": "http://www.rockahockcampground.com/",
+  "summary": "Waterfront RV resort and campground along the Chickahominy River and Lake in Lanexa (~20 minutes northwest of Colonial Williamsburg via I-64 Exit 220), featuring 30/50-amp full-hookup pull-through and back-in sites, riverfront marina access, swimming pool, and wide-open event grounds.",
+  "scorecard": {
+    "maxRigLength": "Up to 45–65+ ft on select 50-amp full-hookup pull-through and river-view sites (verify site-specific pad length for 40+ ft coaches with toads)",
+    "toadFriendliness": "High — Straightforward approach via I-64 Exit 220 (VA-106 / VA-273) and Outpost Road makes unhooking on-site easy before heading east into Williamsburg.",
+    "treeClearance": "Good — Open meadow and waterfront sightlines across primary RV rows with mature shade trees around perimeter loops.",
+    "bestBigRigLoops": "Main 50-Amp Full-Hookup Pull-Through Rows & Open Field / River-View Pads (longest pads and widest turning sweep).",
+    "bestSmallRigLoops": "Shaded Interior & Creekside Back-In Sites (suited for travel trailers and Class B/C motorhomes)."
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "From I-64, take Exit 220 (VA-106 / VA-273 South toward New Kent / Lanexa), follow VA-273 South (Farmers Drive) to US-60 East (Pocahontas Trail), turn right onto Outpost Road (Route 627), and follow it directly to 1428 Outpost Rd. Critical Warning: Avoid unverified narrow rural backroads north of US-60; stick to the Exit 220 / VA-273 / US-60 corridor."
+  },
+  "toadStrategy": {
+    "text": "Unhook your toad on your level pull-through pad after checking in at the main office, then use US-60 East or I-64 East (Exit 220) for an easy 20-minute drive into Colonial Williamsburg, Jamestown, and Busch Gardens."
+  },
+  "content": {
+    "overview": "Set along the Chickahominy River and Lake in Lanexa, Rockahock Campground offers 30/50-amp full-hookup and water/electric RV sites, seasonal swimming pool, boat ramp and marina slips, fishing pier, camp store, laundry, bathhouses, and live music/amphitheater grounds.",
+    "loopC": "Main 50-Amp Full-Hookup Pull-Through Rows & Open Field / River-View Pads: Longest level pads, widest turning clearance, and open sky for big rigs.",
+    "loopsAB": "Shaded Interior & Creekside Back-In Sites: Mature shade trees suited for travel trailers and Class B/C motorhomes."
+  }
+},
+  {
   "id": "jellystone-park-williamsburg",
   "name": "Jellystone Park Williamsburg",
   "ownertype": "Private Campground",
