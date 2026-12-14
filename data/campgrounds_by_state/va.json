@@ -1,5 +1,45 @@
 [
   {
+  "id": "ed-allens-campground",
+  "name": "Ed Allen's Campground & Cottages",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-14",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "VA",
+  "city": "Lanexa",
+  "featured": true,
+  "lat": 37.4168,
+  "lng": -76.9425,
+  "image": "/images/ed-allens-campground.jpg",
+  "mapImage": null,
+  "address": "13501 Campground Rd, Lanexa, VA 23089",
+  "gps": "37.4168° N, 76.9425° W",
+  "phone": "+1 (804) 966-2582",
+  "website": "http://edallens.com/",
+  "summary": "Classic family-owned waterfront RV campground along Chickahominy Lake in Lanexa (~20 minutes northwest of Williamsburg off I-64 Exit 220), offering 30/50-amp full-hookup pull-through and lakeside sites, boat launch, fishing pier, and swimming pool.",
+  "scorecard": {
+    "maxRigLength": "Up to 45–60+ ft on select 50-amp pull-through and open field sites (verify pad length for 40+ ft coaches with toads)",
+    "toadFriendliness": "High — Easy approach via I-64 Exit 220, US-60, and Campground Road makes unhooking on-site simple before driving into Williamsburg.",
+    "treeClearance": "Moderate-to-Good — Open meadow and lakeside sightlines across main RV rows; mature pine and hardwood shade on older interior loops.",
+    "bestBigRigLoops": "Main 50-Amp Full-Hookup Pull-Through Rows & Open Meadow Sites (longest pads and widest turning radius).",
+    "bestSmallRigLoops": "Shaded Interior & Lakefront Back-In Sites (suited for travel trailers and Class B/C motorhomes)."
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "From I-64, take Exit 220 (VA-106 / VA-273 South toward Lanexa), follow VA-273 South to US-60 East (Pocahontas Trail), turn right onto Outpost Road (Route 627), then turn onto Campground Road to 13501 Campground Rd. Critical Warning: Stick to the I-64 Exit 220 / US-60 / Outpost Rd approach and avoid unverified rural shortcuts with a tall rig."
+  },
+  "toadStrategy": {
+    "text": "Unhook your toad on your pull-through pad after checking in at the office, then run US-60 East or I-64 East into Colonial Williamsburg, Jamestown, and Yorktown."
+  },
+  "content": {
+    "overview": "Operating along the shoreline of Chickahominy Lake since 1954, Ed Allen's Campground & Cottages features 30/50-amp full-hookup RV sites, seasonal swimming pool, boat ramp, bait and tackle shop, fishing pier, laundry, and bathhouses.",
+    "loopC": "Main 50-Amp Full-Hookup Pull-Through Rows & Open Meadow Sites: Longest pads, widest turning sweep, and easiest big-rig access.",
+    "loopsAB": "Shaded Interior & Lakefront Back-In Sites: Mature shade trees suited for travel trailers and Class B/C motorhomes."
+  }
+},
+  {
   "id": "rockahock-campground",
   "name": "Rockahock Campground",
   "ownertype": "Private Campground",
