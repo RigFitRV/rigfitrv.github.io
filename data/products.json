@@ -1,4 +1,12 @@
 {
+  "sample-preduct-for-notes": {
+    "category": "admininfo",
+    "title": "Notes about product placement",
+    "_allcats": "connectivity, leveling, towing, water, electrical, safety, navigation",
+    "_note1": "Approach & Routing Section: navigation and safety",
+    "_note2": "Campground Overview Section: electrical, water, leveling, connectivity",
+    "_note3": "Toad Unhook Section: towing"
+  },
   "starlink-rv-ladder-mount": {
     "category": "connectivity",
     "title": "Recommended Satellite Mounting Gear",
