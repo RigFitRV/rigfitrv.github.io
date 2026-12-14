@@ -408,6 +408,8 @@ permalink: "c/{{ camp.id }}.html"
 <body data-campground-id="{{ camp.id }}">
   {% include "header.njk" %}
 
+  {% set usedKeys = [] %}
+
   <div class="container">
     <div class="article-card">
       <h1>{{ camp.name }} RV Guide: Rig Clearance, Loop Fit &amp; Toad Maneuverability</h1>
@@ -450,20 +452,20 @@ permalink: "c/{{ camp.id }}.html"
       <h2>🚧 {{ camp.approach.title or "Approach & Routing Warning" }}</h2>
       <p>{{ camp.approach.text }}</p>
 
-      {% if camp.approach.recommendedGear %}
-        {% set approachProduct = products | getProduct(camp.approach.recommendedGear.gearKey) %}
-        {% if approachProduct %}
+      {% set approachProducts = products | productsByCategory(["navigation", "safety"], 1, usedKeys) %}
+      {% if approachProducts.length > 0 %}
+        {% set approachProduct = approachProducts[0] %}
+        {% set usedKeys = usedKeys.concat([approachProduct.key]) %}
         {% set prodUrl = approachProduct.affiliateUrl or approachProduct.url or approachProduct.affiliateLink or approachProduct.link or approachProduct.amazonUrl %}
         <div class="gear-callout">
-          <div class="gear-callout-header">🧭 {{ approachProduct.title or "Recommended RV Navigation" }}</div>
+          <div class="gear-callout-header">🧭 {{ approachProduct.title or "Recommended RV Navigation & Safety" }}</div>
           <div class="gear-callout-body">
             <strong>Recommended Gear:</strong>
             {% if prodUrl %}<a href="{{ prodUrl }}" target="_blank" rel="nofollow noopener sponsored">{{ approachProduct.productName or approachProduct.title or approachProduct.name }}</a>{% else %}<strong>{{ approachProduct.productName or approachProduct.title or approachProduct.name }}</strong>{% endif %}
-            &mdash; {{ camp.approach.recommendedGear.reason }}
+            {% if approachProduct.description %}&mdash; {{ approachProduct.description }}{% endif %}
           </div>
           <p class="gear-disclosure">Note: As an Amazon Associate, we earn from qualifying purchases at no extra cost to you.</p>
         </div>
-        {% endif %}
       {% endif %}
 
       <div class="systems-check-box">
@@ -488,20 +490,20 @@ permalink: "c/{{ camp.id }}.html"
       {% endif %}
       <p>{{ camp.content.overview }}</p>
 
-      {% if camp.content.recommendedGear %}
-        {% set contentProduct = products | getProduct(camp.content.recommendedGear.gearKey) %}
-        {% if contentProduct %}
+      {% set overviewProducts = products | productsByCategory(["electrical", "water", "leveling", "connectivity"], 1, usedKeys) %}
+      {% if overviewProducts.length > 0 %}
+        {% set contentProduct = overviewProducts[0] %}
+        {% set usedKeys = usedKeys.concat([contentProduct.key]) %}
         {% set prodUrl = contentProduct.affiliateUrl or contentProduct.url or contentProduct.affiliateLink or contentProduct.link or contentProduct.amazonUrl %}
         <div class="gear-callout">
           <div class="gear-callout-header">🛠️ {{ contentProduct.title or "Recommended Campsite Gear" }}</div>
           <div class="gear-callout-body">
             <strong>Recommended Gear:</strong>
             {% if prodUrl %}<a href="{{ prodUrl }}" target="_blank" rel="nofollow noopener sponsored">{{ contentProduct.productName or contentProduct.title or contentProduct.name }}</a>{% else %}<strong>{{ contentProduct.productName or contentProduct.title or contentProduct.name }}</strong>{% endif %}
-            &mdash; {{ camp.content.recommendedGear.reason }}
+            {% if contentProduct.description %}&mdash; {{ contentProduct.description }}{% endif %}
           </div>
           <p class="gear-disclosure">Note: As an Amazon Associate, we earn from qualifying purchases at no extra cost to you.</p>
         </div>
-        {% endif %}
       {% endif %}
 
       {% if camp.content.loopC %}<p><strong>Big-Rig &amp; Full-Hookup Loops:</strong> {{ camp.content.loopC }}</p>{% endif %}
@@ -520,20 +522,20 @@ permalink: "c/{{ camp.id }}.html"
       <h2>🚗 Toad Unhook Strategy</h2>
       <p>{{ camp.toadStrategy.text or camp.toadStrategy }}</p>
 
-      {% if camp.toadStrategy.recommendedGear %}
-        {% set toadProduct = products | getProduct(camp.toadStrategy.recommendedGear.gearKey) %}
-        {% if toadProduct %}
+      {% set toadProducts = products | productsByCategory("towing", 1, usedKeys) %}
+      {% if toadProducts.length > 0 %}
+        {% set toadProduct = toadProducts[0] %}
+        {% set usedKeys = usedKeys.concat([toadProduct.key]) %}
         {% set prodUrl = toadProduct.affiliateUrl or toadProduct.url or toadProduct.affiliateLink or toadProduct.link or toadProduct.amazonUrl %}
         <div class="gear-callout">
           <div class="gear-callout-header">📷 {{ toadProduct.title or "Recommended Towing & Blind-Spot Gear" }}</div>
           <div class="gear-callout-body">
             <strong>Recommended Gear:</strong>
             {% if prodUrl %}<a href="{{ prodUrl }}" target="_blank" rel="nofollow noopener sponsored">{{ toadProduct.productName or toadProduct.title or toadProduct.name }}</a>{% else %}<strong>{{ toadProduct.productName or toadProduct.title or toadProduct.name }}</strong>{% endif %}
-            &mdash; {{ camp.toadStrategy.recommendedGear.reason }}
+            {% if toadProduct.description %}&mdash; {{ toadProduct.description }}{% endif %}
           </div>
           <p class="gear-disclosure">Note: As an Amazon Associate, we earn from qualifying purchases at no extra cost to you.</p>
         </div>
-        {% endif %}
       {% endif %}
 
       <hr>
