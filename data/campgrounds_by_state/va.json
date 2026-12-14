@@ -1,5 +1,45 @@
 [
   {
+  "id": "anvil-campground",
+  "name": "Anvil Campground",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-14",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "VA",
+  "city": "Williamsburg",
+  "featured": true,
+  "lat": 37.308205,
+  "lng": -76.729068,
+  "image": "/images/anvil-campground.jpg",
+  "mapImage": "/images/anvil-campground-map.jpg",
+  "address": "5243 Mooretown Rd, Williamsburg, VA 23188",
+  "gps": "37.3082° N, 76.7291° W",
+  "phone": "+1 (757) 565-2300",
+  "website": "https://anvilcampground.com/",
+  "summary": "Year-round family-owned RV park under 3 miles from Colonial Williamsburg featuring 50/30/20-amp full-hookup gravel and concrete patio sites up to 97 ft long, a seasonal heated pool, and easy access to Historic Triangle attractions.",
+  "scorecard": {
+    "maxRigLength": "Up to 45+ ft (Complete pull-throughs average 68 ft and Premium Patio back-in pads reach up to 97 ft with 50/30/20-amp full hookups)",
+    "toadFriendliness": "High — Direct Mooretown Road frontage just off VA-199 and I-64 makes unhooking on-site straightforward before running into Colonial Williamsburg or Busch Gardens (note: 1-vehicle limit on Compact/Small RV sites; Premium/Complete/Standard sites allow up to 2 vehicles).",
+    "treeClearance": "Good — Level, smooth tarmac internal lanes with open sky over Complete and Premium Patio rows; interior Standard and Compact sites have mature evening shade canopy.",
+    "bestBigRigLoops": "Premium Patio Concrete Back-In Sites (End sites #40, #46, #70, #77 up to 97 ft) & Complete 50-Amp Pull-Throughs (such as #39, averaging 68 ft).",
+    "bestSmallRigLoops": "Standard Shaded Back-In Sites (up to 35 ft) & Small RV Sites (under 30 ft; no tow dollies or extra trailers permitted on Small/Compact sites)."
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "From I-64, take Exit 234 (VA-199 East) to Mooretown Road South—or take Exit 238 and follow the blue Anvil Campground signs directly to the Main Entrance at 5243 Mooretown Road. Critical Warnings: Avoid cutting through narrow downtown Colonial Williamsburg historic streets or residential side roads; enter strictly via the Main Entrance sign off Mooretown Road."
+  },
+  "toadStrategy": {
+    "text": "Pull into your Complete pull-through or Premium Patio pad, unhook your toad on level ground (confirming 2-vehicle site allowance if booking a Standard or smaller site), and use Mooretown Road, VA-199, or local transit to visit Colonial Williamsburg and Busch Gardens without navigating tight historic parking lots."
+  },
+  "content": {
+    "overview": "Operating year-round since 1954, Anvil Campground is Williamsburg's closest RV park to Colonial Williamsburg and Busch Gardens, featuring high-end Powerhouse 50/30/20-amp full-hookup pedestals, cable TV, strong Wi-Fi, heated seasonal pool, laundry, camp store, and dog park.",
+    "loopC": "Premium Patio Concrete Sites & Complete 50-Amp Pull-Throughs: Longest pads (68–97 ft), widest turning clearance, and open sky for big rigs.",
+    "loopsAB": "Standard & Small RV Shaded Sites: Budget-friendly 50/30/20-amp full-hookup sites suited for travel trailers and Class B/C motorhomes under 35 ft."
+  }
+},
+  {
     "id": "endless-caverns-rv-resort",
     "name": "Endless Caverns RV Resort",
     "ownertype": "Private Campground",
