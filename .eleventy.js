@@ -131,6 +131,21 @@ module.exports = function(eleventyConfig) {
     return shuffled;
   });
 
+  // Randomly select N products from products.json, optionally excluding already-pinned keys
+  eleventyConfig.addFilter("randomProducts", function(products, count = 4, excludeKeys = []) {
+    if (!products || typeof products !== "object") return [];
+    const excluded = new Set(Array.isArray(excludeKeys) ? excludeKeys : []);
+    const pool = Object.entries(products)
+      .filter(([key, item]) => item && !excluded.has(key))
+      .map(([key, item]) => ({ key, ...item }));
+
+    for (let i = pool.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [pool[i], pool[j]] = [pool[j], pool[i]];
+    }
+    return pool.slice(0, count);
+  });
+
   return {
     dir: {
       input: "src",
