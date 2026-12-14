@@ -1,5 +1,45 @@
 [
   {
+  "id": "american-heritage-rv-park",
+  "name": "American Heritage RV Park",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-14",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "VA",
+  "city": "Williamsburg",
+  "featured": true,
+  "lat": 37.2237,
+  "lng": -76.4607,
+  "image": "/images/american-heritage-rv-park.jpg",
+  "mapImage": "/images/american-heritage-rv-park-map.jpg",
+  "address": "146 Maxton Ln, Williamsburg, VA 23188",
+  "gps": "37.2237° N, 76.4607° W",
+  "phone": "+1 (757) 566-2133",
+  "website": "https://www.americanheritagervpark.com/",
+  "summary": "Quiet 70-acre year-round big-rig RV park just off I-64 Exit 231A in Norge featuring 138 concrete-pad 30/50-amp full-hookup sites (including 80 spacious pull-throughs), swimming pool, pickleball courts, and open meadow sightlines.",
+  "scorecard": {
+    "maxRigLength": "Up to 60–70+ ft (138 full-hookup sites with concrete parking and patios, including 80 spacious pull-throughs built for big rigs with multiple slide-outs)",
+    "toadFriendliness": "High — Immediate access off I-64 Exit 231A and US-60 makes unhooking on level concrete pull-through pads straightforward before heading south to Williamsburg, Jamestown, or Yorktown.",
+    "treeClearance": "Good — Paved internal lanes bordered by tall Virginia pines with open sky above central pull-through meadow rows.",
+    "bestBigRigLoops": "Central Paved 50-Amp Full-Hookup Pull-Through Rows & Premium Patio Sites (80 pull-through pads with concrete parking/patios and wide turning clearance).",
+    "bestSmallRigLoops": "Wooded Perimeter Back-In Concrete Sites (shaded spots near nature trails and the fenced dog run)."
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "From I-64, take Exit 231A (VA-607 / Croaker Rd South) to US-60 West (Richmond Rd), turn left onto Maxton Lane (watch the quick turn near the church), and enter 300 yards ahead at 146 Maxton Ln. Note: An active rail line runs near the perimeter of the property, so request an interior row if sensitive to occasional train horns."
+  },
+  "toadStrategy": {
+    "text": "Pull straight onto your level concrete 50-amp pull-through pad, unhook your toad on paved ground, and take VA-199 South (Humelsine Parkway) to bypass local US-60 traffic into Historic Jamestowne, Colonial Williamsburg, or Yorktown."
+  },
+  "content": {
+    "overview": "Operating year-round across 70 acres of meadows and pine woodlands in Norge, American Heritage RV Park offers 138 concrete-pad 30/50-amp full-hookup sites, free Wi-Fi and cable TV, swimming pool, pickleball courts, mini golf, clubhouse, 24-hour laundry, on-site propane, and a fenced dog run.",
+    "loopC": "Central 50-Amp Full-Hookup Pull-Through Rows & Premium Patio Sites: Longest level concrete pads, open sky for Starlink/satellite, and easiest big-rig sweep.",
+    "loopsAB": "Shaded Perimeter Back-In Concrete Sites: Quieter tree-lined spots suited for travel trailers and Class B/C motorhomes."
+  }
+},
+  {
   "id": "anvil-campground",
   "name": "Anvil Campground",
   "ownertype": "Private Campground",
