@@ -1,4 +1,35 @@
 [
+        {
+    "id": "williamsburg-va-camping",
+    "slug": "williamsburg-va",
+    "eyebrow": "Regional RV Travel Guide • Williamsburg & Historic Triangle, VA",
+    "title": "Williamsburg, VA RV Navigation & Camping Guide",
+    "subtitle": "Big-Rig I-64 Approaches, Toad Staging & Historic Triangle Campground Guide",
+    "lead": "Navigate the I-64 peninsula corridor between Richmond and Hampton Roads with verified big-rig highway exits, bridge-tunnel clearance rules, and six vetted RV bases near Colonial Williamsburg, Jamestown, and Yorktown.",
+    "region": "Williamsburg",
+    "state": "VA",
+    "lat": 37.2707,
+    "lng": -76.7075,
+    "image": "/images/williamsburg-va-guide.jpg",
+    "summary": "Expert RV camping and navigation guide for Williamsburg, Norge, and Lanexa, VA. Features I-64 exit routing, Hampton Roads tunnel clearance warnings, toad strategies, and six audited RV campgrounds.",
+    "featuredCampgroundIds": [
+      "anvil-campground",
+      "american-heritage-rv-park",
+      "thousand-trails-williamsburg",
+      "jellystone-park-williamsburg",
+      "rockahock-campground",
+      "ed-allens-campground"
+    ],
+    "introHtml": "<h2>🌲 Why Williamsburg &amp; the Historic Triangle is an Elite RV Destination</h2><p>Anchored by Colonial Williamsburg, Historic Jamestowne, and Yorktown Battlefield, Virginia's Historic Triangle sits along a flat, easily navigated coastal peninsula flanked by the James, York, and Chickahominy rivers. For RVers, the corridor offers an ideal combination of direct Interstate 64 access, spacious pull-through RV resorts in Norge and Lanexa, and convenient perimeter highways like VA-199 that let you explore historic sites in a towed vehicle without ever taking a 40-foot coach into narrow colonial-era streets.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>Approaching Williamsburg from Richmond or the north via I-64 East is straightforward, with generous grade profiles and well-marked exits. However, RVers continuing east toward Norfolk and Virginia Beach—or crossing the James River south toward Surry—must plan carefully around height, propane, and ferry restrictions.</p><h3>Key Highway Approaches</h3><ul><li><strong>I-64 Westbound / Eastbound Corridor (Exits 220–238):</strong> The primary big-rig spine into the cluster. Exit 220 (VA-106 / VA-273) serves Rockahock and Ed Allen's along the Chickahominy River in Lanexa; Exits 231A and 231B (VA-607 / Croaker Rd) provide immediate frontage access to American Heritage RV Park and Thousand Trails Williamsburg; Exit 234 (VA-199 East) routes cleanly to Jellystone Park Williamsburg and Anvil Campground.</li><li><strong>VA-199 (Humelsine Parkway) Perimeter Loop:</strong> A divided four-lane bypass circling south and west of Colonial Williamsburg. Use VA-199 to connect between I-64, US-60, and VA-5 rather than cutting through downtown Williamsburg or Merchants Square.</li><li><strong>Hampton Roads Tunnel &amp; Ferry Restrictions:</strong> East of Williamsburg, the I-64 Hampton Roads Bridge-Tunnel (HRBT) enforces a strict 13'6&quot; vertical clearance and prohibits vehicles carrying more than two 20-lb LP cylinders (max 45 lbs total). Big rigs and propane-equipped coaches continuing to Virginia Beach should detour via I-664 (Monitor-Merrimac Memorial Bridge-Tunnel, 14'6&quot; clearance). Similarly, verify length and staging rules before using the Jamestown-Scotland Ferry off VA-31.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Set up base camp northwest of town off I-64 Exits 220, 231A/B, or 234, drop your toad on level concrete or gravel, and use VA-199 and the Colonial Parkway (note: commercial trucks are prohibited on the Colonial Parkway, though passenger toads are permitted) to bounce effortlessly between Jamestown, Williamsburg, and Yorktown.</blockquote>",
+    "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Summer heat and high Tidewater humidity push air conditioners to peak draw from June through September; full-hookup resorts in Norge and Lanexa offer reliable 50-amp service, though a 50-amp EMS surge protector with low-voltage protection is recommended during peak afternoon demand.</li><li><strong>Water Pressure &amp; Filtration:</strong> Municipal water in Williamsburg/James City County and deep well systems along the Chickahominy River generally run between 45 and 65 PSI; use an inline pressure regulator and sediment/carbon filter to protect fixtures from coastal mineral content.</li><li><strong>Cellular Coverage:</strong> Verizon, AT&amp;T, and T-Mobile deliver strong 5G/LTE coverage along the I-64, US-60, and VA-199 corridors, with slightly weaker signal pockets under dense pine canopies along Chickahominy Lake in Lanexa.</li></ul>",
+    "recommendedGearKeys": [
+      "garmin-rv-890",
+      "heavy-duty-surge-protector"
+    ],
+    "gearNote": "Essential bridge-tunnel routing GPS and 50-amp coastal campsite electrical protection.",
+    "updatePrompt": "Encountered a new low-hanging branch, I-64 construction detour, or updated site layout in the Williamsburg, Norge, or Lanexa area?",
+    "publishedDate": "2026-12-14"
+  },
       {
     "id": "shenandoah-valley-blue-ridge-camping",
     "slug": "shenandoah-valley-blue-ridge",
