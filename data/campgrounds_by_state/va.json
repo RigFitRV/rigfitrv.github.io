@@ -1,5 +1,46 @@
 [
   {
+  "id": "jellystone-park-williamsburg",
+  "name": "Jellystone Park Williamsburg",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-14",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "VA",
+  "city": "Williamsburg",
+  "featured": true,
+  "lat": 37.3651,
+  "lng": -76.7151,
+  "image": "/images/jellystone-park-williamsburg.jpg",
+  "mapImage": "/images/jellystone-park-williamsburg-map.jpg",
+  "mapImage2": "/images/jellystone-park-williamsburg-map2.jpg",
+  "address": "4000 Newman Rd, Williamsburg, VA 23188",
+  "gps": "37.3651° N, 76.7151° W",
+  "phone": "+1 (855) 881-1733",
+  "website": "https://jellystonewilliamsburg.com/",
+  "summary": "80-acre family camp-resort off Newman Road north of Williamsburg featuring 119 RV sites (including 50-amp pull-throughs up to 80 ft), heated pools, splash zone, jumping pillows, and shaded wooded loops.",
+  "scorecard": {
+    "maxRigLength": "Up to 80 ft on upper deluxe 50-amp pull-through pads",
+    "toadFriendliness": "High — Straightforward approach via VA-199, Mooretown Road, and Newman Road makes unhooking on-site simple before visiting area attractions.",
+    "treeClearance": "Moderate-to-Good — Open sky over upper pull-through rows; mature hardwood and pine canopy over lower wooded loops.",
+    "bestBigRigLoops": "Upper Campground 50-Amp Pull-Through Rows (level pads up to 80 ft with wide turning clearance).",
+    "bestSmallRigLoops": "Lower Campground Shaded Back-In Sites (wooded sites suited for travel trailers and Class B/C motorhomes)."
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "From I-64, take Exit 234 (VA-199 East) to Mooretown Road North, then turn onto Newman Road to 4000 Newman Rd. Critical Warning: Avoid narrow rural shortcuts off Fenton Mill Road or unverified secondary county lanes when towing or driving a 40+ ft coach."
+  },
+  "toadStrategy": {
+    "text": "Drop your toad on your upper pull-through pad after check-in, then run Newman Road to Mooretown Road and VA-199 for quick access to Colonial Williamsburg, Busch Gardens, and Yorktown."
+  },
+  "content": {
+    "overview": "Set on 80 wooded and open acres north of Williamsburg, Jellystone Park Williamsburg offers 119 RV sites with 30/50-amp hookups, two swimming pools, interactive water playground, jumping pillows, mini golf, pedal carts, camp store, and laundry.",
+    "loopC": "Upper Campground 50-Amp Pull-Through Rows: Level pads up to 80 ft, wide turning clearance, and open sky for big rigs.",
+    "loopsAB": "Lower Campground Shaded Back-In Sites: Wooded sites suited for travel trailers and Class B/C motorhomes."
+  }
+},
+  {
   "id": "thousand-trails-williamsburg",
   "name": "Thousand Trails Williamsburg",
   "ownertype": "Private Campground",
