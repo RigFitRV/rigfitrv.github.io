@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RigFitRV - RV Clearance, Loop Fit & Toad Logistics Guides</title>
+  <title>RigFitRV - RV Clearance, Loop Fit &amp; Toad Logistics Guides</title>
   <meta name="description" content="Real-world RV logistics, low clearance warnings, pull-through site specs, and toad maneuverability for campground navigation.">
   <link rel="stylesheet" href="style.css">
   <link rel="canonical" href="https://rigfitrv.com/">
@@ -60,39 +60,60 @@
       border: 1px solid #cbd5e1;
       border-radius: 8px;
       overflow: hidden;
-      margin: 0.5rem 0 2rem 0;
+      margin: 0.25rem 0 0.5rem 0;
       box-shadow: 0 1px 3px rgba(0,0,0,0.05);
       background: #ffffff;
     }
 
-    /* Single-Line Compact Filter Bar */
+    /* Desktop Single-Line Compact Filter Bar */
     .map-filter-bar {
       background-color: #1e293b;
       color: #ffffff;
-      padding: 0.35rem 0.75rem;
+      padding: 0.45rem 0.85rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       flex-wrap: nowrap;
-      gap: 0.5rem;
-      overflow-x: auto;
+      gap: 0.75rem;
+    }
+
+    .map-filter-title {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      color: #cbd5e1;
+      white-space: nowrap;
+      font-weight: 600;
+    }
+
+    .map-filter-controls {
+      display: flex;
+      gap: 0.85rem;
+      align-items: center;
+      flex-wrap: nowrap;
+    }
+
+    .map-filter-group {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
     }
 
     .map-filter-bar label {
       font-weight: 500;
       color: #cbd5e1;
-      margin-left: 0.25rem;
       white-space: nowrap;
+      margin: 0;
     }
 
     .map-filter-select {
       background: #0f172a;
       color: #ffffff;
       border: 1px solid #475569;
-      padding: 0.2rem 0.4rem;
+      padding: 0.25rem 0.5rem;
       border-radius: 4px;
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       outline: none;
       cursor: pointer;
     }
@@ -109,6 +130,14 @@
       border: none;
     }
 
+    .map-legend {
+      font-size: 0.84rem;
+      color: #64748b;
+      margin: 0.45rem 0 1.5rem 0;
+      text-align: right;
+      line-height: 1.45;
+    }
+
     /* Popup Card Layout */
     .leaflet-popup-content-wrapper {
       padding: 0.5rem;
@@ -117,6 +146,7 @@
     .leaflet-popup-content {
       margin: 8px 12px;
       width: 300px !important;
+      max-width: calc(100vw - 85px) !important;
     }
     .map-popup-card {
       display: flex;
@@ -124,8 +154,8 @@
       align-items: flex-start;
     }
     .map-popup-thumb {
-      width: 80px;
-      height: 80px;
+      width: 76px;
+      height: 76px;
       object-fit: cover;
       border-radius: 6px;
       flex-shrink: 0;
@@ -133,15 +163,16 @@
     }
     .map-popup-info {
       flex: 1;
+      min-width: 0;
     }
     .map-popup-info h3 {
       margin: 0 0 4px 0;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       color: #0f172a;
       line-height: 1.25;
     }
     .map-popup-info p {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: #475569;
       margin: 0 0 8px 0;
       line-height: 1.3;
@@ -152,8 +183,80 @@
     }
     .map-popup-info .btn {
       display: inline-block;
-      padding: 0.25rem 0.5rem;
+      padding: 0.25rem 0.55rem;
       font-size: 0.75rem;
+    }
+
+    /* Intro / Hero Value Prop Block */
+    .home-intro-block {
+      margin: 1.75rem 0 2rem 0;
+    }
+    .home-intro-block h1 {
+      font-size: 1.75rem;
+      color: #0f172a;
+      margin: 0 0 0.65rem 0;
+      line-height: 1.25;
+    }
+    .home-intro-block p {
+      margin: 0;
+      color: #334155;
+      line-height: 1.6;
+    }
+
+    /* Top 3 Featured Campground Cards */
+    .featured-cards-grid {
+      display: grid;
+      gap: 1.35rem;
+      margin-top: 1rem;
+    }
+    .featured-camp-card {
+      border: 1px solid #e2e8f0;
+      padding: 1.35rem;
+      border-radius: 8px;
+      background-color: #ffffff;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+    }
+    .featured-camp-media {
+      position: relative;
+      margin: 0 0 0.95rem 0;
+    }
+    .featured-camp-img {
+      height: 195px;
+      object-fit: cover;
+      width: 100%;
+      border-radius: 6px;
+      display: block;
+    }
+    .featured-camp-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 72px;
+      height: auto;
+      pointer-events: none;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.35));
+    }
+    .featured-camp-updated {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background: rgba(15, 23, 42, 0.88);
+      color: #ffffff;
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+    .featured-camp-card h3 {
+      margin: 0 0 0.45rem 0;
+      font-size: 1.15rem;
+      color: #0f172a;
+      line-height: 1.3;
+    }
+    .featured-camp-card p {
+      color: #334155;
+      line-height: 1.52;
+      margin: 0 0 1rem 0;
     }
 
     /* Random Technical Guides Box */
@@ -186,11 +289,6 @@
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 0.75rem;
-    }
-    @media (max-width: 640px) {
-      .tech-guides-grid {
-        grid-template-columns: 1fr;
-      }
     }
     .tech-guide-link {
       display: flex;
@@ -227,17 +325,12 @@
       gap: 1.25rem;
       margin-top: 1rem;
     }
-    @media (max-width: 640px) {
-      .half-width-cards-grid {
-        grid-template-columns: 1fr;
-      }
-    }
     .half-card {
       border: 1px solid #e2e8f0;
       padding: 1.15rem;
-      border-radius: 6px;
+      border-radius: 8px;
       background-color: #ffffff;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
       display: flex;
       flex-direction: column;
     }
@@ -246,7 +339,7 @@
       margin: 0 0 0.85rem 0;
     }
     .half-card-img {
-      height: 155px;
+      height: 165px;
       object-fit: cover;
       width: 100%;
       border-radius: 6px;
@@ -264,11 +357,12 @@
       margin: 0 0 0.45rem 0;
       font-size: 1.05rem;
       color: #0f172a;
+      line-height: 1.32;
     }
     .half-card p {
       color: #334155;
       font-size: 0.88rem;
-      line-height: 1.45;
+      line-height: 1.48;
       margin: 0 0 1rem 0;
       flex: 1;
       display: -webkit-box;
@@ -280,6 +374,184 @@
       align-self: flex-start;
       font-size: 0.84rem;
       padding: 0.45rem 0.85rem;
+    }
+
+    /* Core Ground-Truth Focus Box */
+    .core-focus-box {
+      background-color: #f1f5f9;
+      border-top: 4px solid #2563eb;
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-top: 2.25rem;
+      margin-bottom: 1.75rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    .core-focus-box h2 {
+      margin-top: 0;
+      margin-bottom: 1rem;
+      font-size: 1.25rem;
+      color: #0f172a;
+      text-align: center;
+    }
+    .core-focus-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.15rem;
+    }
+    .core-focus-card {
+      background: #ffffff;
+      padding: 1rem;
+      border-radius: 6px;
+      border: 1px solid #cbd5e1;
+      text-align: center;
+    }
+
+    /* Submit Intelligence Box */
+    .home-submit-banner {
+      background-color: #1e293b;
+      color: #ffffff;
+      padding: 2rem 1.5rem;
+      border-radius: 8px;
+      margin-top: 1.5rem;
+      text-align: center;
+    }
+    .home-submit-banner h2 {
+      color: #ffffff;
+      margin: 0 0 0.5rem 0;
+    }
+    .home-submit-banner p {
+      color: #cbd5e1;
+      margin: 0 0 1.25rem 0;
+    }
+
+    /* Mobile & Tablet Responsive Overrides (Desktop > 768px Unchanged) */
+    @media (max-width: 768px) {
+      .container {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+      }
+      .article-card {
+        padding: 1rem !important;
+      }
+
+      /* Mobile Map Filter Bar: Clean 3-Column Grid so Dropdown Text Never Truncates */
+      .map-filter-bar {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0.6rem 0.7rem;
+        gap: 0.45rem;
+      }
+      .map-filter-title {
+        font-size: 0.78rem;
+      }
+      .map-filter-controls {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.45rem;
+        width: 100%;
+      }
+      .map-filter-group {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.2rem;
+        min-width: 0;
+      }
+      .map-filter-bar label {
+        font-size: 0.7rem;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+        color: #94a3b8;
+      }
+      .map-filter-select {
+        width: 100%;
+        min-width: 0;
+        padding: 0.35rem 0.35rem;
+        font-size: 0.78rem;
+      }
+
+      /* Compact Mobile Map Height so H1 & Content Stay Visible Above/Near Fold */
+      #homepage-map {
+        height: 300px;
+      }
+      .map-legend {
+        text-align: left;
+        font-size: 0.78rem;
+        margin-bottom: 1.25rem;
+      }
+
+      .home-intro-block {
+        margin: 1.25rem 0 1.5rem 0;
+      }
+      .home-intro-block h1 {
+        font-size: 1.45rem;
+      }
+
+      .featured-camp-card {
+        padding: 1rem;
+      }
+      .featured-camp-img {
+        height: 170px;
+      }
+      .featured-camp-card .btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+      }
+
+      .tech-guides-box {
+        padding: 1rem;
+        margin: 1.5rem 0;
+      }
+      .tech-guides-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .half-width-cards-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+      .half-card {
+        padding: 1rem;
+      }
+      .half-card .btn {
+        align-self: stretch;
+        display: block;
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+      }
+
+      .core-focus-box {
+        padding: 1.15rem 1rem;
+        margin-top: 1.75rem;
+      }
+      .core-focus-grid {
+        grid-template-columns: 1fr;
+        gap: 0.85rem;
+      }
+      .core-focus-card {
+        text-align: left;
+        display: flex;
+        align-items: flex-start;
+        gap: 0.85rem;
+        padding: 0.9rem;
+      }
+      .core-focus-icon {
+        font-size: 1.5rem !important;
+        margin-bottom: 0 !important;
+        flex-shrink: 0;
+        line-height: 1.2;
+      }
+
+      .home-submit-banner {
+        padding: 1.5rem 1rem;
+      }
+      .home-submit-banner .btn {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+      }
     }
   </style>
 
@@ -308,14 +580,14 @@
       <section style="margin-top: 0; padding-top: 0;">
 
         <div class="map-wrapper">
-          <!-- Single-Line Compact Top Filter Bar -->
+          <!-- Responsive Filter Bar -->
           <div class="map-filter-bar">
-            <div style="display: flex; align-items: center; gap: 0.25rem;">
-              <span style="font-size: 0.85rem;">📍</span>
-              <span style="font-size: 0.8rem; color: #cbd5e1; white-space: nowrap; font-weight: 600;">Filters:</span>
+            <div class="map-filter-title">
+              <span>📍</span>
+              <span>Filter Map &amp; Guides:</span>
             </div>
             
-            <div style="display: flex; gap: 0.85rem; align-items: center; flex-wrap: nowrap;">
+            <div class="map-filter-controls">
               <div class="map-filter-group">
                 <label for="owner-filter">Type:</label>
                 <select id="owner-filter" class="map-filter-select">
@@ -348,21 +620,21 @@
           <div id="homepage-map"></div>
         </div>
 
-        <!-- Right-Justified Map Legend -->
-        <p style="font-size: 0.85rem; color: #64748b; margin: 0.4rem 0 1.5rem 0; text-align: right;">Click pins to preview guides (<span style="color: #15803d; font-weight: bold;">■ State Park</span>, <span style="color: #2563eb; font-weight: bold;">■ Private</span>, <span style="color: #e76f51; font-weight: bold;">■ National Park</span>)</p>
+        <!-- Map Legend -->
+        <p class="map-legend">Click pins to preview guides (<span style="color: #15803d; font-weight: bold;">■ State Park</span>, <span style="color: #2563eb; font-weight: bold;">■ Private</span>, <span style="color: #e76f51; font-weight: bold;">■ National Park</span>)</p>
 
       </section>
 
       <!-- WELCOME TEXT (BETWEEN MAP AND FEATURED CARDS) -->
-      <div style="margin: 2rem 0;">
-        <h1 style="font-size: 1.75rem;">Travel with Confidence, Not Guesswork</h1>
-        <p style="margin-bottom: 0;">Welcome to <strong>RigFitRV</strong>. We provide RV owners—specifically motorhomes and rigs towing vehicles—with exact, verified logistical intelligence before arriving at a campground. Stop worrying about unexpected low branch overhangs, impossible tail-swing turnarounds, or tight loop geometries.</p>
+      <div class="home-intro-block">
+        <h1>Travel with Confidence, Not Guesswork</h1>
+        <p>Welcome to <strong>RigFitRV</strong>. We provide RV owners—specifically motorhomes and rigs towing vehicles—with exact, verified logistical intelligence before arriving at a campground. Stop worrying about unexpected low branch overhangs, impossible tail-swing turnarounds, or tight loop geometries.</p>
       </div>
 
       <!-- SECTION 2: FEATURED FULL-WIDTH CARDS CONTAINER (TOP 3) -->
-      <section style="margin-top: 2rem;">
+      <section style="margin-top: 1.75rem;">
         <h2>Recently Added &amp; Updated Campground Guides</h2>
-        <div id="featured-cards-container" style="display: grid; gap: 1.5rem; margin-top: 1rem;">
+        <div id="featured-cards-container" class="featured-cards-grid">
           <p style="color: #64748b; font-style: italic;">Loading latest campground guides...</p>
         </div>
       </section>
@@ -413,36 +685,42 @@
       {% endif %}
 
       <!-- CORE GROUND-TRUTH FOCUS BOX -->
-      <div style="background-color: #f1f5f9; border-top: 4px solid #2563eb; border-radius: 8px; padding: 1.5rem; margin-top: 2.5rem; margin-bottom: 2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
-        <h2 style="margin-top: 0; margin-bottom: 1rem; font-size: 1.25rem; color: #0f172a; text-align: center;">Our Core Ground-Truth Focus</h2>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem;">
+      <div class="core-focus-box">
+        <h2>Our Core Ground-Truth Focus</h2>
+        <div class="core-focus-grid">
           
-          <div style="background: #ffffff; padding: 1rem; border-radius: 6px; border: 1px solid #cbd5e1; text-align: center;">
-            <div style="font-size: 1.8rem; margin-bottom: 0.25rem;">🌲</div>
-            <h3 style="margin: 0 0 0.5rem 0; font-size: 1.05rem; color: #1e293b;">Clearance & Routes</h3>
-            <p style="margin: 0; font-size: 0.88rem; color: #475569; line-height: 1.4;">Verified overhead branch clearance, tree canopy warnings, and big-rig-safe approach routes.</p>
+          <div class="core-focus-card">
+            <div class="core-focus-icon" style="font-size: 1.8rem; margin-bottom: 0.25rem;">🌲</div>
+            <div>
+              <h3 style="margin: 0 0 0.4rem 0; font-size: 1.05rem; color: #1e293b;">Clearance &amp; Routes</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: #475569; line-height: 1.4;">Verified overhead branch clearance, tree canopy warnings, and big-rig-safe approach routes.</p>
+            </div>
           </div>
 
-          <div style="background: #ffffff; padding: 1rem; border-radius: 6px; border: 1px solid #cbd5e1; text-align: center;">
-            <div style="font-size: 1.8rem; margin-bottom: 0.25rem;">🚗</div>
-            <h3 style="margin: 0 0 0.5rem 0; font-size: 1.05rem; color: #1e293b;">Toad & Staging</h3>
-            <p style="margin: 0; font-size: 0.88rem; color: #475569; line-height: 1.4;">Practical unhooking locations, front-office bottlenecks, and rear overflow staging areas.</p>
+          <div class="core-focus-card">
+            <div class="core-focus-icon" style="font-size: 1.8rem; margin-bottom: 0.25rem;">🚗</div>
+            <div>
+              <h3 style="margin: 0 0 0.4rem 0; font-size: 1.05rem; color: #1e293b;">Toad &amp; Staging</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: #475569; line-height: 1.4;">Practical unhooking locations, front-office bottlenecks, and rear overflow staging areas.</p>
+            </div>
           </div>
 
-          <div style="background: #ffffff; padding: 1rem; border-radius: 6px; border: 1px solid #cbd5e1; text-align: center;">
-            <div style="font-size: 1.8rem; margin-bottom: 0.25rem;">📐</div>
-            <h3 style="margin: 0 0 0.5rem 0; font-size: 1.05rem; color: #1e293b;">Rig-Fit & Site Selection</h3>
-            <p style="margin: 0; font-size: 0.88rem; color: #475569; line-height: 1.4;">Campsite backup angles, pull-through lengths, hill grades, and turnarounds for large rigs.</p>
+          <div class="core-focus-card">
+            <div class="core-focus-icon" style="font-size: 1.8rem; margin-bottom: 0.25rem;">📐</div>
+            <div>
+              <h3 style="margin: 0 0 0.4rem 0; font-size: 1.05rem; color: #1e293b;">Rig-Fit &amp; Site Selection</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: #475569; line-height: 1.4;">Campsite backup angles, pull-through lengths, hill grades, and turnarounds for large rigs.</p>
+            </div>
           </div>
 
         </div>
       </div>
 
       <!-- SUBMIT INTELLIGENCE BOX -->
-      <div style="background-color: #1e293b; color: #ffffff; padding: 2rem; border-radius: 8px; margin-top: 1.5rem; text-align: center;">
-        <h2 style="color: #ffffff; margin-top: 0;">Have Ground-Truth Intelligence?</h2>
-        <p style="color: #cbd5e1;">Don't see a campground listed or have tips on low clearance, toad unhooking, or big-rig sites?</p>
-        <div style="margin-top: 1.5rem;">
+      <div class="home-submit-banner">
+        <h2>Have Ground-Truth Intelligence?</h2>
+        <p>Don't see a campground listed or have tips on low clearance, toad unhooking, or big-rig sites?</p>
+        <div>
           <a href="submit/" class="btn">+ Submit a New Campground</a>
         </div>
       </div>
@@ -564,7 +842,7 @@
         });
 
         if (mapBounds.length > 0) {
-          map.fitBounds(mapBounds, { padding: [40, 40], maxZoom: 10 });
+          map.fitBounds(mapBounds, { padding: [35, 35], maxZoom: 10 });
         }
 
         // --- B. POPULATE TOP 3 FULL-WIDTH FEATURED CARDS (Sorted by updatedDate || addedDate) ---
@@ -586,22 +864,22 @@
 
         cardsContainer.innerHTML = latestCampgrounds.map(c => {
           const verifiedBadgeHtml = c.ownerVerified
-            ? `<img src="images/owner-verified-badge.svg" alt="Owner Verified Campground" style="position: absolute; top: 10px; right: 10px; width: 76px; height: auto; pointer-events: none; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.35));">`
+            ? `<img src="images/owner-verified-badge.svg" alt="Owner Verified Campground" class="featured-camp-badge">`
             : '';
 
           const updatedPillHtml = c.updatedDate
-            ? `<span style="position: absolute; bottom: 10px; left: 10px; background: rgba(15, 23, 42, 0.88); color: #ffffff; font-size: 0.75rem; font-weight: 600; padding: 3px 8px; border-radius: 4px;">Updated ${formatShortMonthYear(c.updatedDate)}</span>`
+            ? `<span class="featured-camp-updated">Updated ${formatShortMonthYear(c.updatedDate)}</span>`
             : '';
 
           return `
-            <div style="border: 1px solid #e2e8f0; padding: 1.5rem; border-radius: 6px; background-color: #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,0.02);">
-              <div style="position: relative; margin: 0 0 1rem 0;">
-                <img src="${c.image}" alt="${c.name}" style="max-height: 200px; object-fit: cover; width: 100%; border-radius: 6px; display: block;" onerror="this.src='favicon-96x96.png'; this.style.objectFit='contain';">
+            <div class="featured-camp-card">
+              <div class="featured-camp-media">
+                <img src="${c.image}" alt="${c.name}" class="featured-camp-img" onerror="this.src='favicon-96x96.png'; this.style.objectFit='contain';">
                 ${verifiedBadgeHtml}
                 ${updatedPillHtml}
               </div>
-              <h3 style="margin-top: 0; color: #0f172a;">${c.name} (${c.state})</h3>
-              <p style="color: #334155; line-height: 1.5;">${c.summary}</p>
+              <h3>${c.name} (${c.state})</h3>
+              <p>${c.summary}</p>
               <a href="c/${c.id}/" class="btn">View ${c.name} Guide →</a>
             </div>
           `;
