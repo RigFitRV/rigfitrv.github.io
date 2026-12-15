@@ -16,30 +16,93 @@ permalink: "c/{{ camp.id }}.html"
   <link rel="stylesheet" href="/style.css">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
 
-  <!-- Auto-Generated Campground Schema (JSON-LD) -->
+  <!-- Auto-Generated Structured Data Graph (WebPage + Campground + BreadcrumbList) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Campground",
-    "name": {{ camp.name | dump | safe }},
-    "description": {{ camp.summary | dump | safe }},
-    "telephone": {{ camp.phone | dump | safe }},
-    "url": {{ camp.website | dump | safe }},
-    {% if camp.addedDate %}"datePublished": {{ camp.addedDate | dump | safe }},{% endif %}
-    {% if camp.updatedDate %}"dateModified": {{ camp.updatedDate | dump | safe }},{% endif %}
-    {% if camp.image %}"image": "https://rigfitrv.com{{ camp.image }}",{% endif %}
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": {{ camp.address | dump | safe }},
-      "addressLocality": {{ camp.city | dump | safe }},
-      "addressRegion": {{ camp.state | dump | safe }},
-      "addressCountry": "US"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": {{ camp.lat }},
-      "longitude": {{ camp.lng }}
-    }
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://rigfitrv.com/c/{{ camp.id }}/#webpage",
+        "url": "https://rigfitrv.com/c/{{ camp.id }}/",
+        "name": {{ (camp.name + " RV Guide: Rig Clearance, Loop Fit & Toad Maneuverability - RigFitRV") | dump | safe }},
+        "description": {{ camp.summary | dump | safe }},
+        "isPartOf": {
+          "@id": "https://rigfitrv.com/#website"
+        },
+        "about": {
+          "@id": "https://rigfitrv.com/c/{{ camp.id }}/#campground"
+        },
+        "mainEntity": {
+          "@id": "https://rigfitrv.com/c/{{ camp.id }}/#campground"
+        }{% if camp.addedDate %},
+        "datePublished": {{ camp.addedDate | dump | safe }}{% endif %}{% if camp.updatedDate %},
+        "dateModified": {{ camp.updatedDate | dump | safe }}{% endif %}
+      },
+      {
+        "@type": "Campground",
+        "@id": "https://rigfitrv.com/c/{{ camp.id }}/#campground",
+        "name": {{ camp.name | dump | safe }},
+        "description": {{ camp.summary | dump | safe }},
+        "url": "https://rigfitrv.com/c/{{ camp.id }}/",
+        {% if camp.website %}"sameAs": {{ camp.website | dump | safe }},{% endif %}
+        {% if camp.phone %}"telephone": {{ camp.phone | dump | safe }},{% endif %}
+        {% if camp.image %}"image": "https://rigfitrv.com{{ camp.image }}",{% endif %}
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": {{ camp.address | dump | safe }},
+          "addressLocality": {{ camp.city | dump | safe }},
+          "addressRegion": {{ camp.state | dump | safe }},
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": {{ camp.lat }},
+          "longitude": {{ camp.lng }}
+        },
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Maximum Rig Length",
+            "value": {{ camp.scorecard.maxRigLength | dump | safe }}
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Toad Friendliness",
+            "value": {{ camp.scorecard.toadFriendliness | dump | safe }}
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Tree Clearance",
+            "value": {{ camp.scorecard.treeClearance | dump | safe }}
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rigfitrv.com/c/{{ camp.id }}/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rigfitrv.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": {{ (camp.state + " Campgrounds") | dump | safe }},
+            "item": "https://rigfitrv.com/states/{{ camp.state | lower }}/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": {{ camp.name | dump | safe }},
+            "item": "https://rigfitrv.com/c/{{ camp.id }}/"
+          }
+        ]
+      }
+    ]
   }
   </script>
 
