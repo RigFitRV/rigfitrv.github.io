@@ -21,10 +21,65 @@ eleventyExcludeFromCollections: true
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 
   <style>
+    /* Visible Breadcrumb Navigation */
+    .breadcrumb-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.82rem;
+      color: #64748b;
+      margin: 0 0 0.85rem 0;
+    }
+    .breadcrumb-nav a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .breadcrumb-nav a:hover {
+      text-decoration: underline;
+    }
+    .breadcrumb-sep {
+      color: #94a3b8;
+    }
+    .breadcrumb-current {
+      color: #334155;
+      font-weight: 600;
+    }
+
+    .stats-main {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .stats-article h1 {
+      margin: 0 0 0.45rem 0;
+      font-size: 1.85rem;
+      color: #0f172a;
+      line-height: 1.25;
+    }
+    .stats-subtitle {
+      color: #64748b;
+      font-size: 0.9rem;
+      margin: 0 0 1.35rem 0;
+      line-height: 1.5;
+    }
+    .stats-article h2 {
+      font-size: 1.28rem;
+      color: #0f172a;
+      margin: 0 0 0.75rem 0;
+      line-height: 1.3;
+    }
+    .stats-divider {
+      border: 0;
+      border-top: 1px solid #e2e8f0;
+      margin: 1.5rem 0;
+    }
+
     .stats-table {
       width: 100%;
       border-collapse: collapse;
-      margin-bottom: 1.75rem;
+      margin-bottom: 1.5rem;
       font-size: 0.95rem;
     }
     .stats-table th {
@@ -35,8 +90,9 @@ eleventyExcludeFromCollections: true
       color: #0f172a;
     }
     .stats-table td {
-      padding: 0.5rem 0.75rem;
+      padding: 0.52rem 0.75rem;
       border: 1px solid #e2e8f0;
+      line-height: 1.4;
     }
     .stats-table tr:hover td {
       background: #f8fafc;
@@ -45,20 +101,45 @@ eleventyExcludeFromCollections: true
       text-align: right;
       font-variant-numeric: tabular-nums;
       width: 130px;
+      white-space: nowrap;
     }
     .stats-subrow td:first-child {
       padding-left: 1.75rem;
       color: #475569;
     }
+
+    /* Audit Filter Pills */
+    .audit-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin: 0.5rem 0 0.85rem 0;
+    }
+    .audit-filter-btn {
+      padding: 0.32rem 0.72rem;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #334155;
+      cursor: pointer;
+    }
+    .audit-filter-btn.active {
+      background: #0f172a;
+      border-color: #0f172a;
+      color: #ffffff;
+    }
+
     .state-jump-bar {
       display: flex;
       flex-wrap: wrap;
       gap: 0.5rem;
-      margin: 0.75rem 0 1.25rem 0;
+      margin: 0.65rem 0 1.25rem 0;
     }
     .state-jump-pill {
       display: inline-block;
-      padding: 0.25rem 0.65rem;
+      padding: 0.28rem 0.68rem;
       background: #f1f5f9;
       border: 1px solid #cbd5e1;
       border-radius: 999px;
@@ -71,8 +152,8 @@ eleventyExcludeFromCollections: true
       background: #e2e8f0;
     }
     .state-heading {
-      margin: 1.5rem 0 0.4rem 0;
-      padding-bottom: 0.25rem;
+      margin: 1.5rem 0 0.45rem 0;
+      padding-bottom: 0.3rem;
       border-bottom: 1px solid #e2e8f0;
       font-size: 1.15rem;
     }
@@ -82,10 +163,18 @@ eleventyExcludeFromCollections: true
     .state-heading a:hover {
       text-decoration: underline;
     }
+    .stats-list {
+      line-height: 1.7;
+      margin: 0.4rem 0 0 0;
+      padding-left: 1.4rem;
+    }
+    .stats-list li {
+      margin-bottom: 0.3rem;
+    }
     .badge-verified {
       display: inline-block;
-      padding: 0.05rem 0.4rem;
-      font-size: 0.75rem;
+      padding: 0.06rem 0.42rem;
+      font-size: 0.74rem;
       font-weight: 600;
       color: #166534;
       background: #dcfce7;
@@ -94,12 +183,57 @@ eleventyExcludeFromCollections: true
     }
     .badge-nomap {
       display: inline-block;
-      padding: 0.05rem 0.4rem;
-      font-size: 0.75rem;
+      padding: 0.06rem 0.42rem;
+      font-size: 0.74rem;
+      font-weight: 600;
       color: #92400e;
       background: #fef3c7;
       border-radius: 4px;
       margin-left: 0.35rem;
+    }
+
+    /* Mobile & Tablet Responsive Overrides (Desktop > 768px Unchanged) */
+    @media (max-width: 768px) {
+      .stats-main.container {
+        margin: 1rem auto !important;
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+      }
+      .article-card {
+        padding: 1.05rem !important;
+      }
+      .stats-article h1 {
+        font-size: 1.5rem;
+      }
+      .stats-subtitle {
+        font-size: 0.85rem;
+        margin-bottom: 1.1rem;
+      }
+      .stats-article h2 {
+        font-size: 1.18rem;
+      }
+      .stats-table {
+        font-size: 0.88rem;
+      }
+      .stats-table th,
+      .stats-table td {
+        padding: 0.48rem 0.6rem;
+      }
+      .stats-num {
+        width: 95px;
+      }
+      .stats-subrow td:first-child {
+        padding-left: 1.25rem;
+      }
+      .stats-list {
+        padding-left: 1.15rem;
+        font-size: 0.92rem;
+        line-height: 1.6;
+      }
+      .state-jump-pill {
+        font-size: 0.82rem;
+        padding: 0.25rem 0.6rem;
+      }
     }
   </style>
 </head>
@@ -174,12 +308,19 @@ eleventyExcludeFromCollections: true
     {% endif %}
   {% endfor %}
   {% set sortedStates = statesList | sort %}
+  {% set missingMapCount = totalCampgrounds - withMapCount %}
 
-  <main class="container" style="max-width: 960px; margin: 2rem auto; padding: 0 1rem;">
-    <div class="article-card">
-      <h1 style="margin-top: 0;">RigFitRV Live Site Stats &amp; Directory Index</h1>
-      <p style="color: #64748b; font-size: 0.9rem; margin-bottom: 1.5rem;">
-        Internal reference page • Built live from <code>data/campgrounds_by_state/</code> and <code>guides.json</code>.
+  <main class="container stats-main">
+    <div class="article-card stats-article">
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span class="breadcrumb-sep">&rsaquo;</span>
+        <span class="breadcrumb-current">Site Stats</span>
+      </nav>
+
+      <h1>RigFitRV Live Site Stats &amp; Directory Index</h1>
+      <p class="stats-subtitle">
+        Internal reference page &bull; Built live from <code>data/campgrounds_by_state/</code> and <code>guides.json</code>.
       </p>
 
       {# Summary Stats Table #}
@@ -244,27 +385,27 @@ eleventyExcludeFromCollections: true
         </tbody>
       </table>
 
-      <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 1.5rem 0;">
+      <hr class="stats-divider">
 
       {# Regional Guides Quick Links #}
       <h2>Regional Guides ({{ regionalGuides | length }})</h2>
-      <ul style="line-height: 1.7;">
+      <ul class="stats-list">
         {% for guide in regionalGuides %}
           <li>
             <a href="/g/{{ guide.slug }}/">{{ guide.title }}</a>
             <span style="color: #64748b; font-size: 0.85rem;">
-              ({{ guide.state }} • {{ guide.featuredCampgroundIds | length if guide.featuredCampgroundIds else 0 }} campgrounds • Published {{ guide.publishedDate }})
+              ({{ guide.state }} &bull; {{ guide.featuredCampgroundIds | length if guide.featuredCampgroundIds else 0 }} campgrounds &bull; Published {{ guide.publishedDate }})
             </span>
           </li>
         {% endfor %}
       </ul>
 
-      <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 1.5rem 0;">
+      <hr class="stats-divider">
 
       {# Technical Guides Quick Links #}
       <h2>Technical Guides ({{ technicalGuides | length }})</h2>
       {% if technicalGuides | length > 0 %}
-        <ul style="line-height: 1.7;">
+        <ul class="stats-list">
           {% for guide in technicalGuides %}
             <li>
               <a href="/g/{{ guide.slug }}/">{{ guide.title }}</a>
@@ -278,10 +419,16 @@ eleventyExcludeFromCollections: true
         <p style="color: #64748b; font-size: 0.9rem;">No technical guides found in <code>guides.json</code>.</p>
       {% endif %}
 
-      <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 1.5rem 0;">
+      <hr class="stats-divider">
 
       {# Campgrounds Grouped by State (State Heading = State Page Link + Count) #}
       <h2>All Campgrounds by State ({{ totalCampgrounds }})</h2>
+
+      <div class="audit-filter-bar" role="group" aria-label="Filter directory list">
+        <button type="button" class="audit-filter-btn active" onclick="filterStatsList('all', this)">All ({{ totalCampgrounds }})</button>
+        <button type="button" class="audit-filter-btn" onclick="filterStatsList('nomap', this)">No Approach Map ({{ missingMapCount }})</button>
+        <button type="button" class="audit-filter-btn" onclick="filterStatsList('verified', this)">Owner-Verified ({{ verifiedCount }})</button>
+      </div>
 
       <div class="state-jump-bar">
         {% for st in sortedStates %}
@@ -299,31 +446,55 @@ eleventyExcludeFromCollections: true
           {% if c.state == st %}{% set stCount = stCount + 1 %}{% endif %}
         {% endfor %}
 
-        <h3 id="state-{{ st | lower }}" class="state-heading">
-          <a href="/states/{{ st | lower }}/">{{ st }} ({{ stCount }})</a>
-          <span style="font-size: 0.8rem; font-weight: 400; color: #64748b; margin-left: 0.4rem;">→ State Page</span>
-        </h3>
+        <div class="state-group" data-state="{{ st | lower }}">
+          <h3 id="state-{{ st | lower }}" class="state-heading">
+            <a href="/states/{{ st | lower }}/">{{ st }} ({{ stCount }})</a>
+            <span style="font-size: 0.8rem; font-weight: 400; color: #64748b; margin-left: 0.4rem;">&rarr; State Page</span>
+          </h3>
 
-        <ul style="line-height: 1.7; margin-top: 0.4rem;">
-          {% for camp in allCampgrounds | sort(false, false, "name") %}
-            {% if camp.state == st %}
-              <li>
-                <a href="/c/{{ camp.id }}/">{{ camp.name }}</a>
-                <span style="color: #64748b; font-size: 0.85rem;">
-                  — {{ camp.city }}, {{ camp.state }} ({{ camp.ownertype }})
-                </span>
-                {% if camp.ownerVerified %}<span class="badge-verified">Owner-Verified</span>{% endif %}
-                {% if not camp.mapImage %}<span class="badge-nomap">No Map</span>{% endif %}
-              </li>
-            {% endif %}
-          {% endfor %}
-        </ul>
+          <ul class="stats-list">
+            {% for camp in allCampgrounds | sort(false, false, "name") %}
+              {% if camp.state == st %}
+                <li class="camp-audit-item" data-verified="{{ 'true' if camp.ownerVerified else 'false' }}" data-nomap="{{ 'false' if camp.mapImage else 'true' }}">
+                  <a href="/c/{{ camp.id }}/">{{ camp.name }}</a>
+                  <span style="color: #64748b; font-size: 0.85rem;">
+                    &mdash; {{ camp.city }}, {{ camp.state }} ({{ camp.ownertype }})
+                  </span>
+                  {% if camp.ownerVerified %}<span class="badge-verified">Owner-Verified</span>{% endif %}
+                  {% if not camp.mapImage %}<span class="badge-nomap">No Map</span>{% endif %}
+                </li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+        </div>
       {% endfor %}
 
     </div>
   </main>
 
   {% include "footer.njk" %}
+
+  <script>
+    function filterStatsList(mode, btn) {
+      document.querySelectorAll('.audit-filter-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+
+      document.querySelectorAll('.state-group').forEach(group => {
+        let visibleInGroup = 0;
+        group.querySelectorAll('.camp-audit-item').forEach(item => {
+          const isVerified = item.getAttribute('data-verified') === 'true';
+          const isNoMap = item.getAttribute('data-nomap') === 'true';
+          const show =
+            mode === 'all' ||
+            (mode === 'nomap' && isNoMap) ||
+            (mode === 'verified' && isVerified);
+          item.style.display = show ? '' : 'none';
+          if (show) visibleInGroup++;
+        });
+        group.style.display = visibleInGroup > 0 ? '' : 'none';
+      });
+    }
+  </script>
 
 </body>
 </html>
