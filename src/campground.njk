@@ -196,6 +196,7 @@ permalink: "c/{{ camp.id }}.html"
     .campground-info-table td {
       background-color: #ffffff;
       color: #334155;
+      word-break: break-word;
     }
 
     .camp-hero-wrapper {
@@ -316,9 +317,6 @@ permalink: "c/{{ camp.id }}.html"
       justify-content: space-between;
       gap: 1rem;
     }
-    @media (max-width: 640px) {
-      .community-box { flex-direction: column; align-items: flex-start; }
-    }
     .community-box-text h3 {
       margin: 0 0 0.2rem;
       font-size: 0.98rem;
@@ -414,9 +412,6 @@ permalink: "c/{{ camp.id }}.html"
       justify-content: flex-start;
       gap: 1.15rem;
     }
-    @media (max-width: 640px) {
-      .owner-claim-box { flex-direction: column; align-items: flex-start; }
-    }
     .owner-claim-text h3 { margin: 0 0 0.2rem; font-size: 0.98rem; color: #581c87; }
     .owner-claim-text p { margin: 0; font-size: 0.84rem; color: #6b21a8; }
     .btn-purple-sm {
@@ -447,7 +442,6 @@ permalink: "c/{{ camp.id }}.html"
       gap: 1.25rem;
       text-align: left;
     }
-    @media (max-width: 640px) { .nearby-grid { grid-template-columns: 1fr; } }
     .nearby-card {
       background: #ffffff;
       border: 1px solid #e2e8f0;
@@ -492,6 +486,135 @@ permalink: "c/{{ camp.id }}.html"
       text-decoration: none;
     }
     .nearby-btn:hover { background: #1d4ed8; }
+
+    /* Mobile & Tablet Responsive Overrides (Desktop > 768px Unchanged) */
+    @media (max-width: 768px) {
+      .container {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+      }
+      .article-card {
+        padding: 1.05rem !important;
+      }
+      .article-card h1 {
+        font-size: 1.48rem !important;
+        line-height: 1.26 !important;
+        margin-bottom: 0.85rem !important;
+      }
+      .article-card h2 {
+        font-size: 1.2rem !important;
+        line-height: 1.3 !important;
+      }
+
+      /* Stack Info Table Rows Cleanly on Small Screens */
+      .campground-info-table,
+      .campground-info-table tbody,
+      .campground-info-table tr,
+      .campground-info-table th,
+      .campground-info-table td {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      .campground-info-table tr {
+        border-bottom: 1px solid #e2e8f0;
+      }
+      .campground-info-table tr:last-child {
+        border-bottom: none;
+      }
+      .campground-info-table th {
+        border-bottom: none;
+        padding: 0.55rem 0.85rem 0.25rem;
+        font-size: 0.82rem;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+        color: #475569;
+      }
+      .campground-info-table td {
+        border-bottom: none;
+        padding: 0.25rem 0.85rem 0.65rem;
+        font-size: 0.92rem;
+      }
+
+      /* Tighten Scorecard & Callouts */
+      .scorecard {
+        padding: 0.85rem 1rem !important;
+      }
+      .scorecard ul {
+        padding-left: 1.15rem !important;
+        margin: 0 !important;
+      }
+      .scorecard li {
+        margin-bottom: 0.45rem;
+      }
+      .scorecard li:last-child {
+        margin-bottom: 0;
+      }
+
+      .camp-hero-img {
+        max-height: 240px;
+      }
+      .camp-hero-badge {
+        width: 66px;
+        top: 10px;
+        right: 10px;
+      }
+
+      .gear-callout,
+      .systems-check-box,
+      .community-box,
+      .featured-hubs-box,
+      .owner-claim-box {
+        padding: 0.85rem 0.95rem;
+      }
+
+      .sys-pill {
+        flex: 1 1 auto;
+        justify-content: center;
+      }
+
+      .community-box,
+      .owner-claim-box {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.75rem;
+      }
+
+      /* Put Owner Claim Heading Above Button on Mobile */
+      .owner-claim-box .owner-claim-text {
+        order: 1;
+      }
+      .owner-claim-box .btn-purple-sm {
+        order: 2;
+      }
+
+      .btn-primary-sm,
+      .btn-purple-sm {
+        display: block;
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+        padding: 0.6rem 0.95rem;
+      }
+
+      .featured-hub-link {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.3rem;
+        padding: 0.6rem 0.8rem;
+      }
+      .featured-hub-arrow {
+        margin-left: 0;
+      }
+
+      .nearby-section {
+        margin: 1.5rem auto 2rem;
+      }
+      .nearby-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+    }
   </style>
 </head>
 <body data-campground-id="{{ camp.id }}">
