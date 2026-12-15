@@ -19,6 +19,458 @@ permalink: /partners.html
     gtag('js', new Date());
     gtag('config', 'G-TV8S962CRT');
   </script>
+
+  <style>
+    /* Visible Breadcrumb Navigation */
+    .breadcrumb-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.82rem;
+      color: #64748b;
+      margin: 0 0 0.85rem 0;
+    }
+    .breadcrumb-nav a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .breadcrumb-nav a:hover {
+      text-decoration: underline;
+    }
+    .breadcrumb-sep {
+      color: #94a3b8;
+    }
+    .breadcrumb-current {
+      color: #334155;
+      font-weight: 600;
+    }
+
+    /* Hero Section */
+    .partners-hero {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .partners-eyebrow {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #2563eb;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .partners-hero h1 {
+      margin: 0.4rem 0 0.75rem 0;
+      font-size: 2rem;
+      line-height: 1.25;
+      color: #0f172a;
+    }
+    .partners-hero-sub {
+      color: #475569;
+      font-size: 1.05rem;
+      line-height: 1.6;
+      max-width: 740px;
+      margin: 0 auto 1.5rem auto;
+    }
+    .partners-hero-actions {
+      display: flex;
+      gap: 0.85rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn-primary-hero {
+      background: #2563eb;
+      color: #ffffff !important;
+      font-weight: 700;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.98rem;
+    }
+    .btn-primary-hero:hover {
+      background: #1d4ed8;
+    }
+    .btn-secondary-hero {
+      background: #f1f5f9;
+      color: #0f172a !important;
+      border: 1px solid #cbd5e1;
+      font-weight: 700;
+      padding: 0.75rem 1.35rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.98rem;
+    }
+    .btn-secondary-hero:hover {
+      background: #e2e8f0;
+    }
+
+    /* Dual-Audience Grid */
+    .audience-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.25rem;
+      margin: 1.75rem 0 2.5rem 0;
+    }
+    .audience-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 1.4rem;
+    }
+    .audience-card-green {
+      border-top: 4px solid #16a34a;
+    }
+    .audience-card-blue {
+      border-top: 4px solid #2563eb;
+    }
+    .audience-card h2 {
+      font-size: 1.2rem;
+      color: #0f172a;
+      margin: 0 0 0.6rem 0;
+      line-height: 1.3;
+    }
+    .audience-card p {
+      color: #475569;
+      font-size: 0.92rem;
+      line-height: 1.55;
+      margin: 0 0 0.85rem 0;
+    }
+    .audience-card ul {
+      color: #334155;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      padding-left: 1.2rem;
+      margin: 0;
+    }
+    .audience-card li {
+      margin-bottom: 0.45rem;
+    }
+    .audience-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* 3-Tier Comparison Table (Desktop Default) */
+    .tiers-section {
+      margin-bottom: 2.5rem;
+    }
+    .tiers-header {
+      text-align: center;
+      margin-bottom: 1.25rem;
+    }
+    .tiers-header h2 {
+      font-size: 1.55rem;
+      color: #0f172a;
+      margin: 0 0 0.4rem 0;
+    }
+    .tiers-header p {
+      color: #475569;
+      font-size: 0.96rem;
+      margin: 0;
+    }
+    .tiers-table-wrap {
+      overflow-x: auto;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      background: #ffffff;
+    }
+    .tiers-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      min-width: 720px;
+      font-size: 0.9rem;
+    }
+    .tiers-table thead tr {
+      background: #0f172a;
+      color: #ffffff;
+    }
+    .tiers-table th {
+      padding: 0.95rem 1rem;
+    }
+    .tiers-table tbody tr {
+      border-bottom: 1px solid #cbd5e1;
+    }
+    .tiers-table tbody tr:last-child {
+      border-bottom: none;
+    }
+    .tiers-table tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+    .tiers-table td {
+      padding: 1rem;
+      vertical-align: top;
+      color: #334155;
+      line-height: 1.55;
+    }
+    .tier-title {
+      font-size: 1rem;
+      color: #0f172a;
+      display: block;
+    }
+    .tier-badge {
+      display: inline-block;
+      margin-top: 0.35rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.22rem 0.55rem;
+      border-radius: 4px;
+    }
+    .tier-badge-green {
+      background: #dcfce7;
+      color: #166534;
+    }
+    .tier-badge-blue {
+      background: #eff6ff;
+      color: #1d4ed8;
+    }
+    .tier-badge-amber {
+      background: #fef3c7;
+      color: #92400e;
+    }
+    .tiers-table ul {
+      margin: 0;
+      padding-left: 1.15rem;
+    }
+    .mobile-col-label {
+      display: none;
+    }
+
+    /* Attribution Section */
+    .attribution-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 1.35rem;
+      margin-bottom: 2.5rem;
+    }
+    .attribution-box h3 {
+      font-size: 1.15rem;
+      color: #0f172a;
+      margin: 0 0 0.85rem 0;
+      line-height: 1.35;
+    }
+    .attribution-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.1rem;
+      font-size: 0.9rem;
+      color: #1e3a8a;
+      line-height: 1.5;
+    }
+    .attribution-grid p {
+      margin: 0.35rem 0 0 0;
+    }
+
+    /* Primary Lock-In Section */
+    .lockin-box {
+      background: #0f172a;
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+    .lockin-eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #60a5fa;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .lockin-box h2 {
+      font-size: 1.7rem;
+      margin: 0.4rem 0 0.65rem 0;
+      color: #ffffff;
+      line-height: 1.25;
+    }
+    .lockin-sub {
+      color: #cbd5e1;
+      font-size: 0.98rem;
+      max-width: 640px;
+      margin: 0 auto 1.65rem auto;
+      line-height: 1.55;
+    }
+    .lockin-form {
+      max-width: 560px;
+      margin: 0 auto 1.35rem auto;
+      text-align: left;
+      background: #ffffff;
+      color: #0f172a;
+      padding: 1.5rem;
+      border-radius: 8px;
+    }
+    .lockin-field {
+      margin-bottom: 0.95rem;
+    }
+    .lockin-field label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+      color: #0f172a;
+    }
+    .lockin-field input,
+    .lockin-field select {
+      width: 100%;
+      padding: 0.65rem 0.8rem;
+      font-size: 0.95rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      box-sizing: border-box;
+      color: #0f172a;
+    }
+    .lockin-field select {
+      padding-right: 2.25rem;
+      background: #f8fafc;
+    }
+    .lockin-submit {
+      width: 100%;
+      background: #16a34a;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 0.85rem 1rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .lockin-submit:hover {
+      background: #15803d;
+    }
+    .lockin-footer-note {
+      font-size: 0.9rem;
+      color: #94a3b8;
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    /* Mobile & Tablet Responsive Overrides (Desktop > 768px Unchanged) */
+    @media (max-width: 768px) {
+      .container {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+      }
+      .article-card {
+        padding: 1.05rem !important;
+      }
+      .partners-hero {
+        margin-bottom: 1.5rem;
+      }
+      .partners-hero h1 {
+        font-size: 1.5rem;
+      }
+      .partners-hero-sub {
+        font-size: 0.94rem;
+        margin-bottom: 1.2rem;
+      }
+      .partners-hero-actions {
+        flex-direction: column;
+        gap: 0.6rem;
+      }
+      .btn-primary-hero,
+      .btn-secondary-hero {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        font-size: 0.94rem;
+      }
+
+      .audience-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin: 1.35rem 0 1.85rem 0;
+      }
+      .audience-card {
+        padding: 1.1rem;
+      }
+
+      /* Stack 3-Tier Table into Full-Width Mobile Tier Cards (Zero Horizontal Scroll) */
+      .tiers-section {
+        margin-bottom: 1.85rem;
+      }
+      .tiers-header h2 {
+        font-size: 1.35rem;
+      }
+      .tiers-table-wrap {
+        overflow-x: visible;
+        border: none;
+        background: transparent;
+      }
+      .tiers-table {
+        min-width: 0;
+        display: block;
+      }
+      .tiers-table thead {
+        display: none;
+      }
+      .tiers-table tbody {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+      .tiers-table tbody tr {
+        display: block;
+        background: #ffffff !important;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+        padding: 1rem;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+      }
+      .tiers-table td {
+        display: block;
+        padding: 0;
+        margin-bottom: 0.75rem;
+        font-size: 0.9rem;
+      }
+      .tiers-table td:first-child {
+        padding-bottom: 0.7rem;
+        border-bottom: 1px solid #e2e8f0;
+      }
+      .tiers-table td:last-child {
+        margin-bottom: 0;
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 6px;
+        padding: 0.7rem 0.8rem;
+      }
+      .mobile-col-label {
+        display: block;
+        font-size: 0.72rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: #64748b;
+        margin-bottom: 0.25rem;
+      }
+
+      .attribution-box {
+        padding: 1.05rem;
+        margin-bottom: 1.85rem;
+      }
+      .attribution-grid {
+        grid-template-columns: 1fr;
+        gap: 0.9rem;
+      }
+
+      .lockin-box {
+        padding: 1.35rem 0.9rem;
+      }
+      .lockin-box h2 {
+        font-size: 1.38rem;
+      }
+      .lockin-sub {
+        font-size: 0.9rem;
+        margin-bottom: 1.25rem;
+      }
+      .lockin-form {
+        padding: 1.05rem;
+      }
+      .lockin-submit {
+        font-size: 0.94rem;
+        padding: 0.8rem 0.75rem;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -27,21 +479,26 @@ permalink: /partners.html
 
   <div class="container">
     <div class="article-card">
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span class="breadcrumb-sep">&rsaquo;</span>
+        <span class="breadcrumb-current">Campground Partners</span>
+      </nav>
 
       <!-- HERO SECTION -->
-      <div style="text-align: center; margin-bottom: 2rem;">
-        <span style="font-size: 0.8rem; font-weight: bold; color: #2563eb; text-transform: uppercase; letter-spacing: 0.05em;">RigFitRV Operator Network</span>
-        <h1 style="margin: 0.4rem 0 0.75rem 0; font-size: 2rem; line-height: 1.25; color: #0f172a;">
+      <div class="partners-hero">
+        <span class="partners-eyebrow">RigFitRV Operator Network</span>
+        <h1>
           Direct, Big-Rig-Qualified Bookings—Without OTA Commissions
         </h1>
-        <p style="color: #475569; font-size: 1.05rem; line-height: 1.6; max-width: 740px; margin: 0 auto 1.5rem auto;">
+        <p class="partners-hero-sub">
           Built on deep Northeast coverage and actively expanding nationwide, RigFitRV connects single family-owned parks and multi-state portfolios directly with RVers planning their next trip—keeping 100% of guest ownership on your booking engine.
         </p>
-        <div style="display: flex; gap: 0.85rem; justify-content: center; flex-wrap: wrap;">
-          <a href="#lock-in" style="background: #2563eb; color: #ffffff; font-weight: bold; padding: 0.75rem 1.5rem; border-radius: 6px; text-decoration: none; font-size: 0.98rem;">
+        <div class="partners-hero-actions">
+          <a href="#lock-in" class="btn-primary-hero">
             Lock In Your Partner Tier &rarr;
           </a>
-          <a href="#tiers" style="background: #f1f5f9; color: #0f172a; border: 1px solid #cbd5e1; font-weight: bold; padding: 0.75rem 1.35rem; border-radius: 6px; text-decoration: none; font-size: 0.98rem;">
+          <a href="#tiers" class="btn-secondary-hero">
             Compare Partner Tiers
           </a>
         </div>
@@ -50,116 +507,125 @@ permalink: /partners.html
       <hr>
 
       <!-- DUAL-AUDIENCE VALUE PROPOSITION (MOM & POP vs. PORTFOLIO GROUPS) -->
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.25rem; margin: 1.75rem 0 2.5rem 0;">
-        <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-top: 4px solid #16a34a; border-radius: 8px; padding: 1.4rem;">
-          <h2 style="font-size: 1.2rem; color: #0f172a; margin: 0 0 0.6rem 0;">
+      <div class="audience-grid">
+        <div class="audience-card audience-card-green">
+          <h2>
             🏕️ For Independent &amp; Family-Owned Parks
           </h2>
-          <p style="color: #475569; font-size: 0.92rem; line-height: 1.55; margin: 0 0 0.85rem 0;">
+          <p>
             Stand out against corporate resorts without handing 10–15% of every reservation to third-party marketplaces.
           </p>
-          <ul style="color: #334155; font-size: 0.9rem; line-height: 1.6; padding-left: 1.2rem; margin: 0;">
-            <li style="margin-bottom: 0.4rem;"><strong>Fewer Front-Desk Headaches:</strong> We publish exact max RV length, toad friendliness, and tree clearance so rigs that fit your park book with confidence.</li>
-            <li style="margin-bottom: 0.4rem;"><strong>Start at $0 Cost:</strong> Claim your <em>Owner-Verified</em> seal and direct reservation link with a simple reciprocal resource link or embed widget.</li>
+          <ul>
+            <li><strong>Fewer Front-Desk Headaches:</strong> We publish exact max RV length, toad friendliness, and tree clearance so rigs that fit your park book with confidence.</li>
+            <li><strong>Start at $0 Cost:</strong> Claim your <em>Owner-Verified</em> seal and direct reservation link with a simple reciprocal resource link or embed widget.</li>
             <li><strong>Regional &amp; Route Discovery:</strong> Get featured inside curated destination and route guides—starting across the Northeast and expanding nationwide.</li>
           </ul>
         </div>
 
-        <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-top: 4px solid #2563eb; border-radius: 8px; padding: 1.4rem;">
-          <h2 style="font-size: 1.2rem; color: #0f172a; margin: 0 0 0.6rem 0;">
+        <div class="audience-card audience-card-blue">
+          <h2>
             🏢 For Multi-Property Groups &amp; Portfolios
           </h2>
-          <p style="color: #475569; font-size: 0.92rem; line-height: 1.55; margin: 0 0 0.85rem 0;">
+          <p>
             One streamlined partnership covers every property across your current footprint—and scales seamlessly as we roll out new states nationwide.
           </p>
-          <ul style="color: #334155; font-size: 0.9rem; line-height: 1.6; padding-left: 1.2rem; margin: 0;">
-            <li style="margin-bottom: 0.4rem;"><strong>Portfolio-Wide UTM &amp; GA4 Attribution:</strong> Track every click and booked stay directly inside your Campspot, RMS, Newbook, or ResNexus analytics.</li>
-            <li style="margin-bottom: 0.4rem;"><strong>Zero-Commission Direct Traffic:</strong> Drive high-intent travelers straight to your brand's booking engine so you retain full guest data and repeat-stay marketing.</li>
+          <ul>
+            <li><strong>Portfolio-Wide UTM &amp; GA4 Attribution:</strong> Track every click and booked stay directly inside your Campspot, RMS, Newbook, or ResNexus analytics.</li>
+            <li><strong>Zero-Commission Direct Traffic:</strong> Drive high-intent travelers straight to your brand's booking engine so you retain full guest data and repeat-stay marketing.</li>
             <li><strong>Custom Multi-Park Bundles:</strong> Lock in priority placement across state hubs and regional travel guides under one tailored agreement.</li>
           </ul>
         </div>
       </div>
 
       <!-- 3-TIER COMPARISON TABLE -->
-      <div id="tiers" style="margin-bottom: 2.5rem;">
-        <div style="text-align: center; margin-bottom: 1.25rem;">
-          <h2 style="font-size: 1.55rem; color: #0f172a; margin: 0 0 0.4rem 0;">
+      <div id="tiers" class="tiers-section">
+        <div class="tiers-header">
+          <h2>
             Three Flexible Ways to Partner
           </h2>
-          <p style="color: #475569; font-size: 0.96rem; margin: 0;">
+          <p>
             Start free with verified specs and link exchange, or request custom performance and sponsored placement options.
           </p>
         </div>
 
-        <div style="overflow-x: auto; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff;">
-          <table style="width: 100%; border-collapse: collapse; text-align: left; min-width: 720px; font-size: 0.9rem;">
+        <div class="tiers-table-wrap">
+          <table class="tiers-table">
             <thead>
-              <tr style="background: #0f172a; color: #ffffff;">
-                <th style="padding: 0.95rem 1rem; width: 22%;">Program Tier</th>
-                <th style="padding: 0.95rem 1rem; width: 23%;">Ideal For</th>
-                <th style="padding: 0.95rem 1rem; width: 33%;">What Your Property / Group Gets</th>
-                <th style="padding: 0.95rem 1rem; width: 22%;">Partnership Structure</th>
+              <tr>
+                <th style="width: 22%;">Program Tier</th>
+                <th style="width: 23%;">Ideal For</th>
+                <th style="width: 33%;">What Your Property / Group Gets</th>
+                <th style="width: 22%;">Partnership Structure</th>
               </tr>
             </thead>
             <tbody>
-              <tr style="border-bottom: 1px solid #cbd5e1;">
-                <td style="padding: 1rem; vertical-align: top;">
-                  <strong style="font-size: 1rem; color: #0f172a; display: block;">Tier 1: Verified Data &amp; Link Partner</strong>
-                  <span style="display: inline-block; margin-top: 0.35rem; background: #dcfce7; color: #166534; font-size: 0.75rem; font-weight: bold; padding: 0.2rem 0.5rem; border-radius: 4px;">✔ $0 / Value Exchange</span>
+              <tr>
+                <td>
+                  <strong class="tier-title">Tier 1: Verified Data &amp; Link Partner</strong>
+                  <span class="tier-badge tier-badge-green">✔ $0 / Value Exchange</span>
                 </td>
-                <td style="padding: 1rem; vertical-align: top; color: #334155;">
+                <td>
+                  <span class="mobile-col-label">Ideal For</span>
                   Independent parks &amp; multi-park groups verifying site specs before peak season.
                 </td>
-                <td style="padding: 1rem; vertical-align: top; color: #334155; line-height: 1.55;">
-                  <ul style="margin: 0; padding-left: 1.15rem;">
+                <td>
+                  <span class="mobile-col-label">What Your Property / Group Gets</span>
+                  <ul>
                     <li><strong>"Owner-Verified" seal</strong> on every listing &amp; embeddable scorecard widget</li>
                     <li>Direct deep-links to your reservation page with custom UTM tracking</li>
                     <li>Priority updates for seasonal rates, new sites, and official photos</li>
                   </ul>
                 </td>
-                <td style="padding: 1rem; vertical-align: top; color: #334155; line-height: 1.55;">
+                <td>
+                  <span class="mobile-col-label">Partnership Structure</span>
                   <strong>Reciprocal Resource Link</strong> from your park or corporate "Local Attractions / RV Trip Planning" page (or scorecard widget embed).
                 </td>
               </tr>
 
-              <tr style="border-bottom: 1px solid #cbd5e1; background: #f8fafc;">
-                <td style="padding: 1rem; vertical-align: top;">
-                  <strong style="font-size: 1rem; color: #0f172a; display: block;">Tier 2: Performance / Affiliate Partner</strong>
-                  <span style="display: inline-block; margin-top: 0.35rem; background: #eff6ff; color: #1d4ed8; font-size: 0.75rem; font-weight: bold; padding: 0.2rem 0.5rem; border-radius: 4px;">Pay-Per-Result</span>
+              <tr>
+                <td>
+                  <strong class="tier-title">Tier 2: Performance / Affiliate Partner</strong>
+                  <span class="tier-badge tier-badge-blue">Pay-Per-Result</span>
                 </td>
-                <td style="padding: 1rem; vertical-align: top; color: #334155;">
+                <td>
+                  <span class="mobile-col-label">Ideal For</span>
                   Operators using Campspot, RMS, Newbook, or ResNexus with UTM or promo code tracking.
                 </td>
-                <td style="padding: 1rem; vertical-align: top; color: #334155; line-height: 1.55;">
-                  <ul style="margin: 0; padding-left: 1.15rem;">
+                <td>
+                  <span class="mobile-col-label">What Your Property / Group Gets</span>
+                  <ul>
                     <li>Everything in <strong>Tier 1</strong></li>
                     <li>Featured callout box inside relevant Regional Travel Guides</li>
                     <li>Inclusion in State Hub "Editor &amp; Rig-Fit Top Picks"</li>
                     <li>Optional reader perk highlight (e.g., promo code <code>RIGFIT</code>)</li>
                   </ul>
                 </td>
-                <td style="padding: 1rem; vertical-align: top; color: #334155; line-height: 1.55;">
+                <td>
+                  <span class="mobile-col-label">Partnership Structure</span>
                   <strong>As low as 5% commission</strong> on completed stays <em>or</em> <strong>as low as $15 flat bounty</strong> per booked reservation—structured on an as-requested basis.
                 </td>
               </tr>
 
               <tr>
-                <td style="padding: 1rem; vertical-align: top;">
-                  <strong style="font-size: 1rem; color: #0f172a; display: block;">Tier 3: Regional &amp; Portfolio Sponsor</strong>
-                  <span style="display: inline-block; margin-top: 0.35rem; background: #fef3c7; color: #92400e; font-size: 0.75rem; font-weight: bold; padding: 0.2rem 0.5rem; border-radius: 4px;">Guaranteed #1 Placement</span>
+                <td>
+                  <strong class="tier-title">Tier 3: Regional &amp; Portfolio Sponsor</strong>
+                  <span class="tier-badge tier-badge-amber">Guaranteed #1 Placement</span>
                 </td>
-                <td style="padding: 1rem; vertical-align: top; color: #334155;">
+                <td>
+                  <span class="mobile-col-label">Ideal For</span>
                   Growth-focused groups &amp; destination resorts locking in peak spring/summer visibility.
                 </td>
-                <td style="padding: 1rem; vertical-align: top; color: #334155; line-height: 1.55;">
-                  <ul style="margin: 0; padding-left: 1.15rem;">
+                <td>
+                  <span class="mobile-col-label">What Your Property / Group Gets</span>
+                  <ul>
                     <li>Everything in <strong>Tier 1 &amp; Tier 2</strong></li>
                     <li><strong>#1 Top Placement</strong> on State Hub pages &amp; Regional Guides</li>
                     <li>"Sponsored Portfolio Spotlight" banner across all parks in your footprint</li>
                     <li>Quarterly referral &amp; impression performance report</li>
                   </ul>
                 </td>
-                <td style="padding: 1rem; vertical-align: top; color: #334155; line-height: 1.55;">
+                <td>
+                  <span class="mobile-col-label">Partnership Structure</span>
                   <strong>As low as $150/mo</strong> per property, or custom annual multi-park bundles available on an as-requested basis with zero per-booking fees.
                 </td>
               </tr>
@@ -169,57 +635,57 @@ permalink: /partners.html
       </div>
 
       <!-- ATTRIBUTION & WIDGET CONNECTION -->
-      <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; padding: 1.35rem; margin-bottom: 2.5rem;">
-        <h3 style="font-size: 1.15rem; color: #0f172a; margin: 0 0 0.85rem 0;">
+      <div class="attribution-box">
+        <h3>
           Transparent Tracking—Built for Your Existing Reservation System
         </h3>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.1rem; font-size: 0.9rem; color: #1e3a8a; line-height: 1.5;">
+        <div class="attribution-grid">
           <div>
             <strong>1. Custom UTM Parameters</strong>
-            <p style="margin: 0.35rem 0 0 0;">Every outbound link carries clean RigFitRV UTM attribution tags so your GA4 or reservation analytics dashboard shows exact referral sessions and booked revenue.</p>
+            <p>Every outbound link carries clean RigFitRV UTM attribution tags so your GA4 or reservation analytics dashboard shows exact referral sessions and booked revenue.</p>
           </div>
           <div>
             <strong>2. Reader Perk Promo Codes</strong>
-            <p style="margin: 0.35rem 0 0 0;">Want dead-simple booking attribution? Offer a mid-week discount or free firewood bundle with code <strong>RIGFIT</strong>—every redemption ties directly back to our audience.</p>
+            <p>Want dead-simple booking attribution? Offer a mid-week discount or free firewood bundle with code <strong>RIGFIT</strong>—every redemption ties directly back to our audience.</p>
           </div>
           <div>
             <strong>3. Embeddable Scorecard Widget</strong>
-            <p style="margin: 0.35rem 0 0 0;">Grab your free <a href="/widget-generator/" style="color: #1d4ed8; font-weight: bold;">RigFitRV Scorecard Widget</a> anytime to display your verified max rig length and clearance directly on your booking page.</p>
+            <p>Grab your free <a href="/widget-generator/" style="color: #1d4ed8; font-weight: bold;">RigFitRV Scorecard Widget</a> anytime to display your verified max rig length and clearance directly on your booking page.</p>
           </div>
         </div>
       </div>
 
       <!-- PRIMARY LOCK-IN CALL TO ACTION -->
-      <div id="lock-in" style="background: #0f172a; color: #ffffff; border-radius: 10px; padding: 2rem 1.5rem; text-align: center;">
-        <span style="font-size: 0.78rem; font-weight: bold; color: #60a5fa; text-transform: uppercase; letter-spacing: 0.06em;">No Upfront Checkout Required</span>
-        <h2 style="font-size: 1.7rem; margin: 0.4rem 0 0.65rem 0; color: #ffffff;">
+      <div id="lock-in" class="lockin-box">
+        <span class="lockin-eyebrow">No Upfront Checkout Required</span>
+        <h2>
           Claim Your Park or Lock In Your Portfolio Placement
         </h2>
-        <p style="color: #cbd5e1; font-size: 0.98rem; max-width: 640px; margin: 0 auto 1.65rem auto; line-height: 1.55;">
+        <p class="lockin-sub">
           Tell us which property or campground group you represent and which tier fits your goals. We will review your listings, prepare custom options if requested, and respond within 1–3 business days.
         </p>
 
-        <form action="https://formspree.io/f/mjygepzn" method="POST" style="max-width: 560px; margin: 0 auto 1.35rem auto; text-align: left; background: #ffffff; color: #0f172a; padding: 1.5rem; border-radius: 8px;">
+        <form action="https://formspree.io/f/mjygepzn" method="POST" class="lockin-form">
           <input type="hidden" name="_subject" value="RigFitRV Partner Program Inquiry">
 
-          <div style="margin-bottom: 0.95rem;">
-            <label for="partner-name" style="display: block; font-size: 0.9rem; font-weight: bold; margin-bottom: 0.3rem;">Your Name &amp; Title *</label>
-            <input id="partner-name" type="text" name="name" required placeholder="e.g., Sarah Jenkins, Regional Marketing Director" style="width: 100%; padding: 0.65rem 0.8rem; font-size: 0.95rem; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box;">
+          <div class="lockin-field">
+            <label for="partner-name">Your Name &amp; Title *</label>
+            <input id="partner-name" type="text" name="name" required placeholder="e.g., Sarah Jenkins, Regional Marketing Director">
           </div>
 
-          <div style="margin-bottom: 0.95rem;">
-            <label for="partner-email" style="display: block; font-size: 0.9rem; font-weight: bold; margin-bottom: 0.3rem;">Work Email *</label>
-            <input id="partner-email" type="email" name="email" required placeholder="you@campgroundgroup.com" style="width: 100%; padding: 0.65rem 0.8rem; font-size: 0.95rem; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box;">
+          <div class="lockin-field">
+            <label for="partner-email">Work Email *</label>
+            <input id="partner-email" type="email" name="email" required placeholder="you@campgroundgroup.com">
           </div>
 
-          <div style="margin-bottom: 0.95rem;">
-            <label for="partner-org" style="display: block; font-size: 0.9rem; font-weight: bold; margin-bottom: 0.3rem;">Campground or Portfolio Group Name *</label>
-            <input id="partner-org" type="text" name="organization" required placeholder="e.g., Modern America Campgrounds (4 Parks)" style="width: 100%; padding: 0.65rem 0.8rem; font-size: 0.95rem; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box;">
+          <div class="lockin-field">
+            <label for="partner-org">Campground or Portfolio Group Name *</label>
+            <input id="partner-org" type="text" name="organization" required placeholder="e.g., Modern America Campgrounds (4 Parks)">
           </div>
 
-          <div style="margin-bottom: 1.15rem;">
-            <label for="partner-tier" style="display: block; font-size: 0.9rem; font-weight: bold; margin-bottom: 0.3rem;">Preferred Partnership Tier</label>
-            <select id="partner-tier" name="tier" style="width: 100%; padding: 0.65rem 0.8rem; font-size: 0.95rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; color: #0f172a;">
+          <div class="lockin-field" style="margin-bottom: 1.15rem;">
+            <label for="partner-tier">Preferred Partnership Tier</label>
+            <select id="partner-tier" name="tier">
               <option value="Tier 1: Verified Data & Link Partner ($0)">Tier 1: Verified Data &amp; Link Partner ($0 / Reciprocal Link)</option>
               <option value="Tier 2: Performance / Affiliate Partner (As Requested)">Tier 2: Performance / Affiliate Partner (Custom / As Requested)</option>
               <option value="Tier 3: Regional & Portfolio Sponsor (As Requested)">Tier 3: Regional &amp; Portfolio Sponsor (Custom / As Requested)</option>
@@ -227,12 +693,12 @@ permalink: /partners.html
             </select>
           </div>
 
-          <button type="submit" style="width: 100%; background: #16a34a; color: #ffffff; font-weight: bold; font-size: 1rem; padding: 0.8rem; border: none; border-radius: 6px; cursor: pointer;">
+          <button type="submit" class="lockin-submit">
             Request Partner Details &amp; Lock In Placement &rarr;
           </button>
         </form>
 
-        <p style="font-size: 0.9rem; color: #94a3b8; margin: 0;">
+        <p class="lockin-footer-note">
           Prefer to reach out directly? Email <a href="mailto:Tom@RigFitRV.com?subject=RigFitRV%20Campground%20Partner%20Program" style="color: #60a5fa; font-weight: bold;">Tom@RigFitRV.com</a> with your property list.
         </p>
       </div>
