@@ -1,0 +1,41 @@
+name: Submit Sitemap to IndexNow
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  ping-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait 2 minutes for Cloudflare Pages deploy
+        run: sleep 120
+
+      - name: Fetch live sitemap and submit URLs to IndexNow
+        run: |
+          node -e '
+            (async () => {
+              const host = "rigfitrv.com";
+              const key = "4e8b9c1a2f7d4039b6e5a1d8c3f20947";
+              const keyLocation = `https://${host}/${key}.txt`;
+
+              const sitemapRes = await fetch(`https://${host}/sitemap.xml`);
+              if (!sitemapRes.ok) throw new Error(`Failed to fetch sitemap: ${sitemapRes.status}`);
+              const xml = await sitemapRes.text();
+
+              const urls = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1].trim());
+              console.log(`Found ${urls.length} URLs in live sitemap.xml`);
+
+              const res = await fetch("https://api.indexnow.org/indexnow", {
+                method: "POST",
+                headers: { "Content-Type": "application/json; charset=utf-8" },
+                body: JSON.stringify({ host, key, keyLocation, urlList: urls })
+              });
+
+              const body = await res.text();
+              console.log(`IndexNow response: HTTP ${res.status} ${body}`);
+              if (res.status !== 200 && res.status !== 202) process.exit(1);
+            })();
+          '
