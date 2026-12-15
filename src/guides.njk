@@ -24,7 +24,117 @@ permalink: "g/{{ guide.slug }}.html"
   <meta property="og:description" content="{{ guide.summary }}">
   <meta property="og:url" content="https://rigfitrv.com/g/{{ guide.slug }}/">
 
+  <!-- Auto-Generated Structured Data Graph (Article + BreadcrumbList + Optional ItemList) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://rigfitrv.com/g/{{ guide.slug }}/#article",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://rigfitrv.com/g/{{ guide.slug }}/"
+        },
+        "headline": {{ guide.title | dump | safe }},
+        "description": {{ guide.summary | dump | safe }},
+        "isPartOf": {
+          "@id": "https://rigfitrv.com/#website"
+        },
+        "author": {
+          "@id": "https://rigfitrv.com/#organization"
+        },
+        "publisher": {
+          "@id": "https://rigfitrv.com/#organization"
+        }{% if guide.image %},
+        "image": "https://rigfitrv.com{{ guide.image }}"{% endif %}{% if guide.publishedDate %},
+        "datePublished": {{ guide.publishedDate | dump | safe }},
+        "dateModified": {{ (guide.updatedDate or guide.publishedDate) | dump | safe }}{% endif %}{% if guide.featuredCampgroundIds and guide.featuredCampgroundIds.length > 0 %},
+        "about": {
+          "@id": "https://rigfitrv.com/g/{{ guide.slug }}/#campground-list"
+        }{% endif %}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rigfitrv.com/g/{{ guide.slug }}/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rigfitrv.com/"
+          },
+          {% if guide.state and guide.state != "US" %}
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": {{ (guide.state + " Campgrounds") | dump | safe }},
+            "item": "https://rigfitrv.com/states/{{ guide.state | lower }}/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": {{ guide.title | dump | safe }},
+            "item": "https://rigfitrv.com/g/{{ guide.slug }}/"
+          }
+          {% else %}
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": {{ guide.title | dump | safe }},
+            "item": "https://rigfitrv.com/g/{{ guide.slug }}/"
+          }
+          {% endif %}
+        ]
+      }{% if guide.featuredCampgroundIds and guide.featuredCampgroundIds.length > 0 %},
+      {
+        "@type": "ItemList",
+        "@id": "https://rigfitrv.com/g/{{ guide.slug }}/#campground-list",
+        "name": {{ ("Verified Rig-Fit Campgrounds in " + guide.region) | dump | safe }},
+        "numberOfItems": {{ guide.featuredCampgroundIds.length }},
+        "itemListElement": [
+          {% for campId in guide.featuredCampgroundIds %}
+            {% set listCamp = campgrounds | findCampground(campId) %}
+            {
+              "@type": "ListItem",
+              "position": {{ loop.index }},
+              "url": "https://rigfitrv.com/c/{{ campId }}/",
+              "name": {{ (listCamp.name if listCamp else campId) | dump | safe }}
+            }{% if not loop.last %},{% endif %}
+          {% endfor %}
+        ]
+      }{% endif %}
+    ]
+  }
+  </script>
+
   <style>
+    /* Visible Breadcrumb Navigation */
+    .breadcrumb-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.82rem;
+      color: #64748b;
+      margin: 0 0 0.85rem 0;
+    }
+    .breadcrumb-nav a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .breadcrumb-nav a:hover {
+      text-decoration: underline;
+    }
+    .breadcrumb-sep {
+      color: #94a3b8;
+    }
+    .breadcrumb-current {
+      color: #334155;
+      font-weight: 600;
+    }
+
     .guide-header-block {
       margin-bottom: 1.5rem;
     }
@@ -196,6 +306,29 @@ permalink: "g/{{ guide.slug }}.html"
       background: #1d4ed8;
     }
 
+    /* Plain-HTML Route & Clearance Q&A Block (People Also Ask / AI Overviews) */
+    .guide-qa-section {
+      margin: 1.75rem 0;
+    }
+    .guide-qa-item {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 0.9rem 1.1rem;
+      margin-bottom: 0.75rem;
+    }
+    .guide-qa-item h3 {
+      margin: 0 0 0.35rem 0;
+      font-size: 1rem;
+      color: #0f172a;
+    }
+    .guide-qa-item p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #334155;
+      line-height: 1.5;
+    }
+
     /* Recommended Gear Grid (Upgraded Blue Accent Style) */
     .recommended-gear-grid {
       display: grid;
@@ -254,6 +387,69 @@ permalink: "g/{{ guide.slug }}.html"
       font-size: 0.74rem;
       color: #64748b;
       margin: 0.35rem 0 1.75rem;
+    }
+
+    /* Related Regional Corridors Box */
+    .related-corridors-box {
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-left: 4px solid #0d9488;
+      border-radius: 8px;
+      padding: 1.15rem 1.3rem;
+      margin: 1.75rem 0;
+    }
+    .related-corridors-box h3 {
+      margin: 0 0 0.25rem;
+      font-size: 1.08rem;
+      color: #115e59;
+    }
+    .related-corridors-box > p {
+      margin: 0 0 0.85rem;
+      font-size: 0.85rem;
+      color: #0f766e;
+    }
+    .related-corridors-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.85rem;
+    }
+    @media (max-width: 680px) {
+      .related-corridors-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .related-corridor-card {
+      background: #ffffff;
+      border: 1px solid #5eead4;
+      border-radius: 6px;
+      padding: 0.85rem 1rem;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .related-corridor-card:hover {
+      background: #ccfbf1;
+      border-color: #0d9488;
+    }
+    .related-corridor-kicker {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #0d9488;
+      margin-bottom: 0.25rem;
+    }
+    .related-corridor-card h4 {
+      margin: 0 0 0.35rem;
+      font-size: 0.96rem;
+      color: #0f172a;
+      line-height: 1.32;
+    }
+    .related-corridor-cta {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #115e59;
     }
 
     /* Technical Pillar Callout Box (2x2 Grid for 4 Featured Technical Guides) */
@@ -367,6 +563,16 @@ permalink: "g/{{ guide.slug }}.html"
   <div class="container">
     <div class="article-card">
 
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span class="breadcrumb-sep">&rsaquo;</span>
+        {% if guide.state and guide.state != "US" %}
+        <a href="/states/{{ guide.state | lower }}/">{{ guide.state }} Campgrounds</a>
+        <span class="breadcrumb-sep">&rsaquo;</span>
+        {% endif %}
+        <span class="breadcrumb-current">{{ guide.title }}</span>
+      </nav>
+
       <div class="guide-header-block">
         {% if guide.eyebrow %}
         <span class="guide-eyebrow">{{ guide.eyebrow }}</span>
@@ -374,7 +580,7 @@ permalink: "g/{{ guide.slug }}.html"
         <h1>{{ guide.title }}</h1>
         <p class="guide-lead">{{ guide.lead or guide.summary }}</p>
         <div class="guide-meta-bar">
-          <strong>Region:</strong> {{ guide.region }}{% if guide.state and guide.state != "US" %}, {{ guide.state }}{% endif %} &bull; <strong>Updated:</strong> {{ guide.publishedDate }}
+          <strong>Region:</strong> {{ guide.region }}{% if guide.state and guide.state != "US" %}, {{ guide.state }}{% endif %} &bull; <strong>Updated:</strong> {{ guide.updatedDate or guide.publishedDate }}
         </div>
       </div>
 
@@ -424,6 +630,19 @@ permalink: "g/{{ guide.slug }}.html"
       {{ guide.utilityHtml | safe }}
       {% endif %}
 
+      {% if guide.qa and guide.qa.length > 0 %}
+      <hr>
+      <section class="guide-qa-section">
+        <h2>❓ Common Big-Rig &amp; Clearance Questions for {{ guide.region }}</h2>
+        {% for item in guide.qa %}
+        <div class="guide-qa-item">
+          <h3>{{ item.q }}</h3>
+          <p>{{ item.a }}</p>
+        </div>
+        {% endfor %}
+      </section>
+      {% endif %}
+
       {% if guide.recommendedGearKeys and guide.recommendedGearKeys.length > 0 %}
       <div class="recommended-gear-grid">
         {% for key in guide.recommendedGearKeys %}
@@ -441,6 +660,37 @@ permalink: "g/{{ guide.slug }}.html"
         {% endfor %}
       </div>
       <p class="affiliate-note"><em>Disclosure: As an Amazon Associate, RigFitRV earns from qualifying purchases at no extra cost to you.</em></p>
+      {% endif %}
+
+      {% set sameStateGuides = [] %}
+      {% set otherRegionalGuides = [] %}
+      {% for g in guides %}
+        {% if g.featuredCampgroundIds and g.featuredCampgroundIds.length > 0 and g.slug != guide.slug %}
+          {% if guide.state and g.state == guide.state %}
+            {% set sameStateGuides = (sameStateGuides.push(g), sameStateGuides) %}
+          {% else %}
+            {% set otherRegionalGuides = (otherRegionalGuides.push(g), otherRegionalGuides) %}
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+      {% set relatedCorridors = sameStateGuides.concat(otherRegionalGuides | shuffle) %}
+
+      {% if relatedCorridors.length > 0 %}
+      <div class="related-corridors-box">
+        <h3>🧭 Explore Nearby &amp; Related Regional RV Corridors</h3>
+        <p>Planning a multi-stop route? Check big-rig clearance and campground logistics in adjacent destinations:</p>
+        <div class="related-corridors-grid">
+          {% for rel in relatedCorridors.slice(0, 2) %}
+          <a href="/g/{{ rel.slug }}/" class="related-corridor-card">
+            <div>
+              <span class="related-corridor-kicker">{{ rel.region }}{% if rel.state and rel.state != "US" %}, {{ rel.state }}{% endif %}</span>
+              <h4>{{ rel.title }}</h4>
+            </div>
+            <span class="related-corridor-cta">Read Regional Guide &rarr;</span>
+          </a>
+          {% endfor %}
+        </div>
+      </div>
       {% endif %}
 
       {% set techGuides = [] %}
