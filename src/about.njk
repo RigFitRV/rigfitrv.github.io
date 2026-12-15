@@ -29,15 +29,172 @@ permalink: /about/
   <!-- Prevent AI Model Training & Image Scraping -->
   <meta name="robots" content="noai, noimageai">
   <meta name="tdm-reservation" content="1">
+
+  <!-- Structured Data Graph (AboutPage + BreadcrumbList) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": "https://rigfitrv.com/about/#webpage",
+        "url": "https://rigfitrv.com/about/",
+        "name": {{ title | dump | safe }},
+        "description": {{ description | dump | safe }},
+        "isPartOf": {
+          "@id": "https://rigfitrv.com/#website"
+        },
+        "about": {
+          "@id": "https://rigfitrv.com/#organization"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rigfitrv.com/about/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rigfitrv.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About RigFitRV",
+            "item": "https://rigfitrv.com/about/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* Visible Breadcrumb Navigation */
+    .breadcrumb-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.82rem;
+      color: #64748b;
+      margin: 0 0 0.85rem 0;
+    }
+    .breadcrumb-nav a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .breadcrumb-nav a:hover {
+      text-decoration: underline;
+    }
+    .breadcrumb-sep {
+      color: #94a3b8;
+    }
+    .breadcrumb-current {
+      color: #334155;
+      font-weight: 600;
+    }
+
+    .about-main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .about-article h1 {
+      margin: 0 0 0.75rem 0;
+      font-size: 1.9rem;
+      color: #0f172a;
+      line-height: 1.25;
+    }
+    .about-lead {
+      font-size: 1.05rem;
+      color: #334155;
+      line-height: 1.6;
+      margin: 0 0 1.5rem 0;
+    }
+    .about-article h2 {
+      font-size: 1.32rem;
+      color: #0f172a;
+      margin: 1.65rem 0 0.65rem 0;
+      line-height: 1.3;
+    }
+    .about-article p {
+      color: #334155;
+      font-size: 0.96rem;
+      line-height: 1.65;
+      margin: 0 0 1rem 0;
+    }
+    .about-list {
+      line-height: 1.75;
+      padding-left: 1.35rem;
+      margin: 0 0 1.25rem 0;
+      color: #334155;
+      font-size: 0.96rem;
+    }
+    .about-list li {
+      margin-bottom: 0.5rem;
+    }
+    .about-disclosure {
+      font-size: 0.85rem !important;
+      color: #64748b !important;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 1rem;
+      margin-top: 2rem !important;
+      margin-bottom: 0 !important;
+      line-height: 1.55 !important;
+    }
+
+    /* Mobile & Tablet Responsive Overrides (Desktop > 768px Unchanged) */
+    @media (max-width: 768px) {
+      .about-main.container {
+        margin: 1rem auto !important;
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+      }
+      .article-card {
+        padding: 1.05rem !important;
+      }
+      .about-article h1 {
+        font-size: 1.55rem;
+      }
+      .about-lead {
+        font-size: 0.96rem;
+      }
+      .about-article h2 {
+        font-size: 1.2rem;
+        margin-top: 1.35rem;
+      }
+      .about-article p,
+      .about-list {
+        font-size: 0.92rem;
+        line-height: 1.6;
+      }
+      .about-list {
+        padding-left: 1.15rem;
+      }
+      .about-disclosure {
+        font-size: 0.82rem !important;
+        margin-top: 1.5rem !important;
+      }
+    }
+  </style>
 </head>
 <body>
 
   {% include "header.njk" %}
 
-  <main class="container" style="max-width: 900px; margin: 2rem auto; padding: 0 1rem;">
-    <article class="article-card">
+  <main class="container about-main">
+    <article class="article-card about-article">
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span class="breadcrumb-sep">&rsaquo;</span>
+        <span class="breadcrumb-current">About RigFitRV</span>
+      </nav>
+
       <h1>About RigFitRV</h1>
-      <p style="font-size: 1.05rem; color: #334155;">
+      <p class="about-lead">
         <strong>RigFitRV</strong> is an independent RV campground directory and regional routing guide built to answer the one question standard booking sites ignore: <em>"Can I actually get my rig in there without a headache?"</em>
       </p>
 
@@ -48,7 +205,7 @@ permalink: /about/
       <p>
         RigFitRV was started out of real-world Class A road experience in the Northeast and Mid-Atlantic to document the ground-truth arrival logistics that matter before you unhitch:
       </p>
-      <ul style="line-height: 1.75;">
+      <ul class="about-list">
         <li><strong>Highway-to-Gate Approaches:</strong> Exact interstate exit numbers, preferred state routes, and local roads to avoid—including low-clearance overpasses, steep grades, and narrow village turns.</li>
         <li><strong>Loop &amp; Pad Geometry:</strong> Realistic max rig lengths, pull-through vs. back-in ratios, surface types (paved, gravel, grass), and interior road turning radius.</li>
         <li><strong>Toad &amp; Staging Logistics:</strong> Where you can safely pull off to unhook or hook up a towed vehicle without blocking check-in traffic.</li>
@@ -62,10 +219,10 @@ permalink: /about/
 
       <h2>Spotted a Route Change or New Clearance Hazard?</h2>
       <p>
-        Road construction, seasonal detour signs, and newly paved loops change over time. If you have an update on a campground approach or want to suggest a park for our next regional cluster, <a href="/contact/">send us a note on the Contact page</a>.
+        Road construction, seasonal detour signs, and newly paved loops change over time. If you have an update on a campground approach or want to suggest a park for our next regional cluster, <a href="/submit/">submit a campground update</a> or <a href="/contact/">send us a note on the Contact page</a>.
       </p>
 
-      <p style="font-size: 0.85rem; color: #64748b; border-top: 1px solid #e2e8f0; padding-top: 1rem; margin-top: 2rem;">
+      <p class="about-disclosure">
         <strong>Editorial &amp; Affiliate Disclosure:</strong> RigFitRV provides free campground routing guides and listings. Some gear guides and resource pages contain affiliate links; if you purchase equipment through those links, RigFitRV may earn a small commission at no additional cost to you. Always verify posted clearance heights and local road restrictions while driving.
       </p>
     </article>
