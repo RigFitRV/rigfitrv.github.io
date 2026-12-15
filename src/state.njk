@@ -24,18 +24,115 @@
 } %}
 {% set currentState = stateInfo[stateCode] or { "name": stateCode, "intro": "Verified RV campground clearances, max rig lengths, and approach routing guides across " + stateCode + "." } %}
 {% set stateCamps = campgrounds | byState(stateCode) | sortByRecency %}
+{% set stateGuides = [] %}
+{% for g in guides %}
+  {% if g.state == stateCode and g.featuredCampgroundIds and g.featuredCampgroundIds.length > 0 %}
+    {% set stateGuides = (stateGuides.push(g), stateGuides) %}
+  {% endif %}
+{% endfor %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ currentState.name }} RV Campground Guides - RigFitRV</title>
-  <meta name="description" content="Showing {{ stateCamps.length }} verified big-rig RV campground guides in {{ currentState.name }}. Check clearances, max rig lengths, and approach routes.">
+  <title>{{ currentState.name }} RV Campground &amp; Rig-Fit Guides - RigFitRV</title>
+  <meta name="description" content="Showing {{ stateCamps.length }} verified big-rig RV campground guides{% if stateGuides.length > 0 %} and {{ stateGuides.length }} regional route guides{% endif %} in {{ currentState.name }}. Check clearances, max rig lengths, and approach routes.">
   <link rel="canonical" href="https://rigfitrv.com/states/{{ stateCode | lower }}/">
   <link rel="stylesheet" href="/style.css">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RigFitRV">
+  <meta property="og:title" content="{{ currentState.name }} RV Campground & Rig-Fit Guides - RigFitRV">
+  <meta property="og:description" content="Showing {{ stateCamps.length }} verified big-rig RV campground guides in {{ currentState.name }}. Check clearances, max rig lengths, and approach routes.">
+  <meta property="og:url" content="https://rigfitrv.com/states/{{ stateCode | lower }}/">
+
+  <!-- Auto-Generated Structured Data Graph (CollectionPage + ItemList + BreadcrumbList) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://rigfitrv.com/states/{{ stateCode | lower }}/#webpage",
+        "url": "https://rigfitrv.com/states/{{ stateCode | lower }}/",
+        "name": {{ (currentState.name + " RV Campground & Rig-Fit Guides - RigFitRV") | dump | safe }},
+        "description": {{ currentState.intro | dump | safe }},
+        "isPartOf": {
+          "@id": "https://rigfitrv.com/#website"
+        },
+        "publisher": {
+          "@id": "https://rigfitrv.com/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://rigfitrv.com/states/{{ stateCode | lower }}/#campground-list"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rigfitrv.com/states/{{ stateCode | lower }}/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rigfitrv.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": {{ (currentState.name + " Campgrounds") | dump | safe }},
+            "item": "https://rigfitrv.com/states/{{ stateCode | lower }}/"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://rigfitrv.com/states/{{ stateCode | lower }}/#campground-list",
+        "name": {{ ("Verified RV Campgrounds in " + currentState.name) | dump | safe }},
+        "numberOfItems": {{ stateCamps.length }},
+        "itemListElement": [
+          {% for camp in stateCamps %}
+          {
+            "@type": "ListItem",
+            "position": {{ loop.index }},
+            "url": "https://rigfitrv.com/c/{{ camp.id }}/",
+            "name": {{ camp.name | dump | safe }}
+          }{% if not loop.last %},{% endif %}
+          {% endfor %}
+        ]
+      }
+    ]
+  }
+  </script>
+
   <style>
-    .state-header { text-align: center; margin: 2rem 0 1.25rem; }
+    /* Visible Breadcrumb Navigation */
+    .breadcrumb-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.82rem;
+      color: #64748b;
+      margin: 1.35rem 0 0.5rem 0;
+    }
+    .breadcrumb-nav a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .breadcrumb-nav a:hover {
+      text-decoration: underline;
+    }
+    .breadcrumb-sep {
+      color: #94a3b8;
+    }
+    .breadcrumb-current {
+      color: #334155;
+      font-weight: 600;
+    }
+
+    .state-header { text-align: center; margin: 1.15rem 0 1.25rem; }
     .state-header h1 { font-size: 2rem; color: #0f172a; margin-bottom: 0.4rem; }
     .state-subtitle { color: #64748b; font-size: 0.95rem; margin: 0; }
     .state-intro-box {
@@ -46,9 +143,98 @@
       color: #334155;
       font-size: 0.95rem;
       line-height: 1.6;
-      margin: 1.25rem 0 1.5rem;
+      margin: 1.25rem 0 1.75rem;
       box-shadow: 0 1px 2px rgba(0,0,0,0.04);
     }
+
+    /* Regional Guides Hub Section for State */
+    .state-guides-section {
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-left: 4px solid #0d9488;
+      border-radius: 10px;
+      padding: 1.25rem 1.4rem;
+      margin-bottom: 1.85rem;
+    }
+    .state-guides-header {
+      margin-bottom: 0.95rem;
+    }
+    .state-guides-header h2 {
+      margin: 0 0 0.25rem;
+      font-size: 1.18rem;
+      color: #115e59;
+    }
+    .state-guides-header p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: #0f766e;
+    }
+    .state-guides-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+    @media (max-width: 720px) {
+      .state-guides-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .state-guide-card {
+      background: #ffffff;
+      border: 1px solid #5eead4;
+      border-radius: 8px;
+      padding: 0.95rem 1.1rem;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+    .state-guide-card:hover {
+      background: #ccfbf1;
+      border-color: #0d9488;
+      transform: translateY(-1px);
+    }
+    .state-guide-kicker {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #0d9488;
+      margin-bottom: 0.25rem;
+    }
+    .state-guide-card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1rem;
+      color: #0f172a;
+      line-height: 1.32;
+    }
+    .state-guide-card p {
+      margin: 0 0 0.65rem;
+      font-size: 0.83rem;
+      color: #475569;
+      line-height: 1.42;
+    }
+    .state-guide-cta {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #115e59;
+    }
+
+    .section-heading-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.85rem;
+    }
+    .section-heading-row h2 {
+      margin: 0;
+      font-size: 1.3rem;
+      color: #0f172a;
+    }
+
     .filter-pills {
       display: flex;
       flex-wrap: wrap;
@@ -90,7 +276,7 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 1.5rem;
-      margin-bottom: 2.5rem;
+      margin-bottom: 2.25rem;
     }
     @media (max-width: 900px) { .camp-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 600px) { .camp-grid { grid-template-columns: 1fr; } }
@@ -147,7 +333,7 @@
       flex-direction: column;
       flex: 1;
     }
-    .camp-grid-body h2 {
+    .camp-grid-body h3 {
       font-size: 1.05rem;
       color: #0f172a;
       margin: 0 0 0.35rem;
@@ -178,6 +364,48 @@
       transition: background 0.15s ease;
     }
     .camp-grid-btn:hover { background: #1d4ed8; }
+
+    /* Horizontal State-to-State Cross-Links */
+    .other-states-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 1.15rem 1.4rem;
+      margin-bottom: 1.75rem;
+    }
+    .other-states-box h2 {
+      margin: 0 0 0.3rem;
+      font-size: 1.05rem;
+      color: #0f172a;
+    }
+    .other-states-box p {
+      margin: 0 0 0.85rem;
+      font-size: 0.84rem;
+      color: #64748b;
+    }
+    .state-hub-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+    .state-hub-pill {
+      display: inline-block;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      color: #1e293b;
+      font-size: 0.83rem;
+      font-weight: 600;
+      padding: 0.42rem 0.85rem;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+    .state-hub-pill:hover {
+      border-color: #2563eb;
+      color: #2563eb;
+      background: #eff6ff;
+    }
+
     .gear-callout {
       background: #ffffff;
       border: 1px solid #e2e8f0;
@@ -204,6 +432,7 @@
     }
     .gear-callout h3 { margin: 0 0 0.35rem; font-size: 1.05rem; color: #0f172a; }
     .gear-callout p { margin: 0 0 0.75rem; font-size: 0.88rem; color: #475569; line-height: 1.45; }
+    .gear-disclosure { font-size: 0.74rem; color: #64748b; margin: 0.5rem 0 0; }
     .gear-btn {
       display: inline-block;
       background: #f59e0b;
@@ -242,17 +471,48 @@
   {% include "header.njk" %}
 
   <div class="container">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span class="breadcrumb-sep">&rsaquo;</span>
+      <span class="breadcrumb-current">{{ currentState.name }} Campgrounds</span>
+    </nav>
+
     <div class="state-header">
       <h1>{{ currentState.name }} RV Campground Guides</h1>
-      <p class="state-subtitle">Showing {{ stateCamps.length }} verified big-rig guides in {{ currentState.name }}</p>
+      <p class="state-subtitle">Showing {{ stateCamps.length }} verified big-rig guides{% if stateGuides.length > 0 %} &amp; {{ stateGuides.length }} regional route guide{% if stateGuides.length > 1 %}s{% endif %}{% endif %} in {{ currentState.name }}</p>
     </div>
 
     <div class="state-intro-box">
       {{ currentState.intro }}
     </div>
 
+    {% if stateGuides.length > 0 %}
+    <section class="state-guides-section">
+      <div class="state-guides-header">
+        <h2>🗺️ Regional RV Travel &amp; Route Guides in {{ currentState.name }}</h2>
+        <p>Start with corridor-level highway clearances, bridge-tunnel restrictions, and clustered campground picks:</p>
+      </div>
+      <div class="state-guides-grid">
+        {% for g in stateGuides %}
+        <a href="/g/{{ g.slug }}/" class="state-guide-card">
+          <div>
+            <span class="state-guide-kicker">{{ g.region }} Corridor</span>
+            <h3>{{ g.title }}</h3>
+            <p>{{ g.summary }}</p>
+          </div>
+          <span class="state-guide-cta">Read Regional Guide &rarr;</span>
+        </a>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    <div class="section-heading-row">
+      <h2>🏕️ All Verified Campgrounds in {{ currentState.name }}</h2>
+    </div>
+
     <div class="filter-pills" id="stateFilters">
-      <button type="button" class="filter-pill active" data-filter="all">All Campgrounds</button>
+      <button type="button" class="filter-pill active" data-filter="all">All Campgrounds ({{ stateCamps.length }})</button>
       <button type="button" class="filter-pill filter-pill-verified" data-filter="verified">✔ Owner Verified</button>
       <button type="button" class="filter-pill" data-filter="bigrig">Big-Rig Friendly (40ft+)</button>
       <button type="button" class="filter-pill" data-filter="state">State Parks</button>
@@ -278,7 +538,7 @@
           {% endif %}
         </a>
         <div class="camp-grid-body">
-          <h2>{{ camp.name }}</h2>
+          <h3>{{ camp.name }}</h3>
           <div class="camp-grid-meta">{{ camp.city }}, {{ camp.state }} &bull; {{ camp.ownertype }}</div>
           <p class="camp-grid-summary">{{ camp.summary }}</p>
           <a href="/c/{{ camp.id }}/" class="camp-grid-btn">View Rig-Fit Guide</a>
@@ -287,13 +547,27 @@
       {% endfor %}
     </div>
 
+    <div class="other-states-box">
+      <h2>🧭 Explore Other State RV Hubs</h2>
+      <p>Planning a multi-state East Coast route? Browse verified rig clearances and campgrounds in neighboring states:</p>
+      <div class="state-hub-pills">
+        {% for code, info in stateInfo %}
+          {% if code != stateCode %}
+          <a href="/states/{{ code | lower }}/" class="state-hub-pill">{{ info.name }} RV Guides &rarr;</a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+
+    {% set garminProduct = products["garmin-rv-890"] if products else null %}
     <div class="gear-callout">
-      <img src="/images/garmin-rv890.jpg" alt="Garmin RV 890 GPS Navigator" onerror="this.style.display='none'">
+      <img src="/images/garmin-rv890.jpg" alt="{{ garminProduct.productName if garminProduct else 'Garmin RV 890 GPS Navigator' }}" onerror="this.style.display='none'">
       <div>
         <span class="gear-badge">RECOMMENDED GEAR</span>
-        <h3>Garmin RV 890 GPS Navigator</h3>
-        <p>Never hit a low bridge or narrow mountain hairpin blindly. Custom route planning inputs your RV's height, width, length, and weight to navigate steep grades and restricted park roads safely.</p>
-        <a href="https://link.amazon/B0deSwFQR" target="_blank" rel="nofollow noopener" class="gear-btn">Check Price on Amazon &nearr;</a>
+        <h3>{{ garminProduct.productName if garminProduct else 'Garmin RV 890 GPS Navigator' }}</h3>
+        <p>{{ garminProduct.description if (garminProduct and garminProduct.description) else "Never hit a low bridge or narrow mountain hairpin blindly. Custom route planning inputs your RV's height, width, length, and weight to navigate steep grades and restricted park roads safely." }}</p>
+        <a href="{{ garminProduct.affiliateUrl if (garminProduct and garminProduct.affiliateUrl) else 'https://link.amazon/B0deSwFQR' }}" target="_blank" rel="nofollow noopener sponsored" class="gear-btn">Check Price on Amazon &nearr;</a>
+        <p class="gear-disclosure"><em>As an Amazon Associate, RigFitRV earns from qualifying purchases at no extra cost to you.</em></p>
       </div>
     </div>
 
