@@ -13,12 +13,100 @@ permalink: "guides.html"
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 
+  <!-- Auto-Generated Structured Data Graph (CollectionPage + ItemList + BreadcrumbList) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://rigfitrv.com/guides/#webpage",
+        "url": "https://rigfitrv.com/guides/",
+        "name": "RigFit Travel Guides: Regional Big-Rig Routing, Campground Audits & RV Logistics - RigFitRV",
+        "description": "Explore RigFit Travel Guides—our curated collection of state park, coastal, and big-rig destination hubs built for RVers.",
+        "isPartOf": {
+          "@id": "https://rigfitrv.com/#website"
+        },
+        "publisher": {
+          "@id": "https://rigfitrv.com/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://rigfitrv.com/guides/#guides-list"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rigfitrv.com/guides/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rigfitrv.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Travel Guides",
+            "item": "https://rigfitrv.com/guides/"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://rigfitrv.com/guides/#guides-list",
+        "name": "RigFitRV Regional Travel & Technical Pillar Guides",
+        "numberOfItems": {{ guides.length }},
+        "itemListElement": [
+          {% for guide in guides %}
+          {
+            "@type": "ListItem",
+            "position": {{ loop.index }},
+            "url": "https://rigfitrv.com/g/{{ guide.slug or guide.id }}/",
+            "name": {{ guide.title | dump | safe }}
+          }{% if not loop.last %},{% endif %}
+          {% endfor %}
+        ]
+      }
+    ]
+  }
+  </script>
+
   <style>
+    /* Visible Breadcrumb Navigation */
+    .breadcrumb-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.82rem;
+      color: #64748b;
+      margin: 0 0 0.85rem 0;
+    }
+    .breadcrumb-nav a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .breadcrumb-nav a:hover {
+      text-decoration: underline;
+    }
+    .breadcrumb-sep {
+      color: #94a3b8;
+    }
+    .breadcrumb-current {
+      color: #334155;
+      font-weight: 600;
+    }
+
     .guides-intro-card {
-      margin-bottom: 2rem;
+      margin-bottom: 1.75rem;
     }
     .guides-intro-card h1 {
-      margin-bottom: 0.65rem;
+      margin: 0 0 0.65rem 0;
+      font-size: 1.85rem;
+      color: #0f172a;
+      line-height: 1.25;
     }
     .guides-seo-copy {
       color: #334155;
@@ -35,20 +123,25 @@ permalink: "guides.html"
     .guides-map-topbar {
       background: #0f172a;
       color: #f8fafc;
-      font-size: 0.78rem;
+      font-size: 0.8rem;
       font-weight: 600;
-      padding: 0.45rem 0.85rem;
+      padding: 0.5rem 0.85rem;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 0.5rem;
     }
     .guides-map-topbar span.badge {
       background: #1e293b;
       border: 1px solid #334155;
       color: #93c5fd;
-      padding: 0.15rem 0.5rem;
+      padding: 0.2rem 0.55rem;
       border-radius: 999px;
       font-size: 0.72rem;
+      white-space: nowrap;
+    }
+    .badge-mobile {
+      display: none;
     }
     #regional-guides-map {
       width: 100%;
@@ -60,6 +153,7 @@ permalink: "guides.html"
       font-size: 0.78rem;
       color: #64748b;
       margin: 0.45rem 0 0;
+      line-height: 1.4;
     }
 
     /* Expanded Map Popup Card matching Homepage */
@@ -69,8 +163,8 @@ permalink: "guides.html"
     }
     .leaflet-popup-content {
       margin: 10px 12px;
-      min-width: 240px;
-      max-width: 270px;
+      width: 260px !important;
+      max-width: calc(100vw - 85px) !important;
     }
     .map-popup-card {
       display: flex;
@@ -120,16 +214,14 @@ permalink: "guides.html"
       font-size: 1.3rem;
       color: #0f172a;
       margin: 2rem 0 1rem;
-      padding-bottom: 0.4rem;
+      padding-bottom: 0.45rem;
       border-bottom: 2px solid #e2e8f0;
+      line-height: 1.3;
     }
     .guides-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 1.25rem;
-    }
-    @media (max-width: 680px) {
-      .guides-grid { grid-template-columns: 1fr; }
     }
     .guide-card {
       background: #ffffff;
@@ -145,6 +237,7 @@ permalink: "guides.html"
       height: 170px;
       object-fit: cover;
       background: #e2e8f0;
+      display: block;
     }
     .guide-card-body {
       padding: 1.15rem;
@@ -160,12 +253,13 @@ permalink: "guides.html"
       border: 1px solid #bfdbfe;
       font-size: 0.74rem;
       font-weight: 700;
-      padding: 0.2rem 0.55rem;
+      padding: 0.22rem 0.6rem;
       border-radius: 999px;
       margin-bottom: 0.5rem;
+      line-height: 1.35;
     }
     .guide-card-body h3 {
-      margin: 0 0 0.4rem;
+      margin: 0 0 0.45rem;
       font-size: 1.05rem;
       color: #0f172a;
       line-height: 1.35;
@@ -173,6 +267,7 @@ permalink: "guides.html"
     .guide-card-body p {
       font-size: 0.86rem;
       color: #475569;
+      line-height: 1.48;
       margin: 0 0 1rem;
       flex: 1;
     }
@@ -190,6 +285,68 @@ permalink: "guides.html"
     .guide-card-btn:hover {
       background: #1d4ed8;
     }
+
+    /* Mobile & Tablet Responsive Overrides (Desktop > 768px Unchanged) */
+    @media (max-width: 768px) {
+      .container {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+      }
+      .article-card {
+        padding: 1.05rem !important;
+      }
+      .guides-intro-card {
+        margin-bottom: 1.25rem;
+      }
+      .guides-intro-card h1 {
+        font-size: 1.5rem;
+      }
+      .guides-seo-copy {
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+      }
+
+      /* Clean Single-Line Mobile Map Top Bar */
+      .guides-map-topbar {
+        flex-wrap: wrap;
+        padding: 0.45rem 0.75rem;
+        font-size: 0.78rem;
+      }
+      .badge-desktop {
+        display: none !important;
+      }
+      .badge-mobile {
+        display: inline-block !important;
+      }
+      #regional-guides-map {
+        height: 290px;
+      }
+      .guides-map-caption {
+        text-align: left;
+        font-size: 0.76rem;
+      }
+
+      .guides-section-title {
+        font-size: 1.15rem;
+        margin: 1.65rem 0 0.85rem;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .guides-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+      .guide-card-body {
+        padding: 0.95rem;
+      }
+      .guide-region-badge {
+        border-radius: 6px;
+      }
+      .guide-card-btn {
+        padding: 0.6rem 0.9rem;
+      }
+    }
   </style>
 </head>
 <body>
@@ -197,6 +354,12 @@ permalink: "guides.html"
 
   <div class="container">
     <div class="article-card guides-intro-card">
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span class="breadcrumb-sep">&rsaquo;</span>
+        <span class="breadcrumb-current">Travel Guides</span>
+      </nav>
+
       <h1>🗺️ RigFit Travel Guides</h1>
       <p class="guides-seo-copy">
         Welcome to <strong>RigFit Travel Guides</strong>—our curated collection of state park, coastal, and big-rig destination hubs built specifically for RVers. Unlike traditional travel brochures, each regional guide combines verified campground length limits, approach road clearance warnings, and loop maneuverability audits so you can plan multi-stop routes with confidence. Click any regional hub marker on the map below or browse our regional and technical guides to prepare for your next trip.
@@ -204,12 +367,13 @@ permalink: "guides.html"
 
       <div class="guides-map-wrap">
         <div class="guides-map-topbar">
-          <span>📍 Interactive Regional Hub Map</span>
-          <span class="badge">Hover Map to Zoom · Click Pins for Guides</span>
+          <span>📍 Regional Hub Map</span>
+          <span class="badge badge-desktop">Hover Map to Zoom &middot; Click Pins for Guides</span>
+          <span class="badge badge-mobile">Tap Pins for Guides</span>
         </div>
         <div id="regional-guides-map"></div>
       </div>
-      <p class="guides-map-caption">Hover over the map to zoom with your scroll wheel, or click any pin to open its <strong>RigFit Guide</strong>.</p>
+      <p class="guides-map-caption">Click any purple pin on the map to preview and open its <strong>RigFit Regional Guide</strong>.</p>
     </div>
 
     <div class="article-card">
@@ -334,7 +498,7 @@ permalink: "guides.html"
       });
 
       if (mapBounds.length > 0) {
-        map.fitBounds(mapBounds, { padding: [40, 40], maxZoom: 10 });
+        map.fitBounds(mapBounds, { padding: [35, 35], maxZoom: 10 });
       }
     })();
   </script>
