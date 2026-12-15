@@ -30,11 +30,127 @@ permalink: /contact/
   <meta name="robots" content="noai, noimageai">
   <meta name="tdm-reservation" content="1">
 
+  <!-- Structured Data Graph (ContactPage + BreadcrumbList) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ContactPage",
+        "@id": "https://rigfitrv.com/contact/#webpage",
+        "url": "https://rigfitrv.com/contact/",
+        "name": {{ title | dump | safe }},
+        "description": {{ description | dump | safe }},
+        "isPartOf": {
+          "@id": "https://rigfitrv.com/#website"
+        },
+        "mainEntity": {
+          "@id": "https://rigfitrv.com/#organization"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rigfitrv.com/contact/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rigfitrv.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact Us",
+            "item": "https://rigfitrv.com/contact/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <style>
+    /* Visible Breadcrumb Navigation */
+    .breadcrumb-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.82rem;
+      color: #64748b;
+      margin: 0 0 0.85rem 0;
+    }
+    .breadcrumb-nav a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .breadcrumb-nav a:hover {
+      text-decoration: underline;
+    }
+    .breadcrumb-sep {
+      color: #94a3b8;
+    }
+    .breadcrumb-current {
+      color: #334155;
+      font-weight: 600;
+    }
+
+    .contact-main {
+      max-width: 820px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .contact-article h1 {
+      margin: 0 0 0.65rem 0;
+      font-size: 1.85rem;
+      color: #0f172a;
+      line-height: 1.25;
+    }
+    .contact-intro {
+      color: #334155;
+      font-size: 0.96rem;
+      line-height: 1.55;
+      margin: 0 0 0.85rem 0;
+    }
+    .contact-partner-note {
+      font-size: 0.92rem;
+      color: #475569;
+      line-height: 1.55;
+      margin: 0 0 1.15rem 0;
+    }
+
+    /* Direct Email Callout Box */
+    .direct-email-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #2563eb;
+      border-radius: 6px;
+      padding: 0.85rem 1rem;
+      margin-bottom: 1.35rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.92rem;
+      color: #1e293b;
+    }
+    .direct-email-box a {
+      color: #2563eb;
+      font-weight: 700;
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .direct-email-box a:hover {
+      text-decoration: underline;
+    }
+
     .contact-form {
       display: flex;
       flex-direction: column;
-      gap: 1rem;
+      gap: 1.1rem;
       margin-top: 1.25rem;
     }
     .form-group {
@@ -43,41 +159,112 @@ permalink: /contact/
       gap: 0.35rem;
     }
     .form-group label {
-      font-weight: 600;
+      font-weight: 700;
       font-size: 0.92rem;
-      color: #1e293b;
+      color: #0f172a;
     }
     .form-group input,
     .form-group select,
     .form-group textarea {
-      padding: 0.6rem 0.75rem;
+      width: 100%;
+      box-sizing: border-box;
+      padding: 0.7rem 0.85rem;
       border: 1px solid #cbd5e1;
       border-radius: 6px;
-      font-size: 0.95rem;
+      font-size: 0.98rem;
       font-family: inherit;
-      background: #ffffff;
+      background: #f8fafc;
       color: #0f172a;
+      transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+    }
+    .form-group select {
+      padding-right: 2.25rem;
     }
     .form-group input:focus,
     .form-group select:focus,
     .form-group textarea:focus {
       outline: none;
+      background: #ffffff;
       border-color: #2563eb;
-      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    }
+    .form-group textarea {
+      min-height: 135px;
+      resize: vertical;
+      line-height: 1.5;
     }
     .contact-submit-btn {
       align-self: flex-start;
-      background: #1e293b;
+      background: #2563eb;
       color: #ffffff;
       border: none;
-      padding: 0.65rem 1.25rem;
+      padding: 0.75rem 1.45rem;
       border-radius: 6px;
-      font-size: 0.95rem;
-      font-weight: 600;
+      font-size: 0.98rem;
+      font-weight: 700;
       cursor: pointer;
     }
     .contact-submit-btn:hover {
-      background: #0f172a;
+      background: #1d4ed8;
+    }
+    .contact-submit-btn:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+    }
+    .form-status-error {
+      display: none;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      color: #b91c1c;
+      padding: 0.85rem 1rem;
+      border-radius: 6px;
+      font-size: 0.92rem;
+    }
+
+    /* Mobile & Tablet Responsive Overrides (Desktop > 768px Unchanged) */
+    @media (max-width: 768px) {
+      .contact-main.container {
+        margin: 1rem auto !important;
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+      }
+      .article-card {
+        padding: 1.05rem !important;
+      }
+      .contact-article h1 {
+        font-size: 1.5rem;
+      }
+      .contact-intro {
+        font-size: 0.92rem;
+      }
+      .contact-partner-note {
+        font-size: 0.88rem;
+      }
+      .direct-email-box {
+        padding: 0.8rem 0.9rem;
+        font-size: 0.88rem;
+      }
+      .form-group label {
+        font-size: 0.88rem;
+      }
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        padding: 0.65rem 0.8rem;
+        font-size: 0.95rem;
+      }
+      .form-group select {
+        padding-right: 2.25rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .contact-submit-btn {
+        align-self: stretch;
+        width: 100%;
+        text-align: center;
+        padding: 0.75rem 1rem;
+      }
     }
   </style>
 </head>
@@ -85,17 +272,28 @@ permalink: /contact/
 
   {% include "header.njk" %}
 
-  <main class="container" style="max-width: 820px; margin: 2rem auto; padding: 0 1rem;">
-    <article class="article-card">
+  <main class="container contact-main">
+    <article class="article-card contact-article">
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span class="breadcrumb-sep">&rsaquo;</span>
+        <span class="breadcrumb-current">Contact Us</span>
+      </nav>
+
       <h1>Contact RigFitRV</h1>
-      <p>
-        Have a highway approach update, a low-clearance warning, or a campground you'd like added to our directory? Use the form below—every message goes directly to our editorial desk.
+      <p class="contact-intro">
+        Have a highway approach update, a low-clearance warning, or a campground you'd like added to our directory? Use the form below or email us directly—every message goes straight to our editorial desk.
       </p>
-      <p style="font-size: 0.92rem; color: #475569;">
+      <p class="contact-partner-note">
         <strong>Campground Owners &amp; Managers:</strong> Looking to claim your free <strong>Owner-Verified</strong> badge or add our Rig-Fit Scorecard widget to your site? Visit our <a href="/partners/">Campground Partners page</a> or select <em>Campground Owner Verification</em> below.
       </p>
 
-      <form class="contact-form" action="https://formspree.io/f/mjygepzn" method="POST">
+      <div class="direct-email-box">
+        <span><strong>Direct Editorial &amp; Partner Desk:</strong></span>
+        <a href="mailto:Tom@RigFitRV.com?subject=RigFitRV%20Inquiry">Tom@RigFitRV.com</a>
+      </div>
+
+      <form id="rigfit-contact-form" class="contact-form" action="https://formspree.io/f/mjygepzn" method="POST">
         <input type="hidden" name="_subject" value="New RigFitRV Contact Submission">
         <!-- Honeypot anti-spam field -->
         <input type="text" name="_gotcha" style="display:none">
@@ -131,12 +329,52 @@ permalink: /contact/
           <textarea id="message" name="message" rows="5" placeholder="Share route notes, bridge clearances, site-length updates, or your campground website URL..." required></textarea>
         </div>
 
-        <button type="submit" class="contact-submit-btn">Send Message</button>
+        <div id="contact-error" class="form-status-error"></div>
+
+        <button type="submit" id="contact-submit-btn" class="contact-submit-btn">Send Message &rarr;</button>
       </form>
     </article>
   </main>
 
   {% include "footer.njk" %}
+
+  <script>
+    const contactForm = document.getElementById('rigfit-contact-form');
+    const contactBtn = document.getElementById('contact-submit-btn');
+    const contactError = document.getElementById('contact-error');
+
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      contactError.style.display = 'none';
+      contactBtn.disabled = true;
+      contactBtn.textContent = 'Sending...';
+
+      try {
+        const response = await fetch(contactForm.action, {
+          method: 'POST',
+          body: new FormData(contactForm),
+          headers: { 'Accept': 'application/json' }
+        });
+
+        if (response.ok) {
+          window.location.href = '/thank-you/';
+        } else {
+          const data = await response.json().catch(() => ({}));
+          contactError.textContent = data.errors
+            ? data.errors.map(err => err.message).join(', ')
+            : 'There was a problem sending your message. Please try again or email Tom@RigFitRV.com.';
+          contactError.style.display = 'block';
+          contactBtn.disabled = false;
+          contactBtn.textContent = 'Send Message →';
+        }
+      } catch (err) {
+        contactError.textContent = 'Network error sending message. Please check your connection or email Tom@RigFitRV.com.';
+        contactError.style.display = 'block';
+        contactBtn.disabled = false;
+        contactBtn.textContent = 'Send Message →';
+      }
+    });
+  </script>
 
 </body>
 </html>
