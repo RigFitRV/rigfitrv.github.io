@@ -10,27 +10,41 @@ jobs:
   ping-indexnow:
     runs-on: ubuntu-latest
     steps:
-      - name: Wait 2 minutes for Cloudflare Pages deploy
-        run: sleep 120
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: Fetch live sitemap and submit URLs to IndexNow
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies and build Eleventy sitemap
+        run: |
+          npm ci
+          npx @11ty/eleventy
+
+      - name: Wait 90 seconds for live deploy
+        run: sleep 90
+
+      - name: Submit built sitemap URLs to IndexNow
         run: |
           node -e '
+            const fs = require("node:fs");
             (async () => {
               const host = "rigfitrv.com";
               const key = "4e8b9c1a2f7d4039b6e5a1d8c3f20947";
               const keyLocation = `https://${host}/${key}.txt`;
 
-              const sitemapRes = await fetch(`https://${host}/sitemap.xml`);
-              if (!sitemapRes.ok) throw new Error(`Failed to fetch sitemap: ${sitemapRes.status}`);
-              const xml = await sitemapRes.text();
-
+              const xml = fs.readFileSync("_site/sitemap.xml", "utf8");
               const urls = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1].trim());
-              console.log(`Found ${urls.length} URLs in live sitemap.xml`);
+              console.log(`Found ${urls.length} URLs in built _site/sitemap.xml`);
 
               const res = await fetch("https://api.indexnow.org/indexnow", {
                 method: "POST",
-                headers: { "Content-Type": "application/json; charset=utf-8" },
+                headers: {
+                  "Content-Type": "application/json; charset=utf-8",
+                  "User-Agent": "RigFitRV-IndexNow-Client/1.0"
+                },
                 body: JSON.stringify({ host, key, keyLocation, urlList: urls })
               });
 
