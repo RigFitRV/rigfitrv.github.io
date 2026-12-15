@@ -4,33 +4,108 @@ eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  {# Compute latest sitewide update date from campgrounds #}
+  {%- set latestSiteDate = "" -%}
+  {%- for camp in campgrounds -%}
+    {%- set cDate = (camp.updatedDate or camp.addedDate or "") | string | truncate(10, true, "") -%}
+    {%- if cDate > latestSiteDate -%}
+      {%- set latestSiteDate = cDate -%}
+    {%- endif -%}
+  {%- endfor -%}
+
+  <!-- Homepage -->
   <url>
     <loc>https://rigfitrv.com/</loc>
+    {%- if latestSiteDate %}
+    <lastmod>{{ latestSiteDate }}</lastmod>
+    {%- endif %}
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+
+  <!-- Primary Guides Directory Hub -->
+  <url>
+    <loc>https://rigfitrv.com/guides/</loc>
+    {%- if latestSiteDate %}
+    <lastmod>{{ latestSiteDate }}</lastmod>
+    {%- endif %}
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- State Hub Pages -->
   {%- for state in campgrounds | uniqueStates %}
+    {%- set stateLatest = "" -%}
+    {%- for camp in campgrounds -%}
+      {%- if camp.state == state -%}
+        {%- set cDate = (camp.updatedDate or camp.addedDate or "") | string | truncate(10, true, "") -%}
+        {%- if cDate > stateLatest -%}
+          {%- set stateLatest = cDate -%}
+        {%- endif -%}
+      {%- endif -%}
+    {%- endfor %}
   <url>
     <loc>https://rigfitrv.com/states/{{ state | lower }}/</loc>
+    {%- if stateLatest %}
+    <lastmod>{{ stateLatest }}</lastmod>
+    {%- endif %}
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   {%- endfor %}
+
+  <!-- Regional & Technical Guides -->
   {%- for guide in guides %}
+    {%- set gDate = (guide.updatedDate or guide.publishedDate or "") | string | truncate(10, true, "") %}
   <url>
     <loc>https://rigfitrv.com/g/{{ guide.slug }}/</loc>
+    {%- if gDate %}
+    <lastmod>{{ gDate }}</lastmod>
+    {%- endif %}
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   {%- endfor %}
+
+  <!-- Individual Campground Pages -->
   {%- for camp in campgrounds %}
+    {%- set campDate = (camp.updatedDate or camp.addedDate or "") | string | truncate(10, true, "") %}
   <url>
     <loc>https://rigfitrv.com/c/{{ camp.id }}/</loc>
-    {%- if camp.updatedDate or camp.addedDate %}
-    <lastmod>{{ camp.updatedDate or camp.addedDate }}</lastmod>
+    {%- if campDate %}
+    <lastmod>{{ campDate }}</lastmod>
     {%- endif %}
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   {%- endfor %}
+
+  <!-- Core Trust & Partner Pages -->
+  <url>
+    <loc>https://rigfitrv.com/partners/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rigfitrv.com/about/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://rigfitrv.com/contact/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://rigfitrv.com/submit/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://rigfitrv.com/widget-generator/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
 </urlset>
