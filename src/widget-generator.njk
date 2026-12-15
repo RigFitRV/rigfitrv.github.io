@@ -8,17 +8,303 @@ permalink: /widget-generator/
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Embed Campground Scorecard Widget - RigFitRV</title>
   <meta name="description" content="Generate a free embeddable RigFitRV clearance scorecard widget for your campground website.">
-  <link rel="canonical" href="https://rigfitrv.com/widget-generator/">
+  <link rel="canonical" href="[https://rigfitrv.com/widget-generator/](https://rigfitrv.com/widget-generator/)">
   <link rel="stylesheet" href="/style.css">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TV8S962CRT"></script>
+  <script async src="[https://www.googletagmanager.com/gtag/js?id=G-TV8S962CRT](https://www.googletagmanager.com/gtag/js?id=G-TV8S962CRT)"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-TV8S962CRT');
   </script>
+
+  <style>
+    /* Visible Breadcrumb Navigation */
+    .breadcrumb-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.82rem;
+      color: #64748b;
+      margin: 0 0 0.85rem 0;
+    }
+    .breadcrumb-nav a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .breadcrumb-nav a:hover {
+      text-decoration: underline;
+    }
+    .breadcrumb-sep {
+      color: #94a3b8;
+    }
+    .breadcrumb-current {
+      color: #334155;
+      font-weight: 600;
+    }
+
+    .wg-header {
+      text-align: center;
+      margin-bottom: 1.75rem;
+    }
+    .wg-eyebrow {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #2563eb;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .wg-header h1 {
+      margin: 0.4rem 0 0.5rem 0;
+      font-size: 1.8rem;
+      color: #0f172a;
+      line-height: 1.25;
+    }
+    .wg-subtitle {
+      color: #475569;
+      font-size: 1rem;
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    .wg-step {
+      margin-bottom: 1.5rem;
+    }
+    .wg-label {
+      display: block;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 0.45rem;
+    }
+    .wg-select {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 0.7rem 2.25rem 0.7rem 0.9rem;
+      font-size: 1rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    .wg-status-banner {
+      display: none;
+      margin-top: 0.65rem;
+      padding: 0.65rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.86rem;
+      line-height: 1.45;
+    }
+
+    .wg-tabs {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .style-tab {
+      flex: 1;
+      min-width: 160px;
+      padding: 0.65rem;
+      border: 2px solid #cbd5e1;
+      background: #f8fafc;
+      color: #475569;
+      font-weight: 700;
+      font-size: 0.92rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .style-tab.active-tab {
+      border-color: #2563eb;
+      background: #eff6ff;
+      color: #1d4ed8;
+    }
+
+    .wg-preview-step {
+      margin-bottom: 2rem;
+    }
+    .wg-section-heading {
+      font-size: 1.05rem;
+      color: #0f172a;
+      margin: 0 0 0.75rem 0;
+    }
+    #widget-preview-container {
+      border: 2px dashed #cbd5e1;
+      padding: 1.5rem;
+      border-radius: 8px;
+      background: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 120px;
+      box-sizing: border-box;
+    }
+
+    .wg-code-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.55rem;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .wg-code-header h3 {
+      font-size: 1.05rem;
+      color: #0f172a;
+      margin: 0;
+    }
+    #copy-btn {
+      background: #2563eb;
+      color: #ffffff;
+      border: none;
+      padding: 0.48rem 0.95rem;
+      border-radius: 5px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    #copy-btn:hover {
+      background: #1d4ed8;
+    }
+    #code-snippet-box {
+      width: 100%;
+      box-sizing: border-box;
+      height: 155px;
+      font-family: monospace;
+      font-size: 0.84rem;
+      padding: 0.75rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      background: #f1f5f9;
+      color: #0f172a;
+      resize: vertical;
+    }
+
+    .wg-how-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 6px;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #1e40af;
+      line-height: 1.45;
+      margin-bottom: 1.5rem;
+    }
+
+    .wg-partner-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #16a34a;
+      border-radius: 8px;
+      padding: 1.35rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .wg-partner-copy {
+      flex: 1;
+      min-width: 240px;
+    }
+    .wg-partner-kicker {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #15803d;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .wg-partner-copy h3 {
+      margin: 0.25rem 0 0.4rem 0;
+      font-size: 1.1rem;
+      color: #0f172a;
+      line-height: 1.32;
+    }
+    .wg-partner-copy p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #475569;
+      line-height: 1.5;
+    }
+    .wg-partner-btn {
+      display: inline-block;
+      background: #0f172a;
+      color: #ffffff !important;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 0.7rem 1.2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .wg-partner-btn:hover {
+      background: #1e293b;
+    }
+
+    /* Mobile & Tablet Responsive Overrides (Desktop > 768px Unchanged) */
+    @media (max-width: 768px) {
+      .container {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+      }
+      .article-card {
+        padding: 1.05rem !important;
+      }
+      .wg-header {
+        margin-bottom: 1.25rem;
+      }
+      .wg-header h1 {
+        font-size: 1.48rem;
+      }
+      .wg-subtitle {
+        font-size: 0.92rem;
+      }
+      .wg-select {
+        font-size: 0.95rem;
+        padding: 0.65rem 2.25rem 0.65rem 0.8rem;
+      }
+      #widget-preview-container {
+        padding: 0.85rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .wg-tabs {
+        flex-direction: column;
+        gap: 0.55rem;
+      }
+      .style-tab {
+        width: 100%;
+        min-width: 0;
+      }
+      .wg-code-header {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      #copy-btn {
+        width: 100%;
+        padding: 0.6rem 1rem;
+        text-align: center;
+      }
+      .wg-partner-box {
+        padding: 1.05rem;
+      }
+      .wg-partner-copy {
+        min-width: 0;
+      }
+      .wg-partner-btn {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -27,11 +313,16 @@ permalink: /widget-generator/
 
   <div class="container">
     <div class="article-card">
-      
-      <div style="text-align: center; margin-bottom: 1.75rem;">
-        <span style="font-size: 0.8rem; font-weight: bold; color: #2563eb; text-transform: uppercase; letter-spacing: 0.05em;">Partner Program &bull; Free Website Widget</span>
-        <h1 id="generator-title" style="margin: 0.4rem 0 0.5rem 0; font-size: 1.8rem; color: #0f172a;">RigFitRV Scorecard Widget Generator</h1>
-        <p style="color: #475569; font-size: 1rem; margin: 0;">
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span class="breadcrumb-sep">&rsaquo;</span>
+        <span class="breadcrumb-current">Widget Generator</span>
+      </nav>
+
+      <div class="wg-header">
+        <span class="wg-eyebrow">Partner Program &bull; Free Website Widget</span>
+        <h1 id="generator-title">RigFitRV Scorecard Widget Generator</h1>
+        <p class="wg-subtitle">
           Boost camper confidence on your booking page by embedding your verified big-rig clearance and loop ratings.
         </p>
       </div>
@@ -39,63 +330,63 @@ permalink: /widget-generator/
       <hr>
 
       <!-- Step 1: Campground Selector -->
-      <div style="margin-bottom: 1.5rem;">
-        <label for="campground-selector" style="display: block; font-size: 0.95rem; font-weight: bold; color: #0f172a; margin-bottom: 0.4rem;">1. Select Campground:</label>
-        <select id="campground-selector" onchange="onCampgroundSelect(this.value)" style="width: 100%; padding: 0.7rem 0.9rem; font-size: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; color: #0f172a;">
+      <div class="wg-step">
+        <label for="campground-selector" class="wg-label">1. Select Campground:</label>
+        <select id="campground-selector" class="wg-select" onchange="onCampgroundSelect(this.value)">
           <option value="">-- Choose a Campground --</option>
         </select>
-        <div id="verified-status-banner" style="display: none; margin-top: 0.65rem; padding: 0.6rem 0.9rem; border-radius: 6px; font-size: 0.86rem;"></div>
+        <div id="verified-status-banner" class="wg-status-banner"></div>
       </div>
 
       <!-- Step 2: Style Selection Tabs -->
-      <div style="margin-bottom: 1.5rem;">
-        <label style="display: block; font-size: 0.95rem; font-weight: bold; color: #0f172a; margin-bottom: 0.5rem;">2. Select Widget Style:</label>
-        <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
-          <button type="button" onclick="switchWidgetStyle('half')" id="tab-half" class="style-tab active-tab" style="flex: 1; min-width: 160px; padding: 0.65rem; border: 2px solid #2563eb; background: #eff6ff; color: #1d4ed8; font-weight: bold; border-radius: 6px; cursor: pointer; transition: all 0.2s;">
+      <div class="wg-step">
+        <label class="wg-label">2. Select Widget Style:</label>
+        <div class="wg-tabs">
+          <button type="button" onclick="switchWidgetStyle('half')" id="tab-half" class="style-tab active-tab">
             📱 Half-Width Card
           </button>
-          <button type="button" onclick="switchWidgetStyle('full')" id="tab-full" class="style-tab" style="flex: 1; min-width: 160px; padding: 0.65rem; border: 2px solid #cbd5e1; background: #f8fafc; color: #475569; font-weight: bold; border-radius: 6px; cursor: pointer; transition: all 0.2s;">
+          <button type="button" onclick="switchWidgetStyle('full')" id="tab-full" class="style-tab">
             🖥️ Full-Width Banner
           </button>
-          <button type="button" onclick="switchWidgetStyle('micro')" id="tab-micro" class="style-tab" style="flex: 1; min-width: 160px; padding: 0.65rem; border: 2px solid #cbd5e1; background: #f8fafc; color: #475569; font-weight: bold; border-radius: 6px; cursor: pointer; transition: all 0.2s;">
+          <button type="button" onclick="switchWidgetStyle('micro')" id="tab-micro" class="style-tab">
             📌 Micro Badge
           </button>
         </div>
       </div>
 
       <!-- Step 3: Live Widget Preview Area -->
-      <div style="margin-bottom: 2rem;">
-        <h3 style="font-size: 1.05rem; color: #0f172a; margin-bottom: 0.75rem;">👁️ Live Widget Preview:</h3>
-        <div id="widget-preview-container" style="border: 2px dashed #cbd5e1; padding: 1.5rem; border-radius: 8px; background: #f8fafc; display: flex; justify-content: center; align-items: center; min-height: 120px;">
+      <div class="wg-preview-step">
+        <h3 class="wg-section-heading">👁️ Live Widget Preview:</h3>
+        <div id="widget-preview-container">
           <p style="color: #64748b; text-align: center; margin: 0;">Select a campground above to preview your custom scorecard widget.</p>
         </div>
       </div>
 
       <!-- Step 4: Copy & Paste Code Box -->
-      <div style="margin-bottom: 1.5rem;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem; flex-wrap: wrap; gap: 0.5rem;">
-          <h3 style="font-size: 1.05rem; color: #0f172a; margin: 0;">📋 Copy &amp; Paste Code Snippet:</h3>
-          <button type="button" id="copy-btn" onclick="copyWidgetCode()" style="background: #2563eb; color: #fff; border: none; padding: 0.45rem 0.9rem; border-radius: 4px; font-size: 0.85rem; font-weight: bold; cursor: pointer;">
+      <div class="wg-step">
+        <div class="wg-code-header">
+          <h3>📋 Copy &amp; Paste Code Snippet:</h3>
+          <button type="button" id="copy-btn" onclick="copyWidgetCode()">
             Copy Code to Clipboard
           </button>
         </div>
-        <textarea id="code-snippet-box" readonly placeholder="Select a campground above to generate your HTML embed code..." style="width: 100%; box-sizing: border-box; height: 155px; font-family: monospace; font-size: 0.85rem; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #f1f5f9; color: #0f172a; resize: vertical;"></textarea>
+        <textarea id="code-snippet-box" readonly placeholder="Select a campground above to generate your HTML embed code..."></textarea>
       </div>
 
-      <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 1rem; font-size: 0.9rem; color: #1e40af; line-height: 1.45; margin-bottom: 1.5rem;">
+      <div class="wg-how-box">
         <strong>How it works:</strong> Paste this HTML snippet anywhere on your campground website. Owner-Verified campgrounds automatically display the official Owner-Verified Rig-Fit seal and link directly to your full guide on RigFitRV.
       </div>
 
       <!-- Partner Program Expansion Callout -->
-      <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; border-radius: 8px; padding: 1.35rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
-        <div style="flex: 1; min-width: 240px;">
-          <span style="font-size: 0.75rem; font-weight: bold; color: #15803d; text-transform: uppercase; letter-spacing: 0.04em;">Single Parks &amp; Multi-Property Portfolios</span>
-          <h3 style="margin: 0.25rem 0 0.4rem 0; font-size: 1.1rem; color: #0f172a;">Want Featured Regional Placement &amp; Direct Booking Traffic?</h3>
-          <p style="margin: 0; font-size: 0.9rem; color: #475569; line-height: 1.5;">
+      <div class="wg-partner-box">
+        <div class="wg-partner-copy">
+          <span class="wg-partner-kicker">Single Parks &amp; Multi-Property Portfolios</span>
+          <h3>Want Featured Regional Placement &amp; Direct Booking Traffic?</h3>
+          <p>
             Embedding our scorecard widget qualifies your park for <strong>Tier 1 Verified Partner</strong> status automatically. Explore our 3-tier operator network for zero-commission direct links, affiliate perks, and #1 regional guide placement.
           </p>
         </div>
-        <a href="/partners/" style="background: #0f172a; color: #ffffff; font-weight: bold; font-size: 0.9rem; padding: 0.7rem 1.2rem; border-radius: 6px; text-decoration: none; white-space: nowrap;">
+        <a href="/partners/" class="wg-partner-btn">
           Explore Partner Tiers &rarr;
         </a>
       </div>
@@ -201,7 +492,7 @@ permalink: /widget-generator/
           statusBanner.style.background = '#f8fafc';
           statusBanner.style.border = '1px solid #cbd5e1';
           statusBanner.style.color = '#475569';
-          statusBanner.innerHTML = `Standard RigFitRV Scorecard active. Want the official <strong>Owner-Verified</strong> seal? <a href="/submit/" style="color: #2563eb; font-weight: 600;">Confirm your specs here</a>.`;
+          statusBanner.innerHTML = `Standard RigFitRV Scorecard active. Want the official <strong>Owner-Verified</strong> seal? <a href="/submit/?campground=${encodeURIComponent(camp.name + ', ' + camp.state)}" style="color: #2563eb; font-weight: 600;">Confirm your specs here</a>.`;
         }
       }
 
@@ -216,13 +507,9 @@ permalink: /widget-generator/
       ['half', 'full', 'micro'].forEach(s => {
         const btn = document.getElementById(`tab-${s}`);
         if (s === style) {
-          btn.style.borderColor = '#2563eb';
-          btn.style.background = '#eff6ff';
-          btn.style.color = '#1d4ed8';
+          btn.classList.add('active-tab');
         } else {
-          btn.style.borderColor = '#cbd5e1';
-          btn.style.background = '#f8fafc';
-          btn.style.color = '#475569';
+          btn.classList.remove('active-tab');
         }
       });
       if (currentCampData) renderWidget();
@@ -235,10 +522,9 @@ permalink: /widget-generator/
       const maxLen = camp.maxRigLength || 'See Guide';
       const toad = camp.toadFriendliness || 'See Guide';
       const tree = camp.treeClearance || 'See Guide';
-      const guideUrl = `https://rigfitrv.com/c/${camp.id}/`;
-      const badgeUrl = 'https://rigfitrv.com/images/owner-verified-badge.svg';
+      const guideUrl = `[https://rigfitrv.com/c/$](https://rigfitrv.com/c/$){camp.id}/`;
+      const badgeUrl = '[https://rigfitrv.com/images/owner-verified-badge.svg](https://rigfitrv.com/images/owner-verified-badge.svg)';
 
-      // Theme tokens: Owner-Verified (emerald seal + green accent) vs Standard (RigFit blue)
       const cardBorder = isVerified ? '1px solid #86efac; border-top: 4px solid #16a34a' : '1px solid #cbd5e1';
       const fullBorder = isVerified ? '1px solid #86efac; border-left: 5px solid #16a34a' : '1px solid #cbd5e1';
       const microBorder = isVerified ? '1px solid #86efac; border-top: 3px solid #16a34a' : '1px solid #cbd5e1';
@@ -254,7 +540,7 @@ permalink: /widget-generator/
         const sealHtml = isVerified
           ? `<img src="${badgeUrl}" alt="Owner Verified" style="width: 48px; height: 48px; flex-shrink: 0;" onerror="this.style.display='none'">`
           : '';
-        widgetHtml = `<div class="rigfit-scorecard-widget" style="${cardBorder}; border-radius: 8px; padding: 1.25rem; background: #ffffff; font-family: system-ui, -apple-system, sans-serif; max-width: 340px; width: 100%; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);">
+        widgetHtml = `<div class="rigfit-scorecard-widget" style="${cardBorder}; border-radius: 8px; padding: 1.25rem; background: #ffffff; font-family: system-ui, -apple-system, sans-serif; max-width: 340px; width: 100%; box-sizing: border-box; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);">
   <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; margin-bottom: 0.75rem; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.6rem;">
     <div>
       <strong style="display: block; font-size: 0.96rem; color: #0f172a; margin-bottom: 0.25rem;">🏕️ ${camp.name}</strong>
@@ -273,7 +559,7 @@ permalink: /widget-generator/
         const sealHtml = isVerified
           ? `<img src="${badgeUrl}" alt="Owner Verified" style="width: 56px; height: 56px; flex-shrink: 0;" onerror="this.style.display='none'">`
           : '';
-        widgetHtml = `<div class="rigfit-scorecard-widget" style="${fullBorder}; border-radius: 8px; padding: 1.25rem 1.5rem; background: #ffffff; font-family: system-ui, -apple-system, sans-serif; width: 100%; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
+        widgetHtml = `<div class="rigfit-scorecard-widget" style="${fullBorder}; border-radius: 8px; padding: 1.25rem 1.5rem; background: #ffffff; font-family: system-ui, -apple-system, sans-serif; width: 100%; box-sizing: border-box; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
   <div style="display: flex; align-items: center; gap: 0.9rem; flex: 1; min-width: 240px;">
     ${sealHtml}
     <div>
@@ -294,7 +580,7 @@ permalink: /widget-generator/
         const sealHtml = isVerified
           ? `<img src="${badgeUrl}" alt="Owner Verified" style="width: 52px; height: 52px; margin: 0 auto 0.35rem auto; display: block;" onerror="this.style.display='none'">`
           : '';
-        widgetHtml = `<div class="rigfit-scorecard-widget" style="${microBorder}; border-radius: 6px; padding: 0.9rem 1rem; background: #ffffff; font-family: system-ui, -apple-system, sans-serif; max-width: 250px; width: 100%; box-shadow: 0 2px 4px rgba(0,0,0,0.05); text-align: center;">
+        widgetHtml = `<div class="rigfit-scorecard-widget" style="${microBorder}; border-radius: 6px; padding: 0.9rem 1rem; background: #ffffff; font-family: system-ui, -apple-system, sans-serif; max-width: 250px; width: 100%; box-sizing: border-box; box-shadow: 0 2px 4px rgba(0,0,0,0.05); text-align: center;">
   ${sealHtml}
   <div style="margin-bottom: 0.35rem;"><span style="${pillStyle}">${pillLabel}</span></div>
   <div style="font-size: 0.85rem; font-weight: bold; color: #1e293b; margin-bottom: 0.2rem;">🏕️ ${camp.name}</div>
@@ -327,6 +613,3 @@ permalink: /widget-generator/
   </script>
 </body>
 </html>
-```[cite: 1]
-
-*(Remember to also add `<url><loc>[https://rigfitrv.com/partners/](https://rigfitrv.com/partners/)</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>` to `src/sitemap.njk` whenever you deploy `partners.njk`.)*
