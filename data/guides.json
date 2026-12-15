@@ -176,166 +176,256 @@
   "updatePrompt": "Have you tested a new Starlink roof/ladder mount or dual-carrier cellular setup in heavily wooded campgrounds?",
   "publishedDate": "2026-12-09"
 },
+    {
+    "id": "cape-cod-camping",
+    "slug": "cape-cod-rv-camping",
+    "eyebrow": "Regional RV Travel Guide • Cape Cod & Islands Gateway",
+    "title": "Cape Cod & Islands Gateway RV Navigation & Camping Guide",
+    "subtitle": "Big-Rig Bridge Approaches, Kettle-Pond State Parks & Full-Hookup Resorts",
+    "lead": "Navigate the Sagamore Bridge, US-6 Mid-Cape Highway, and historic MA-6A with verified big-rig clearances across Upper, Mid, and Outer Cape campgrounds.",
+    "region": "Cape Cod & Islands Gateway",
+    "state": "MA",
+    "lat": 41.7422,
+    "lng": -70.0811,
+    "image": "/images/cape-cod-rv-camping-guide.jpg",
+    "summary": "Expert RV camping guide for Cape Cod, Massachusetts. Verified Sagamore Bridge and US-6 routing, MA-6A tree-canopy warnings, toad unhook strategies, and top campgrounds from Sandwich to Eastham.",
+    "featuredCampgroundIds": [
+      "atlantic-oaks-rv-resort",
+      "sweetwater-forest-cape-cod-family-campground",
+      "sun-retreats-peters-pond",
+      "nickerson-state-park"
+    ],
+    "introHtml": "<h2>🌲 Why Cape Cod &amp; Islands Gateway is an Elite RV Destination</h2><p>Stretching 65 miles into the Atlantic from the Cape Cod Canal to Provincetown, Cape Cod combines glacial freshwater kettle ponds, pitch-pine forests, the 25-mile paved Cape Cod Rail Trail, and fast ferry access to Martha's Vineyard and Nantucket. With campgrounds spanning full-service 50-amp resorts and 1,900-acre dry-camping state parks, proper route planning makes the peninsula accessible even for 40-to-65-foot motorhomes and fifth wheels.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>Getting onto Cape Cod cleanly comes down to bridge selection and avoiding consumer GPS shortcuts onto historic town lanes or narrow residential pond roads. Both toll-free canal crossings—the <strong>Sagamore Bridge (US-6)</strong> and <strong>Bourne Bridge (MA-28)</strong>—carry 4 lanes with <strong>15'0\" overhead steel arch clearance</strong> and no low underpass restrictions.</p><h3>Key Highway Approaches</h3><ul><li><strong>US-6 East (Mid-Cape Highway — Primary Big-Rig Artery):</strong> Cross the Sagamore Bridge directly onto US-6 East. Although the stretch between Dennis and Orleans narrows to a two-lane undivided highway (formerly known as Suicide Alley, now protected with centerline rumble strips and flex-posts), it remains the widest, cleanest corridor for Class A motorhomes and fifth wheels heading to Sandwich, Brewster, and Eastham.</li><li><strong>MA-6A (Old King's Highway — Scenic &amp; Tight):</strong> Runs parallel to US-6 along the Cape Cod Bay side. While free of low railroad bridges between Orleans and Brewster, MA-6A features narrow shoulders, historic stone walls, tight village turns, and low pitch-pine overhangs—use US-6 to the closest exit before jumping onto MA-6A.</li><li><strong>MA-124 &amp; Cotuit Road Connectors:</strong> Use Exit 59 (MA-130 South to Cotuit Rd) for Sandwich kettle-pond resorts and Exit 78 (MA-124 North) for Brewster campgrounds rather than cutting through residential pond lanes.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Never let a standard car GPS route your rig onto residential kettle-pond roads (such as Tubman Rd, Slough Rd, or Satucket Rd in Brewster) or historic cranberry-bog lanes. Stage and unhook your toad in the main check-in lanes off US-6, MA-124, MA-6A, or Cotuit Rd before entering wooded interior loops.</blockquote>",
+    "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Peak July and August heatwaves across Cape Cod put heavy afternoon air-conditioning demand on 50-amp and 30-amp resort pedestals—always run a dedicated surge protector with EMS voltage monitoring, and note that Nickerson State Park offers dry camping only (no electric, water, or sewer hookups).</li><li><strong>Water Pressure &amp; Filtration:</strong> Municipal and private well systems across the Cape are sandy-aquifer fed; use an inline sediment filter and brass pressure regulator at full-hookup pedestals.</li><li><strong>Cellular Coverage:</strong> Strong 5G/LTE coverage along the US-6 corridor in Sandwich, Brewster, and Eastham, though signals can dip inside heavily forested kettle-pond hollows at Nickerson State Park and Sweetwater Forest.</li></ul>",
+    "qa": [
+      {
+        "q": "Can a 40- to 45-foot Class A motorhome or fifth wheel cross the Sagamore and Bourne Bridges onto Cape Cod?",
+        "a": "Yes—both the Sagamore Bridge (US-6) and Bourne Bridge (MA-28) are toll-free, four-lane crossings with 15'0\" overhead steel arch clearance and no RV length or propane restrictions. For Upper, Mid, and Outer Cape campgrounds, take the Sagamore Bridge directly onto US-6 East (Mid-Cape Highway), which provides the widest lanes and clearest vertical profile down the peninsula."
+      },
+      {
+        "q": "Should big-rig RVs take US-6 or Route 6A (Old King's Highway) through Cape Cod?",
+        "a": "Stay on US-6 East as far as possible and exit onto north-south connectors like MA-130 (Exit 59) or MA-124 (Exit 78) near your campground. While MA-6A has no low railroad bridges between Brewster and Orleans, its narrow two-lane shoulders, historic stone walls, tight village intersections, and low pitch-pine branches make it stressful for 40-foot coaches and fifth wheels."
+      },
+      {
+        "q": "Can big rigs camp at Nickerson State Park or drive all the way to Provincetown?",
+        "a": "Nickerson State Park in Brewster offers zero electric, water, or sewer hookups and tight wooded loops—only select sites accommodate RVs up to 35–40 feet, so rigs over 35 feet or requiring 50-amp power are much better served at full-hookup resorts in Sandwich, Brewster, or Eastham. In Provincetown, downtown streets and MacMillan Pier parking are severely restricted for oversized vehicles; leave your motorhome at your campground and drive your toad up US-6."
+      },
+      {
+        "q": "Are RVs allowed on the ferries to Martha's Vineyard and Nantucket?",
+        "a": "The Steamship Authority vehicle ferries from Woods Hole (Martha's Vineyard) and Hyannis (Nantucket) carry RVs only with advance vehicle reservations booked months ahead, and round-trip oversize ferry fares are steep. Most RVers stage their coach at a Sandwich or Brewster resort and take a passenger-only high-speed ferry from Hyannis or Woods Hole for a day trip."
+      }
+    ],
+    "recommendedGearKeys": [
+      "garmin-rv-890",
+      "heavy-duty-surge-protector",
+      "rv-dash-cam-backup-camera",
+      "tri-lynx-blocks"
+    ],
+    "gearNote": "Essential RV GPS routing, 50-amp pedestal protection, and leveling gear for Cape Cod highways and sandy kettle-pond sites.",
+    "updatePrompt": "Encountered a new low-hanging branch, US-6 construction detour, or updated site layout in the Cape Cod area?",
+    "publishedDate": "2026-12-09"
+  },
   {
-  "id": "cape-cod-camping",
-  "slug": "cape-cod-rv-camping",
-  "eyebrow": "Regional RV Travel Guide • Cape Cod & Islands Gateway",
-  "title": "Cape Cod & Islands Gateway RV Navigation & Camping Guide",
-  "subtitle": "Big-Rig Bridge Approaches, Kettle-Pond State Parks & Full-Hookup Resorts",
-  "lead": "Navigate the Sagamore Bridge, US-6 Mid-Cape Highway, and historic MA-6A with verified big-rig clearances across Upper, Mid, and Outer Cape campgrounds.",
-  "region": "Cape Cod & Islands Gateway",
-  "state": "MA",
-  "lat": 41.7422,
-  "lng": -70.0811,
-  "image": "/images/cape-cod-rv-camping-guide.jpg",
-  "summary": "Expert RV camping guide for Cape Cod, Massachusetts. Verified Sagamore Bridge and US-6 routing, MA-6A tree-canopy warnings, toad unhook strategies, and top campgrounds from Sandwich to Eastham.",
-  "featuredCampgroundIds": [
-    "atlantic-oaks-rv-resort",
-    "sweetwater-forest-cape-cod-family-campground",
-    "sun-retreats-peters-pond",
-    "nickerson-state-park"
-  ],
-  "introHtml": "<h2>🌲 Why Cape Cod &amp; Islands Gateway is an Elite RV Destination</h2><p>Stretching 65 miles into the Atlantic from the Cape Cod Canal to Provincetown, Cape Cod combines glacial freshwater kettle ponds, pitch-pine forests, the 25-mile paved Cape Cod Rail Trail, and fast ferry access to Martha's Vineyard and Nantucket. With campgrounds spanning full-service 50-amp resorts and 1,900-acre dry-camping state parks, proper route planning makes the peninsula accessible even for 40-to-65-foot motorhomes and fifth wheels.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>Getting onto Cape Cod cleanly comes down to bridge selection and avoiding consumer GPS shortcuts onto historic town lanes or narrow residential pond roads. Both canal bridges—the <strong>Sagamore Bridge (US-6)</strong> and <strong>Bourne Bridge (MA-28)</strong>—carry standard interstate-grade vertical clearance with no low arch restrictions.</p><h3>Key Highway Approaches</h3><ul><li><strong>US-6 East (Mid-Cape Highway — Primary Big-Rig Artery):</strong> Cross the Sagamore Bridge directly onto US-6 East. Although the stretch between Dennis and Orleans narrows to a two-lane undivided highway (formerly known as Suicide Alley, now protected with centerline rumble strips and flex-posts), it remains the widest, cleanest corridor for Class A motorhomes and fifth wheels heading to Sandwich, Brewster, and Eastham.</li><li><strong>MA-6A (Old King's Highway — Scenic &amp; Tight):</strong> Runs parallel to US-6 along the Cape Cod Bay side. While free of low railroad bridges between Orleans and Brewster, MA-6A features narrow shoulders, historic stone walls, tight village turns, and low pitch-pine overhangs—use US-6 to the closest exit before jumping onto MA-6A.</li><li><strong>MA-124 &amp; Cotuit Road Connectors:</strong> Use Exit 59 (MA-130 South to Cotuit Rd) for Sandwich kettle-pond resorts and Exit 78 (MA-124 North) for Brewster campgrounds rather than cutting through residential pond lanes.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Never let a standard car GPS route your rig onto residential kettle-pond roads (such as Tubman Rd, Slough Rd, or Satucket Rd in Brewster) or historic cranberry-bog lanes. Stage and unhook your toad in the main check-in lanes off US-6, MA-124, MA-6A, or Cotuit Rd before entering wooded interior loops.</blockquote>",
-  "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Peak July and August heatwaves across Cape Cod put heavy afternoon air-conditioning demand on 50-amp and 30-amp resort pedestals—always run a dedicated surge protector with EMS voltage monitoring, and note that Nickerson State Park offers dry camping only (no electric, water, or sewer hookups).</li><li><strong>Water Pressure &amp; Filtration:</strong> Municipal and private well systems across the Cape are sandy-aquifer fed; use an inline sediment filter and brass pressure regulator at full-hookup pedestals.</li><li><strong>Cellular Coverage:</strong> Strong 5G/LTE coverage along the US-6 corridor in Sandwich, Brewster, and Eastham, though signals can dip inside heavily forested kettle-pond hollows at Nickerson State Park and Sweetwater Forest.</li></ul>",
-  "recommendedGearKeys": [
-    "garmin-rv-890",
-    "heavy-duty-surge-protector",
-    "rv-dash-cam-backup-camera",
-    "tri-lynx-blocks"
-  ],
-  "gearNote": "Essential RV GPS routing, 50-amp pedestal protection, and leveling gear for Cape Cod highways and sandy kettle-pond sites.",
-  "updatePrompt": "Encountered a new low-hanging branch, US-6 construction detour, or updated site layout in the Cape Cod area?",
-  "publishedDate": "2026-12-09"
-},
+    "id": "thousand-islands-eastern-lake-ontario-camping",
+    "slug": "thousand-islands-eastern-lake-ontario",
+    "eyebrow": "Regional RV Travel Guide • Thousand Islands & Eastern Lake Ontario",
+    "title": "Thousand Islands & Eastern Lake Ontario RV Navigation & Camping Guide",
+    "subtitle": "I-81 St. Lawrence River Crossings, Peninsula Approaches & Big-Rig Campground Guide",
+    "lead": "Navigate the St. Lawrence River seaway, Wellesley Island, Black Lake, and eastern Lake Ontario peninsulas with verified big-rig highway routing and waterfront campground logistics.",
+    "region": "Thousand Islands & Eastern Lake Ontario",
+    "state": "NY",
+    "lat": 44.2768,
+    "lng": -75.9972,
+    "image": "/images/thousand-islands-eastern-lake-ontario-guide.jpg",
+    "summary": "Expert RV camping guide for New York's Thousand Islands, Black Lake, and Eastern Lake Ontario shoreline. Verified I-81 bridge clearances, peninsula road guidance, and 8 curated campground reviews.",
+    "featuredCampgroundIds": [
+      "wellesley-island-state-park",
+      "swan-bay-resort",
+      "1000-islands-campground",
+      "merry-knoll-campground",
+      "association-island-rv-resort",
+      "black-river-bay-campground",
+      "hidden-harbor-campground-and-marina",
+      "back-bay-campground"
+    ],
+    "introHtml": "<h2>🌊 Why the Thousand Islands &amp; Eastern Lake Ontario is an Elite RV Destination</h2><p>Stretching from Henderson Harbor and Black River Bay north along the St. Lawrence River shipping channel to Alexandria Bay and Black Lake, New York's Thousand Islands and Eastern Lake Ontario corridor pairs deep-water boating and trophy fishing with wide-open I-81 highway access. RVers can stage a 40-to-45-foot Class A coach or fifth-wheel within minutes of Boldt Castle boat tours, island state parks, and protected Lake Ontario marinas.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>Interstate 81 runs straight to the Canadian border at the Thousand Islands International Bridge, giving big rigs a clean multi-lane spine. Once you exit onto state routes and peninsula roads, narrow cottage lanes, single-lane island causeways, and soft shoreline shoulders require deliberate turn-by-turn routing.</p><h3>Key Highway Approaches</h3><ul><li><strong>I-81 Exits 50S &amp; 51 (Alexandria Bay, Clayton &amp; Wellesley Island):</strong> Exit 50S feeds directly onto wide two-lane NY-12 toward Swan Bay Resort, 1000 Islands Campground, and Clayton. Continuing north across the American span of the Thousand Islands International Bridge (toll plaza; full interstate 13'6\"+ vertical clearance) puts you immediately at Exit 51 for Wellesley Island State Park.</li><li><strong>I-81 Exit 49 to NY-37 &amp; County Route 3 (Black Lake Corridor):</strong> The primary heavy-rig route north toward Hammond and Back Bay Campground—stay on state and county routes until the final graded gravel approach on Chapman Point Rd.</li><li><strong>I-81 Exits 41 &amp; 47 to NY-3, NY-12F &amp; NY-12E (Eastern Lake Ontario Peninsulas):</strong> Use NY-178 West to NY-3 North and Military Rd for Association Island's single-lane causeway, NY-12F West to Mallard Rd for Black River Bay, and NY-12E to Hwy 57 South / Shore Rd for Point Peninsula.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Avoid cutting through downtown Clayton (NY-12 to NY-12E) or village residential streets in Dexter and Alexandria Bay during peak midday summer ferry and tourist traffic—stage your arrival outside peak midday windows and unhook towed vehicles in main resort check-in lanes before entering peninsula or waterfront rows.</blockquote>",
+    "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Private St. Lawrence River resorts (such as Swan Bay and 1000 Islands Campground) offer modern 50-amp pedestals, while older peninsula parks and state park loops run predominantly on 30-amp service where afternoon summer A/C loads can cause voltage dips.</li><li><strong>Water Pressure &amp; Hookup Availability:</strong> Exposed island and peninsula campgrounds rely on municipal or deep-well systems averaging 45–60 PSI; note that Wellesley Island State Park only offers full hookups on Fox Loop (56 sites), so fill your fresh water tank at the park station before entering electric-only loops.</li><li><strong>Cellular Coverage:</strong> Verizon and AT&amp;T deliver solid 5G/LTE along the I-81, NY-12, and Alexandria Bay riverfront corridors, while signals weaken noticeably out on Point Peninsula, Association Island, and the southern end of Black Lake—carry a roof-mounted booster or Starlink if working remotely.</li></ul>",
+    "qa": [
+      {
+        "q": "Can a 40- to 45-foot Class A motorhome or fifth wheel cross the Thousand Islands Bridge to Wellesley Island?",
+        "a": "Yes—Interstate 81 crosses the American channel of the St. Lawrence River directly onto Wellesley Island via the Thousand Islands International Bridge, which carries standard interstate vertical clearance (13'6\"+) and handles commercial freight traffic. Take Exit 51 immediately after the American toll plaza to reach Wellesley Island State Park without entering Canadian customs."
+      },
+      {
+        "q": "Which loops at Wellesley Island State Park accommodate big-rig RVs and full hookups?",
+        "a": "Only Fox Loop (56 sites) provides full water, electric, and sewer hookups at Wellesley Island State Park, and primary camping units on that loop must have onboard sewage connections. Coyote Loop offers 74 paved 30/50-amp electric-only sites fitting RVs up to 40 feet, while waterfront loops like Deer and Blue Jay generally cap out around 20 to 30 feet with limited or no hookups."
+      },
+      {
+        "q": "What are the safest highway approaches for big rigs heading to Eastern Lake Ontario peninsulas and Black Lake?",
+        "a": "Stay on I-81 until the nearest state highway connector rather than taking rural shortcuts: use Exit 49 to NY-37 North and County Route 3 for Black Lake, Exit 47 to NY-12F West for Black River Bay and Point Peninsula (via NY-12E and County Route 57), and Exit 41 to NY-178 West and NY-3 North for Henderson Harbor and Association Island's single-lane causeway."
+      },
+      {
+        "q": "Is there RV parking near Boldt Castle boat tours and downtown Alexandria Bay or Clayton?",
+        "a": "Downtown street parking in Alexandria Bay and Clayton is tight and congested during summer boat-tour hours. Stage your motorhome or fifth wheel at a full-hookup resort along NY-12 (such as Swan Bay or 1000 Islands Campground) or on Wellesley Island and drive your towed vehicle to the Uncle Sam Boat Tours or Clayton docks."
+      }
+    ],
+    "recommendedGearKeys": [
+      "garmin-rv-890",
+      "heavy-duty-surge-protector",
+      "tri-lynx-blocks"
+    ],
+    "gearNote": "Essential height-aware GPS routing for peninsula causeways, EMS voltage protection for island feeder lines, and leveling blocks for terraced riverfront pads.",
+    "updatePrompt": "Encountered a new low-hanging branch, Thousand Islands bridge construction, or updated site layouts in the Thousand Islands &amp; Eastern Lake Ontario area?",
+    "publishedDate": "2026-12-07"
+  },
   {
-  "id": "thousand-islands-eastern-lake-ontario-camping",
-  "slug": "thousand-islands-eastern-lake-ontario",
-  "eyebrow": "Regional RV Travel Guide • Thousand Islands & Eastern Lake Ontario",
-  "title": "Thousand Islands & Eastern Lake Ontario RV Navigation & Camping Guide",
-  "subtitle": "I-81 St. Lawrence River Crossings, Peninsula Approaches & Big-Rig Campground Guide",
-  "lead": "Navigate the St. Lawrence River seaway, Wellesley Island, Black Lake, and eastern Lake Ontario peninsulas with verified big-rig highway routing and waterfront campground logistics.",
-  "region": "Thousand Islands & Eastern Lake Ontario",
-  "state": "NY",
-  "lat": 44.2768,
-  "lng": -75.9972,
-  "image": "/images/thousand-islands-eastern-lake-ontario-guide.jpg",
-  "summary": "Expert RV camping guide for New York's Thousand Islands, Black Lake, and Eastern Lake Ontario shoreline. Verified I-81 bridge clearances, peninsula road guidance, and 8 curated campground reviews.",
-  "featuredCampgroundIds": [
-    "wellesley-island-state-park",
-    "swan-bay-resort",
-    "1000-islands-campground",
-    "merry-knoll-campground",
-    "association-island-rv-resort",
-    "black-river-bay-campground",
-    "hidden-harbor-campground-and-marina",
-    "back-bay-campground"
-  ],
-  "introHtml": "<h2>🌊 Why the Thousand Islands &amp; Eastern Lake Ontario is an Elite RV Destination</h2><p>Stretching from Henderson Harbor and Black River Bay north along the St. Lawrence River shipping channel to Alexandria Bay and Black Lake, New York's Thousand Islands and Eastern Lake Ontario corridor pairs deep-water boating and trophy fishing with wide-open I-81 highway access. RVers can stage a 40-to-45-foot Class A coach or fifth-wheel within minutes of Boldt Castle boat tours, island state parks, and protected Lake Ontario marinas.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>Interstate 81 runs straight to the Canadian border at the Thousand Islands International Bridge, giving big rigs a clean multi-lane spine. Once you exit onto state routes and peninsula roads, narrow cottage lanes, single-lane island causeways, and soft shoreline shoulders require deliberate turn-by-turn routing.</p><h3>Key Highway Approaches</h3><ul><li><strong>I-81 Exits 50S &amp; 51 (Alexandria Bay, Clayton &amp; Wellesley Island):</strong> Exit 50S feeds directly onto wide two-lane NY-12 toward Swan Bay Resort, 1000 Islands Campground, and Clayton. Continuing north across the Thousand Islands International Bridge (toll plaza; 13'6&quot;+ commercial/RV clearance) puts you immediately at Exit 51 for Wellesley Island State Park.</li><li><strong>I-81 Exit 49 to NY-37 &amp; County Route 3 (Black Lake Corridor):</strong> The primary heavy-rig route north toward Hammond and Back Bay Campground—stay on state and county routes until the final graded gravel approach on Chapman Point Rd.</li><li><strong>I-81 Exits 41 &amp; 157 to NY-3, NY-12F &amp; NY-12E (Eastern Lake Ontario Peninsulas):</strong> Use NY-178 West to NY-3 North and Military Rd for Association Island's single-lane causeway, NY-12F West to Mallard Rd for Black River Bay, and NY-12E to Hwy 57 South / Shore Rd for Point Peninsula.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Avoid cutting through downtown Clayton (NY-12 to NY-12E) or village residential streets in Dexter and Alexandria Bay during peak midday summer ferry and tourist traffic—stage your arrival outside peak midday windows and unhook towed vehicles in main resort check-in lanes before entering peninsula or waterfront rows.</blockquote>",
-  "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Private St. Lawrence River resorts (such as Swan Bay and 1000 Islands Campground) offer modern 50-amp pedestals, while older peninsula parks and state park loops run predominantly on 30-amp service where afternoon summer A/C loads can cause voltage dips.</li><li><strong>Water Pressure &amp; Hookup Availability:</strong> Exposed island and peninsula campgrounds rely on municipal or deep-well systems averaging 45–60 PSI; note that Wellesley Island State Park only offers full hookups on Fox Loop (56 sites), so fill your fresh water tank at the park station before entering electric-only loops.</li><li><strong>Cellular Coverage:</strong> Verizon and AT&amp;T deliver solid 5G/LTE along the I-81, NY-12, and Alexandria Bay riverfront corridors, while signals weaken noticeably out on Point Peninsula, Association Island, and the southern end of Black Lake—carry a roof-mounted booster or Starlink if working remotely.</li></ul>",
-  "recommendedGearKeys": [
-    "garmin-rv-890",
-    "heavy-duty-surge-protector",
-    "tri-lynx-blocks"
-  ],
-  "gearNote": "Essential height-aware GPS routing for peninsula causeways, EMS voltage protection for island feeder lines, and leveling blocks for terraced riverfront pads.",
-  "updatePrompt": "Encountered a new low-hanging branch, Thousand Islands bridge construction, or updated site layouts in the Thousand Islands & Eastern Lake Ontario area?",
-  "publishedDate": "2026-12-07"
-},
+    "id": "northwest-nj-skylands-camping",
+    "slug": "northwest-nj-skylands",
+    "eyebrow": "Regional RV Travel Guide • Northwest New Jersey & Skylands",
+    "title": "Northwest NJ & Skylands RV Navigation & Camping Guide",
+    "subtitle": "Big-Rig Routing, Kittatinny Ridge Clearances & Sussex County Campground Guide",
+    "lead": "Navigate the Kittatinny Valley, Delaware Water Gap approaches, and Sussex County's premier wooded RV resorts with verified big-rig clearances and highway routing.",
+    "region": "Northwest NJ & Skylands",
+    "state": "NJ",
+    "lat": 41.0534,
+    "lng": -74.7527,
+    "image": "/images/northwest-nj-skylands-guide.jpg",
+    "summary": "Expert RV camping guide for Northwest New Jersey and the Skylands region. Verified I-80 and Route 206 big-rig routing, steep-grade warnings, and Sussex County campground reviews.",
+    "featuredCampgroundIds": [
+      "the-great-divide-campground",
+      "triple-brook-camping-resort",
+      "panther-lake-camping-resort",
+      "harmony-ridge-campground"
+    ],
+    "introHtml": "<h2>🌲 Why Northwest NJ &amp; Skylands is an Elite RV Destination</h2><p>Tucked into Sussex and Warren Counties along the Kittatinny Ridge and the New Jersey side of the Delaware Water Gap, the Skylands region feels worlds away from the I-95 corridor while remaining under two hours from Philadelphia and New York City. RVers get direct access to High Point State Park, Stokes State Forest, the Appalachian Trail, and the Paulinskill Valley Rail Trail alongside well-equipped family resorts.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>While Interstate 80 provides a wide, multi-lane backbone across northern New Jersey, reaching Sussex County campgrounds requires transitioning onto two-lane state and county roads with rolling grades, sharp lake-basin turns, and dense summer tree canopies.</p><h3>Key Highway Approaches</h3><ul><li><strong>I-80 West / East to Route 206 North (Exits 25 &amp; 34B):</strong> The primary big-rig artery into Newton, Branchville, and Stokes State Forest. Route 206 features generous lane widths and modern intersection turn radii, though traffic bottlenecks through Newton's town square during Friday afternoon arrivals.</li><li><strong>I-80 Exit 19 (Allamuchy / Route 517 North):</strong> Best direct approach for Panther Lake and Tranquility-area resorts. Expect steady climbing grades north of the interchange with well-marked passing zones.</li><li><strong>I-80 Exit 12 (Hope / Blairstown — County Route 521):</strong> Standard gateway for TripleBrook and Delaware Water Gap-adjacent parks. Stay strictly on CR-521 through Hope rather than taking back-road shortcuts around Jenny Jump State Forest.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Avoid GPS shortcuts onto unnumbered Sussex County township roads (such as local routes cutting between Route 94 and Route 206), where narrow stone bridge abutments, 10%+ grades, and low-hanging oak limbs frequently trap Class A motorhomes and tall fifth-wheels.</blockquote>",
+    "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Most major private resorts in Sussex County offer 50-amp full-hookup loops, though heavily wooded legacy sections often run on 30-amp service where afternoon summer A/C demand can trigger voltage sags.</li><li><strong>Water Pressure &amp; Filtration:</strong> Skylands campgrounds rely predominantly on deep limestone well systems. Static pressure typically sits between 45–60 PSI, with moderately hard mineral content—bring a sediment pre-filter and inline carbon filter.</li><li><strong>Cellular Coverage:</strong> Verizon and AT&amp;T maintain reliable 5G/LTE coverage along the Route 206 and Route 94 corridors, while T-Mobile signals drop sharply inside wooded valleys near Stokes State Forest and Wallkill River lowlands.</li></ul>",
+    "qa": [
+      {
+        "q": "Which I-80 exits offer the easiest big-rig access to Sussex County and Skylands campgrounds?",
+        "a": "Use I-80 Exit 25 or Exit 34B onto US-206 North for Newton, Branchville, and central Sussex County parks; I-80 Exit 19 onto Route 517 North for Panther Lake and Tranquility; and I-80 Exit 12 onto County Route 521 North for TripleBrook and Blairstown. Stay on primary state and county numbered routes rather than unnumbered township cut-throughs between Route 94 and Route 206."
+      },
+      {
+        "q": "Can a 40- to 45-foot Class A motorhome or fifth wheel camp inside High Point State Park or Stokes State Forest?",
+        "a": "No—New Jersey state parks and forests in the Skylands (including High Point State Park and Stokes State Forest) provide zero electric, water, or sewer hookups and feature tight, heavily wooded loops capped around 20 to 30 feet. Big rigs over 30 feet or needing 30/50-amp power should book full-hookup private resorts in Newton, Blairstown, Andover, or Branchville and drive a towed vehicle into the state parks."
+      },
+      {
+        "q": "Are RVs allowed on Old Mine Road or US-209 through the Delaware Water Gap?",
+        "a": "Recreational vehicles are exempt from the US-209 commercial truck ban on the Pennsylvania side of the Delaware Water Gap, though long rigs should stage at a campground before touring narrow park roads. On the New Jersey side, Old Mine Road is narrow, winding, and subject to seasonal/construction closures—avoid taking large motorhomes or fifth wheels onto Old Mine Road, Walpack local roads, or steep Kittatinny Ridge cut-overs."
+      },
+      {
+        "q": "What should RVers expect from well water and electrical pedestals in Northwest New Jersey campgrounds?",
+        "a": "Most Sussex and Warren County resorts run on deep limestone well systems averaging 45–60 PSI with moderately hard mineral content, so an inline sediment and carbon filter is recommended. Newer resort sections provide 50-amp full hookups, while older shaded loops rely on 30-amp pedestals where an EMS surge protector helps guard against summer afternoon voltage drops."
+      }
+    ],
+    "recommendedGearKeys": [
+      "garmin-rv-890",
+      "heavy-duty-surge-protector"
+    ],
+    "gearNote": "Essential height-aware GPS routing for Sussex County backroads and EMS voltage protection for 30-amp wooded loops.",
+    "updatePrompt": "Encountered a new low-hanging branch, Route 206 construction detours, or updated site layouts in the Northwest NJ &amp; Skylands area?",
+    "publishedDate": "2026-12-07"
+  },
   {
-  "id": "northwest-nj-skylands-camping",
-  "slug": "northwest-nj-skylands",
-  "eyebrow": "Regional RV Travel Guide • Northwest New Jersey & Skylands",
-  "title": "Northwest NJ & Skylands RV Navigation & Camping Guide",
-  "subtitle": "Big-Rig Routing, Kittatinny Ridge Clearances & Sussex County Campground Guide",
-  "lead": "Navigate the Kittatinny Valley, Delaware Water Gap approaches, and Sussex County's premier wooded RV resorts with verified big-rig clearances and highway routing.",
-  "region": "Northwest NJ & Skylands",
-  "state": "NJ",
-  "lat": 41.0534,
-  "lng": -74.7527,
-  "image": "/images/northwest-nj-skylands-guide.jpg",
-  "summary": "Expert RV camping guide for Northwest New Jersey and the Skylands region. Verified I-80 and Route 206 big-rig routing, steep-grade warnings, and Sussex County campground reviews.",
-  "featuredCampgroundIds": [
-    "the-great-divide-campground",
-    "triple-brook-camping-resort",
-    "panther-lake-camping-resort",
-    "harmony-ridge-campground"
-  ],
-  "introHtml": "<h2>🌲 Why Northwest NJ &amp; Skylands is an Elite RV Destination</h2><p>Tucked into Sussex and Warren Counties along the Kittatinny Ridge and the New Jersey side of the Delaware Water Gap, the Skylands region feels worlds away from the I-95 corridor while remaining under two hours from Philadelphia and New York City. RVers get direct access to High Point State Park, Stokes State Forest, the Appalachian Trail, and the Paulinskill Valley Rail Trail alongside well-equipped family resorts.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>While Interstate 80 provides a wide, multi-lane backbone across northern New Jersey, reaching Sussex County campgrounds requires transitioning onto two-lane state and county roads with rolling grades, sharp lake-basin turns, and dense summer tree canopies.</p><h3>Key Highway Approaches</h3><ul><li><strong>I-80 West / East to Route 206 North (Exits 25 &amp; 34B):</strong> The primary big-rig artery into Newton, Branchville, and Stokes State Forest. Route 206 features generous lane widths and modern intersection turn radii, though traffic bottlenecks through Newton's town square during Friday afternoon arrivals.</li><li><strong>I-80 Exit 19 (Allamuchy / Route 517 North):</strong> Best direct approach for Panther Lake and Tranquility-area resorts. Expect steady climbing grades north of the interchange with well-marked passing zones.</li><li><strong>I-80 Exit 12 (Hope / Blairstown — County Route 521):</strong> Standard gateway for TripleBrook and Delaware Water Gap-adjacent parks. Stay strictly on CR-521 through Hope rather than taking back-road shortcuts around Jenny Jump State Forest.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Avoid GPS shortcuts onto unnumbered Sussex County township roads (such as local routes cutting between Route 94 and Route 206), where narrow stone bridge abutments, 10%+ grades, and low-hanging oak limbs frequently trap Class A motorhomes and tall fifth-wheels.</blockquote>",
-  "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Most major private resorts in Sussex County offer 50-amp full-hookup loops, though heavily wooded legacy sections often run on 30-amp service where afternoon summer A/C demand can trigger voltage sags.</li><li><strong>Water Pressure &amp; Filtration:</strong> Skylands campgrounds rely predominantly on deep limestone well systems. Static pressure typically sits between 45–60 PSI, with moderately hard mineral content—bring a sediment pre-filter and inline carbon filter.</li><li><strong>Cellular Coverage:</strong> Verizon and AT&amp;T maintain reliable 5G/LTE coverage along the Route 206 and Route 94 corridors, while T-Mobile signals drop sharply inside wooded valleys near Stokes State Forest and Wallkill River lowlands.</li></ul>",
-  "recommendedGearKeys": [
-    "garmin-rv-890",
-    "heavy-duty-surge-protector"
-  ],
-  "gearNote": "Essential height-aware GPS routing for Sussex County backroads and EMS voltage protection for 30-amp wooded loops.",
-  "updatePrompt": "Encountered a new low-hanging branch, Route 206 construction detours, or updated site layouts in the Northwest NJ & Skylands area?",
-  "publishedDate": "2026-12-07"
-},
+    "id": "berkshires-camping",
+    "slug": "berkshires",
+    "eyebrow": "Regional RV Travel Guide • The Berkshires, MA",
+    "title": "The Berkshires RV Navigation & Camping Guide",
+    "subtitle": "Complete Big Rig Routing, Mountain Grade Warnings & Verified Campgrounds",
+    "lead": "Navigate Western Massachusetts' Taconic and Hoosac mountain corridors with confidence—featuring verified arterial highway approaches, hairpin grade warnings, and 8 audited campgrounds from Otis Reservoir to the Mohawk Trail.",
+    "region": "The Berkshires",
+    "state": "MA",
+    "lat": 42.4501,
+    "lng": -73.2454,
+    "image": "/images/berkshires-camping-guide.jpg",
+    "summary": "Expert RV camping guide for The Berkshires in Western Massachusetts. Verified highway routing along I-90, US-7, US-20, and MA-2 plus 8 audited state forest and private campgrounds.",
+    "featuredCampgroundIds": [
+      "bonnie-brae-campground",
+      "mt-greylock-campsite-park",
+      "fernwood-forest-campground",
+      "camp-overflow",
+      "october-mountain-state-forest-campground",
+      "walker-island-family-camping",
+      "summit-hill-campground",
+      "savoy-mountain-state-forest-campground"
+    ],
+    "introHtml": "<h2>🌲 Why The Berkshires is an Elite RV Destination</h2><p>Stretching across Western Massachusetts from the Connecticut border north to Vermont, The Berkshires pair classic New England mountain scenery with cultural landmarks like Tanglewood, Hancock Shaker Village, and the Appalachian Trail. For RVers, the region offers everything from full-hookup lake-adjacent parks in Pittsfield and East Otis to high-elevation state forest orchards atop the Hoosac Range.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>While the central valley floor along US-7 is straightforward for Class A motorhomes and fifth-wheels, east-west crossings and hilltown climbs feature steep sustained grades, tight hairpins, and unpaved forest roads that catch consumer GPS apps off guard.</p><h3>Key Highway Approaches</h3><ul><li><strong>I-90 (Mass Pike) Exit 10 (Lee) &amp; US-7 Spine:</strong> The cleanest primary corridor for big rigs entering Lee, Pittsfield (Bonnie Brae), and Lanesborough (Mt. Greylock Campsite Park). Stick to US-7 rather than downtown Pittsfield residential cut-throughs.</li><li><strong>MA-2 (Mohawk Trail) &amp; Western Summit Hairpins:</strong> Climbing eastbound out of North Adams toward Florida and Savoy Mountain State Forest involves steep 8–10% grades and tight switchbacks (including the Western Summit Hairpin Turn). Use lower gears on descent and approach Savoy Mountain via Church Road or South County Road to Central Shaft Road.</li><li><strong>US-20 (Jacob's Ladder Scenic Byway):</strong> Winds along the Westfield River valley between Lee, Becket, and Chester (Walker Island Family Camping) with 6% mountain grades—ideal from I-90 Exit 41 (Westfield) for an easier river-level approach.</li><li><strong>MA-8 &amp; Hilltown Connectors:</strong> Use paved MA-8 connectors—such as Michaels Road to Longview Avenue for Fernwood Forest, or Reservoir Road / West Shore Road to Tolland Road for Camp Overflow—and avoid unpaved roads in Washington, Becket, and Savoy.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Never attempt to tow an RV or drive a large motorhome up Notch Road or Rockwell Road onto the Mt. Greylock Summit auto road—trailers are prohibited and those narrow mountain grades carry strict length limits and hairpin turns with zero turnaround space.</blockquote>",
+    "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Private parks in Pittsfield, Hinsdale, and East Otis offer 30- and 50-amp hookups, while Massachusetts DCR campgrounds (October Mountain and Savoy Mountain) are strictly dry-camping only with central dump stations.</li><li><strong>Water Pressure &amp; Filtration:</strong> Mountain well and spring-fed systems across Berkshire hilltowns can fluctuate in pressure; carry a brass pressure regulator and inline sediment filter.</li><li><strong>Cellular Coverage:</strong> Strong 5G/LTE coverage along the US-7 corridor (Lee, Pittsfield, Lanesborough), dropping to weak or intermittent signals inside deep state forest hollows at October Mountain, Savoy Mountain, and along the Westfield River gorge on US-20.</li></ul>",
+    "qa": [
+      {
+        "q": "Can a 40- to 45-foot Class A motorhome or fifth wheel drive the Mohawk Trail (Route 2) hairpin turn near North Adams?",
+        "a": "While MA-2 has no low overhead tunnels between Greenfield and North Adams, the climb between North Adams and the Western Summit in Florida features sustained 8–10% mountain grades and a sharp 180-degree hairpin curve. Rigs over 35–40 feet should use low gear on descents, swing wide only when opposing lanes are clear, or stage on the US-7 valley floor in Lanesborough or Pittsfield and drive a towed vehicle over the pass."
+      },
+      {
+        "q": "Are RVs or towed trailers allowed on the Mt. Greylock Summit auto road?",
+        "a": "No—towed trailers are prohibited on the Mt. Greylock auto roads (Notch Road and Rockwell Road), and large motorhomes should avoid the narrow, steep mountain grades due to tight switchbacks and limited turnaround room at the summit. Stage your rig at a valley campground like Mt. Greylock Campsite Park in Lanesborough and drive your toad to the summit."
+      },
+      {
+        "q": "Which I-90 exits offer the easiest big-rig access to Berkshires campgrounds?",
+        "a": "Use I-90 (Mass Pike) Exit 10 at Lee to join US-7 North for Lee, Lenox, Pittsfield, and Lanesborough, or connect east via MA-8 for Hinsdale and Washington. For southern hilltown parks in East Otis and Chester, exit at I-90 Exit 10 via US-20 East or I-90 Exit 41 (Westfield) via US-20 West along the Westfield River valley rather than taking unpaved town roads."
+      },
+      {
+        "q": "Do October Mountain and Savoy Mountain State Forests have RV hookups or big-rig pads?",
+        "a": "No—both Massachusetts DCR state forest campgrounds offer dry camping only with zero electric, water, or sewer hookups (central dump stations are provided) and wooded gravel sites generally capped around 30–35 feet. Travelers needing 30/50-amp power or 40-foot+ pull-through pads should book private parks in Pittsfield, Lanesborough, Hinsdale, or East Otis."
+      }
+    ],
+    "recommendedGearKeys": [
+      "garmin-rv-890",
+      "heavy-duty-surge-protector",
+      "tri-lynx-blocks"
+    ],
+    "gearNote": "Essential RV-specific mountain routing, surge protection, and leveling gear for Berkshire grades.",
+    "updatePrompt": "Encountered a new low-hanging branch, road construction detour, or updated site layout in The Berkshires?",
+    "publishedDate": "2026-11-25"
+  },
   {
-  "id": "berkshires-camping",
-  "slug": "berkshires",
-  "eyebrow": "Regional RV Travel Guide • The Berkshires, MA",
-  "title": "The Berkshires RV Navigation & Camping Guide",
-  "subtitle": "Complete Big Rig Routing, Mountain Grade Warnings & Verified Campgrounds",
-  "lead": "Navigate Western Massachusetts' Taconic and Hoosac mountain corridors with confidence—featuring verified arterial highway approaches, hairpin grade warnings, and 8 audited campgrounds from Otis Reservoir to the Mohawk Trail.",
-  "region": "The Berkshires",
-  "state": "MA",
-  "lat": 42.4501,
-  "lng": -73.2454,
-  "image": "/images/berkshires-camping-guide.jpg",
-  "summary": "Expert RV camping guide for The Berkshires in Western Massachusetts. Verified highway routing along I-90, US-7, US-20, and MA-2 plus 8 audited state forest and private campgrounds.",
-  "featuredCampgroundIds": [
-    "bonnie-brae-campground",
-    "mt-greylock-campsite-park",
-    "fernwood-forest-campground",
-    "camp-overflow",
-    "october-mountain-state-forest-campground",
-    "walker-island-family-camping",
-    "summit-hill-campground",
-    "savoy-mountain-state-forest-campground"
-  ],
-  "introHtml": "<h2>🌲 Why The Berkshires is an Elite RV Destination</h2><p>Stretching across Western Massachusetts from the Connecticut border north to Vermont, The Berkshires pair classic New England mountain scenery with cultural landmarks like Tanglewood, Hancock Shaker Village, and the Appalachian Trail. For RVers, the region offers everything from full-hookup lake-adjacent parks in Pittsfield and East Otis to high-elevation state forest orchards atop the Hoosac Range.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>While the central valley floor along US-7 is straightforward for Class A motorhomes and fifth-wheels, east-west crossings and hilltown climbs feature steep sustained grades, tight hairpins, and unpaved forest roads that catch consumer GPS apps off guard.</p><h3>Key Highway Approaches</h3><ul><li><strong>I-90 (Mass Pike) Exit 10 (Lee) &amp; US-7 Spine:</strong> The cleanest primary corridor for big rigs entering Lee, Pittsfield (Bonnie Brae), and Lanesborough (Mt. Greylock Campsite Park). Stick to US-7 rather than downtown Pittsfield residential cut-throughs.</li><li><strong>MA-2 (Mohawk Trail) &amp; Western Summit Hairpins:</strong> Climbing eastbound out of North Adams toward Florida and Savoy Mountain State Forest involves steep 8–10% grades and tight switchbacks. Use lower gears on descent and approach Savoy Mountain via Church Road or South County Road to Central Shaft Road.</li><li><strong>US-20 (Jacob's Ladder Scenic Byway):</strong> Winds along the Westfield River valley between Lee, Becket, and Chester (Walker Island Family Camping) with 6% mountain grades—ideal from I-90 Exit 41 (Westfield) for an easier river-level approach.</li><li><strong>MA-8 &amp; Hilltown Connectors:</strong> Use paved MA-8 connectors—such as Michaels Road to Longview Avenue for Fernwood Forest, or Reservoir Road / West Shore Road to Tolland Road for Camp Overflow—and avoid unpaved roads in Washington, Becket, and Savoy.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Never attempt to tow an RV or drive a large motorhome up Notch Road or Rockwell Road onto the Mt. Greylock Summit auto road—those narrow mountain grades carry strict length limits and hairpin turns with zero turnaround space.</blockquote>",
-  "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Private parks in Pittsfield, Hinsdale, and East Otis offer 30- and 50-amp hookups, while Massachusetts DCR campgrounds (October Mountain and Savoy Mountain) are strictly dry-camping only with central dump stations.</li><li><strong>Water Pressure &amp; Filtration:</strong> Mountain well and spring-fed systems across Berkshire hilltowns can fluctuate in pressure; carry a brass pressure regulator and inline sediment filter.</li><li><strong>Cellular Coverage:</strong> Strong 5G/LTE coverage along the US-7 corridor (Lee, Pittsfield, Lanesborough), dropping to weak or intermittent signals inside deep state forest hollows at October Mountain, Savoy Mountain, and along the Westfield River gorge on US-20.</li></ul>",
-  "recommendedGearKeys": [
-    "garmin-rv-890",
-    "heavy-duty-surge-protector",
-    "tri-lynx-blocks"
-  ],
-  "gearNote": "Essential RV-specific mountain routing, surge protection, and leveling gear for Berkshire grades.",
-  "updatePrompt": "Encountered a new low-hanging branch, road construction detour, or updated site layout in The Berkshires?",
-  "publishedDate": "2026-11-25"
-},
-  {
-  "id": "erie-lake-erie-shoreline-camping",
-  "slug": "erie-lake-erie-shoreline",
-  "eyebrow": "Regional RV Travel Guide • Erie & Lake Erie Shoreline",
-  "title": "Erie & Lake Erie Shoreline RV Navigation & Camping Guide",
-  "subtitle": "Complete Big Rig Navigation, Presque Isle Approaches & Lakefront RV Park Guide",
-  "lead": "Navigate Pennsylvania's Lake Erie shoreline from North East to the Ohio border with verified I-90 exit approaches, Presque Isle peninsula rules, and big-rig campground clearance scorecards.",
-  "region": "Erie & Lake Erie Shoreline",
-  "state": "PA",
-  "lat": 42.1292,
-  "lng": -80.0851,
-  "image": "/images/erie-lake-erie-shoreline-guide.jpg",
-  "summary": "Expert RV camping and navigation guide for Erie and the Lake Erie Shoreline in Northwestern Pennsylvania. Verified I-90 highway approaches, Presque Isle State Park trailer rules, and rig-fit audits across 7 local campgrounds.",
-  "featuredCampgroundIds": [
-    "family-affair-campground",
-    "saras-campground",
-    "presque-isle-passage-rv-park",
-    "erie-koa",
-    "follys-end-campground",
-    "pine-lane-campground",
-    "virginias-beach-campground"
-  ],
-  "introHtml": "<h2>🌲 Why Erie &amp; the Lake Erie Shoreline is an Elite RV Destination</h2><p>Stretching 43 miles along Pennsylvania's northwest coast from the New York border at North East to the Ohio line at Springfield, the Erie shoreline pairs sandy Lake Erie beaches and world-class steelhead tributary fishing with flat, wide Interstate 90 highway access. Unlike central Pennsylvania's steep ridge-and-valley grades, the Lake Erie plain offers level cruising—provided you pick the right I-90 exit and avoid tight peninsula and creek-gorge bottlenecks.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p><strong>Interstate 90</strong> serves as the main east-west spine across Erie County, running parallel to <strong>US-20 (Ridge Rd)</strong> and <strong>PA-5 (Lake Rd)</strong>. Standard 13'6\" Class A motorhomes and fifth wheels travel cleanly along I-90, US-20, and PA-5, but several lakeside approaches require strict exit discipline.</p><h3>Key Highway Approaches</h3><ul><li><strong>Presque Isle &amp; West Millcreek (I-90 Exit 18 → PA-832 North):</strong> Use PA-832 (Peninsula Dr / Sterrettania Rd) as your primary north-south corridor. Avoid cutting through downtown Erie residential grids or tight bayfront marina streets when towing.</li><li><strong>East Lake Erie Wine Country (I-90 Exit 41 → PA-89 North):</strong> Best direct approach for North East vineyards and eastern shoreline campgrounds without navigating steep lake-bluff township roads.</li><li><strong>West Shoreline &amp; Springfield Bluffs (I-90 Exits 6, 9 &amp; 16):</strong> Use PA-98 (Exit 16), PA-18 (Exit 9), or PA-215 (Exit 6) to reach PA-5 (West Lake Rd). Avoid GPS shortcuts across narrow Elk Creek and Crooked Creek gorge bridges.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Over-height vehicles and RVs towing trailers are restricted from certain narrow beach loops and low-clearance tree canopies inside Presque Isle State Park—unhook your toad at camp and use Peninsula Dr straight to the main public beach lots.</blockquote>",
-  "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Most I-90 corridor resorts offer modern 50-amp pedestals, while older lakefront and creekside parks feature 30-amp service that can dip during humid July and August afternoon peaks.</li><li><strong>Water Pressure &amp; Filtration:</strong> Municipal water along the Millcreek/Fairview corridor runs strong (55–70 PSI—use a pressure regulator), whereas rural well-water parks in Springfield and Girard benefit from a sediment pre-filter.</li><li><strong>Cellular Coverage:</strong> Verizon, AT&amp;T, and T-Mobile deliver strong 5G/LTE signals along I-90, US-20, and Presque Isle, with moderate signal dips down inside the wooded Elk Creek valley.</li></ul>",
-  "recommendedGearKeys": [
-    "garmin-rv-890",
-    "heavy-duty-surge-protector"
-  ],
-  "gearNote": "Essential GPS routing and 30/50-amp pedestal protection for Lake Erie shoreline travel.",
-  "updatePrompt": "Encountered a new low-hanging branch, Presque Isle detour, or updated site layout in the Erie & Lake Erie Shoreline area?",
-  "publishedDate": "2026-11-23"
-},
+    "id": "erie-lake-erie-shoreline-camping",
+    "slug": "erie-lake-erie-shoreline",
+    "eyebrow": "Regional RV Travel Guide • Erie & Lake Erie Shoreline",
+    "title": "Erie & Lake Erie Shoreline RV Navigation & Camping Guide",
+    "subtitle": "Complete Big Rig Navigation, Presque Isle Approaches & Lakefront RV Park Guide",
+    "lead": "Navigate Pennsylvania's Lake Erie shoreline from North East to the Ohio border with verified I-90 exit approaches, Presque Isle peninsula rules, and big-rig campground clearance scorecards.",
+    "region": "Erie & Lake Erie Shoreline",
+    "state": "PA",
+    "lat": 42.1292,
+    "lng": -80.0851,
+    "image": "/images/erie-lake-erie-shoreline-guide.jpg",
+    "summary": "Expert RV camping and navigation guide for Erie and the Lake Erie Shoreline in Northwestern Pennsylvania. Verified I-90 highway approaches, Presque Isle State Park trailer rules, and rig-fit audits across 7 local campgrounds.",
+    "featuredCampgroundIds": [
+      "family-affair-campground",
+      "saras-campground",
+      "presque-isle-passage-rv-park",
+      "erie-koa",
+      "follys-end-campground",
+      "pine-lane-campground",
+      "virginias-beach-campground"
+    ],
+    "introHtml": "<h2>🌲 Why Erie &amp; the Lake Erie Shoreline is an Elite RV Destination</h2><p>Stretching 43 miles along Pennsylvania's northwest coast from the New York border at North East to the Ohio line at Springfield, the Erie shoreline pairs sandy Lake Erie beaches and world-class steelhead tributary fishing with flat, wide Interstate 90 highway access. Unlike central Pennsylvania's steep ridge-and-valley grades, the Lake Erie plain offers level cruising—provided you pick the right I-90 exit and avoid tight peninsula, rail underpass, and creek-gorge bottlenecks.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p><strong>Interstate 90</strong> serves as the main east-west spine across Erie County, running parallel to <strong>US-20 (Ridge Rd)</strong> and <strong>PA-5 (Lake Rd)</strong>. Standard 13'6\" Class A motorhomes and fifth wheels travel cleanly along I-90, US-20, and PA-5, but inner-city CSXT railroad underpasses (posting clearances as low as <strong>12'4\"–13'0\"</strong>) and narrow creek gorges require strict exit discipline.</p><h3>Key Highway Approaches</h3><ul><li><strong>Presque Isle &amp; West Millcreek (I-90 Exit 18 → PA-832 North):</strong> Use PA-832 (Peninsula Dr / Sterrettania Rd) as your primary north-south corridor. Avoid cutting through downtown Erie residential grids or bayfront streets with low CSXT rail bridges when towing.</li><li><strong>East Lake Erie Wine Country (I-90 Exit 41 → PA-89 North):</strong> Best direct approach for North East vineyards and eastern shoreline campgrounds without navigating steep lake-bluff township roads.</li><li><strong>West Shoreline &amp; Springfield Bluffs (I-90 Exits 6, 9 &amp; 16):</strong> Use PA-98 (Exit 16—note the <strong>13'2\"</strong> CSXT/NS rail clearances on PA-98 in Fairview), PA-18 (Exit 9), or PA-215 (Exit 6) to reach PA-5 (West Lake Rd). Avoid GPS shortcuts across narrow Elk Creek and Crooked Creek gorge bridges.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Presque Isle State Park is strictly day-use only (no overnight camping) and restricts oversized vehicles and trailers on narrow interior beach loops—stage your rig at a Millcreek or Fairview campground, unhook your toad, and take PA-832 straight to the main public beach lots.</blockquote>",
+    "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Most I-90 corridor resorts offer modern 50-amp pedestals, while older lakefront and creekside parks feature 30-amp service that can dip during humid July and August afternoon peaks.</li><li><strong>Water Pressure &amp; Filtration:</strong> Municipal water along the Millcreek/Fairview corridor runs strong (55–70 PSI—use a pressure regulator), whereas rural well-water parks in Springfield and Girard benefit from a sediment pre-filter.</li><li><strong>Cellular Coverage:</strong> Verizon, AT&amp;T, and T-Mobile deliver strong 5G/LTE signals along I-90, US-20, and Presque Isle, with moderate signal dips down inside the wooded Elk Creek valley.</li></ul>",
+    "qa": [
+      {
+        "q": "Can you camp overnight inside Presque Isle State Park in an RV or travel trailer?",
+        "a": "No—Presque Isle State Park is strictly a day-use park open from 5:00 AM to sunset with zero overnight campsites or RV hookups. RV travelers camp at nearby private resorts along PA-832 (Peninsula Drive), US-20, or PA-5—such as Sara's Campground right at the peninsula entrance or Presque Isle Passage RV Park—and drive a towed vehicle onto the peninsula."
+      },
+      {
+        "q": "Which I-90 exits offer the safest big-rig access to Erie and Presque Isle campgrounds?",
+        "a": "Take I-90 Exit 18 directly onto PA-832 North (Sterrettania Rd / Peninsula Dr) for Presque Isle and West Millcreek resorts without passing under low downtown Erie railroad bridges. For East Lake Erie wine country, use I-90 Exit 41 (PA-89 North), and for western shoreline parks toward Girard and Springfield, use I-90 Exit 9 (PA-18) or Exit 6 (PA-215) to reach PA-5 (West Lake Rd)."
+      },
+      {
+        "q": "Are there low railroad bridges or vertical clearance traps near Erie, PA?",
+        "a": "Yes—multiple CSXT railroad underpasses across the City of Erie post vertical clearances between 12'4\" and 13'0\", and the NS/CSXT rail bridges on PA-98 in Fairview post 13'2\". Class A motorhomes and tall fifth wheels should stay on I-90, I-79, and PA-832 rather than cutting through central Erie cross-streets or taking PA-98 north of I-90 if over 13 feet tall."
+      },
+      {
+        "q": "Can big rigs drive across Elk Creek or Crooked Creek local roads along the western Lake Erie shoreline?",
+        "a": "Avoid consumer GPS shortcuts across unnumbered township roads in Girard and Springfield, which drop into steep creek gorges with narrow legacy bridges and tight switchbacks. Stay on I-90 to PA-18 (Exit 9) or PA-215 (Exit 6) and connect directly to PA-5 (West Lake Rd) for wide, level shoreline approaches."
+      }
+    ],
+    "recommendedGearKeys": [
+      "garmin-rv-890",
+      "heavy-duty-surge-protector"
+    ],
+    "gearNote": "Essential GPS routing and 30/50-amp pedestal protection for Lake Erie shoreline travel.",
+    "updatePrompt": "Encountered a new low-hanging branch, Presque Isle detour, or updated site layout in the Erie &amp; Lake Erie Shoreline area?",
+    "publishedDate": "2026-11-23"
+  },
   {
   "id": "mid-atlantic-christmas-camping",
   "slug": "mid-atlantic-christmas",
