@@ -1,3 +1,173 @@
+<style>
+  .site-header {
+    background-color: #1e293b;
+    color: #ffffff;
+    border-bottom: 2px solid #334155;
+    padding: 0.85rem 1.25rem;
+    position: relative;
+    z-index: 1000;
+  }
+  .site-header .header-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+  .site-header .logo {
+    color: #ffffff;
+    font-size: 1.45rem;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .site-header .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.35rem;
+    flex-wrap: nowrap;
+  }
+  .site-header .nav-links > a,
+  .site-header .dropdown-toggle {
+    color: #f1f5f9;
+    text-decoration: none;
+    font-size: 0.94rem;
+    font-weight: 600;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.35rem 0;
+    transition: color 0.15s ease;
+  }
+  .site-header .nav-links > a:hover,
+  .site-header .dropdown-toggle:hover {
+    color: #60a5fa;
+  }
+
+  /* Browse By State Dropdown */
+  .site-header .dropdown {
+    position: relative;
+  }
+  .site-header .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 0.45rem);
+    left: 0;
+    min-width: 185px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.18);
+    padding: 0.4rem 0;
+    z-index: 1100;
+  }
+  .site-header .dropdown:hover .dropdown-menu,
+  .site-header .dropdown.open .dropdown-menu {
+    display: block;
+  }
+  .site-header .dropdown-menu a {
+    display: block;
+    padding: 0.5rem 1rem;
+    color: #1e293b;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .site-header .dropdown-menu a:hover {
+    background: #eff6ff;
+    color: #2563eb;
+  }
+
+  /* Header Search Form */
+  .site-header .header-search-form {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin: 0;
+  }
+  .site-header .header-search-form input {
+    width: 215px;
+    padding: 0.48rem 0.75rem;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #0f172a;
+    font-size: 0.88rem;
+  }
+  .site-header .header-search-form input::placeholder {
+    color: #64748b;
+  }
+  .site-header .header-search-form button {
+    padding: 0.48rem 0.9rem;
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.15s ease;
+  }
+  .site-header .header-search-form button:hover {
+    background: #1d4ed8;
+  }
+
+  /* Tablet & Mobile Responsive Layout (Leaves Desktop > 860px Unchanged) */
+  @media (max-width: 860px) {
+    .site-header {
+      padding: 0.85rem 1rem;
+    }
+    .site-header .header-container {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.75rem;
+    }
+    .site-header .logo {
+      font-size: 1.4rem;
+    }
+    .site-header .nav-links {
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.65rem 0.75rem;
+      width: 100%;
+    }
+    .site-header .nav-links > a,
+    .site-header .dropdown-toggle {
+      font-size: 0.88rem;
+    }
+    /* Move Search Bar to Full-Width Bottom Row on Mobile */
+    .site-header .header-search-form {
+      order: 10;
+      width: 100%;
+      margin-top: 0.15rem;
+    }
+    .site-header .header-search-form input {
+      flex: 1;
+      width: 100%;
+      min-width: 0;
+      font-size: 0.9rem;
+      padding: 0.52rem 0.75rem;
+    }
+    .site-header .header-search-form button {
+      padding: 0.52rem 1rem;
+      flex-shrink: 0;
+    }
+    .site-header .dropdown-menu {
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  }
+</style>
+
 <header class="site-header">
   <div class="container header-container">
     <a href="/" class="logo">RigFitRV</a>
@@ -5,8 +175,8 @@
       <a href="/">Home</a>
       
       <!-- Browse By State Dropdown -->
-      <div class="dropdown">
-        <a href="#" class="dropdown-toggle" onclick="return false;">Browse By State <span class="arrow">▾</span></a>
+      <div class="dropdown" id="stateDropdown">
+        <a href="#" class="dropdown-toggle" id="stateDropdownToggle" aria-expanded="false">Browse By State <span class="arrow">▾</span></a>
         <div class="dropdown-menu">
           <a href="/states/ct/">Connecticut</a>
           <a href="/states/ma/">Massachusetts</a>
@@ -28,3 +198,25 @@
     </nav>
   </div>
 </header>
+
+<script>
+  (function() {
+    const dropdown = document.getElementById('stateDropdown');
+    const toggle = document.getElementById('stateDropdownToggle');
+    if (!dropdown || !toggle) return;
+
+    toggle.addEventListener('click', function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      const isOpen = dropdown.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    document.addEventListener('click', function(e) {
+      if (!dropdown.contains(e.target)) {
+        dropdown.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  })();
+</script>
