@@ -25,11 +25,49 @@ permalink: /submit/
   </script>
 
   <style>
+    /* Visible Breadcrumb Navigation */
+    .breadcrumb-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.82rem;
+      color: #64748b;
+      margin: 0 0 0.85rem 0;
+    }
+    .breadcrumb-nav a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .breadcrumb-nav a:hover {
+      text-decoration: underline;
+    }
+    .breadcrumb-sep {
+      color: #94a3b8;
+    }
+    .breadcrumb-current {
+      color: #334155;
+      font-weight: 600;
+    }
+
+    .submit-header h1 {
+      margin: 0 0 0.5rem 0;
+      font-size: 1.85rem;
+      color: #0f172a;
+      line-height: 1.25;
+    }
+    .submit-intro {
+      margin: 0;
+      color: #334155;
+      font-size: 0.95rem;
+      line-height: 1.55;
+    }
     .submit-form {
       display: flex;
       flex-direction: column;
-      gap: 1.25rem;
-      margin-top: 1.5rem;
+      gap: 1.15rem;
+      margin-top: 1.35rem;
     }
     .submit-form .form-group {
       display: flex;
@@ -38,7 +76,7 @@ permalink: /submit/
     }
     .submit-form label {
       font-weight: 700;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       color: #0f172a;
     }
     .submit-form input[type="text"],
@@ -47,7 +85,7 @@ permalink: /submit/
     .submit-form textarea {
       width: 100%;
       box-sizing: border-box;
-      padding: 0.75rem 0.9rem;
+      padding: 0.72rem 0.9rem;
       font-family: inherit;
       font-size: 1rem;
       color: #1e293b;
@@ -55,6 +93,9 @@ permalink: /submit/
       border: 1px solid #cbd5e1;
       border-radius: 6px;
       transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+    }
+    .submit-form select {
+      padding-right: 2.25rem;
     }
     .submit-form input:focus,
     .submit-form select:focus,
@@ -87,7 +128,50 @@ permalink: /submit/
       color: #b91c1c;
       padding: 0.85rem 1rem;
       border-radius: 6px;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
+    }
+
+    /* Mobile & Tablet Responsive Overrides (Desktop > 768px Unchanged) */
+    @media (max-width: 768px) {
+      .container {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+      }
+      .article-card {
+        padding: 1.05rem !important;
+      }
+      .submit-header h1 {
+        font-size: 1.5rem;
+      }
+      .submit-intro {
+        font-size: 0.9rem;
+      }
+      .submit-form {
+        gap: 1rem;
+        margin-top: 1.15rem;
+      }
+      .submit-form label {
+        font-size: 0.88rem;
+      }
+      .submit-form input[type="text"],
+      .submit-form input[type="email"],
+      .submit-form select,
+      .submit-form textarea {
+        padding: 0.65rem 0.8rem;
+        font-size: 0.95rem;
+      }
+      .submit-form select {
+        padding-right: 2.25rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .submit-form .btn {
+        align-self: stretch;
+        width: 100%;
+        text-align: center;
+        padding: 0.75rem 1rem;
+      }
     }
   </style>
 </head>
@@ -97,9 +181,16 @@ permalink: /submit/
 
   <div class="container">
     <div class="article-card">
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span class="breadcrumb-sep">&rsaquo;</span>
+        <span class="breadcrumb-current">Submit Intelligence</span>
+      </nav>
 
-      <h1>Submit RVer Intelligence &amp; New Campgrounds</h1>
-      <p>Help fellow RVers travel with confidence! Submit a ground-truth update for an existing guide or request a new campground to be added to RigFitRV.</p>
+      <div class="submit-header">
+        <h1>Submit RVer Intelligence &amp; New Campgrounds</h1>
+        <p class="submit-intro">Help fellow RVers travel with confidence! Submit a ground-truth update for an existing guide or request a new campground to be added to RigFitRV.</p>
+      </div>
 
       <form id="rigfit-submit-form" class="submit-form" action="https://formspree.io/f/mjygepzn" method="POST">
         
@@ -149,6 +240,17 @@ permalink: /submit/
     const form = document.getElementById('rigfit-submit-form');
     const submitBtn = document.getElementById('submit-btn');
     const errorBox = document.getElementById('form-error');
+
+    // Optional URL parameter prefill (e.g. /submit/?campground=French+Creek+State+Park,+PA)
+    const params = new URLSearchParams(window.location.search);
+    const prefillCamp = params.get('campground');
+    const prefillType = params.get('type');
+    if (prefillCamp) {
+      document.getElementById('campground-name').value = prefillCamp;
+    }
+    if (prefillType === 'new') {
+      document.getElementById('submission-type').value = 'Request New Location';
+    }
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
