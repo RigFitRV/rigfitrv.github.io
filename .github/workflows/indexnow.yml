@@ -20,7 +20,7 @@ jobs:
 
       - name: Install dependencies and build Eleventy sitemap
         run: |
-          npm ci
+          npm install
           npx @11ty/eleventy
 
       - name: Wait 90 seconds for live deploy
