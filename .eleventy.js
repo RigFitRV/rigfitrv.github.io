@@ -6,6 +6,8 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("images");
   eleventyConfig.addPassthroughCopy("js");
   eleventyConfig.addPassthroughCopy("data");
+  eleventyConfig.addPassthroughCopy("4e8b9c1a2f7d4039b6e5a1d8c3f20947.txt");
+
 
   // Ignore backend server files
   eleventyConfig.ignores.add("server.js");
