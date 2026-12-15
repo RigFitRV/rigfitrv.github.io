@@ -107,6 +107,32 @@ permalink: "c/{{ camp.id }}.html"
   </script>
 
   <style>
+    /* Visible Breadcrumb Navigation */
+    .breadcrumb-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.82rem;
+      color: #64748b;
+      margin: 0 0 0.75rem 0;
+    }
+    .breadcrumb-nav a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .breadcrumb-nav a:hover {
+      text-decoration: underline;
+    }
+    .breadcrumb-sep {
+      color: #94a3b8;
+    }
+    .breadcrumb-current {
+      color: #334155;
+      font-weight: 600;
+    }
+
     /* Owner Verified Trust Banner */
     .owner-verified-banner {
       background: #f0fdf4;
@@ -475,6 +501,14 @@ permalink: "c/{{ camp.id }}.html"
 
   <div class="container">
     <div class="article-card">
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span class="breadcrumb-sep">&rsaquo;</span>
+        <a href="/states/{{ camp.state | lower }}/">{{ camp.state }} Campgrounds</a>
+        <span class="breadcrumb-sep">&rsaquo;</span>
+        <span class="breadcrumb-current">{{ camp.name }}</span>
+      </nav>
+
       <h1>{{ camp.name }} RV Guide: Rig Clearance, Loop Fit &amp; Toad Maneuverability</h1>
 
       {% if camp.ownerVerified %}
