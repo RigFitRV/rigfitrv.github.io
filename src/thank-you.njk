@@ -9,10 +9,11 @@ permalink: /thank-you/
   <title>Thank You - RigFitRV</title>
   <meta name="description" content="Thank you for contributing to RigFitRV.">
   <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://rigfitrv.com/thank-you/">
   <link rel="stylesheet" href="/style.css">
 
   <!-- Automatic 5-second HTTP Refresh Fallback -->
-  <meta http-equiv="refresh" content="5;url=/index/">
+  <meta http-equiv="refresh" content="5;url=/">
 
   <!-- Custom Favicons -->
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -28,26 +29,99 @@ permalink: /thank-you/
     gtag('js', new Date());
     gtag('config', 'G-TV8S962CRT');
   </script>
+
+  <style>
+    .thankyou-card {
+      text-align: center;
+      padding: 3rem 1.5rem;
+    }
+    .thankyou-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      line-height: 1;
+    }
+    .thankyou-card h1 {
+      border-bottom: none;
+      padding-bottom: 0;
+      margin: 0 0 0.75rem 0;
+      font-size: 1.85rem;
+      color: #0f172a;
+      line-height: 1.25;
+    }
+    .thankyou-lead {
+      color: #475569;
+      font-size: 1.08rem;
+      line-height: 1.55;
+      max-width: 600px;
+      margin: 0 auto 1.5rem auto;
+    }
+    .thankyou-timer-pill {
+      background-color: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      padding: 0.75rem 1.25rem;
+      border-radius: 6px;
+      display: inline-block;
+      color: #334155;
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+    .thankyou-actions .btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      font-weight: 700;
+    }
+
+    /* Mobile & Tablet Responsive Overrides (Desktop > 768px Unchanged) */
+    @media (max-width: 768px) {
+      .container {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+      }
+      .thankyou-card.article-card {
+        padding: 2rem 1.05rem !important;
+      }
+      .thankyou-card h1 {
+        font-size: 1.5rem;
+      }
+      .thankyou-lead {
+        font-size: 0.96rem;
+      }
+      .thankyou-timer-pill {
+        font-size: 0.88rem;
+        padding: 0.65rem 1rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .thankyou-actions .btn {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+      }
+    }
+  </style>
 </head>
 <body>
 
   {% include "header.njk" %}
 
   <div class="container">
-    <div class="article-card" style="text-align: center; padding: 3rem 1.5rem;">
+    <div class="article-card thankyou-card">
       
-      <div style="font-size: 3rem; margin-bottom: 1rem;">🚐</div>
-      <h1 style="border-bottom: none; padding-bottom: 0;">Thank You for Your Submission!</h1>
-      <p style="color: #475569; font-size: 1.1rem; max-width: 600px; margin: 0 auto 1.5rem auto;">
+      <div class="thankyou-icon">🚐</div>
+      <h1>Thank You for Your Submission!</h1>
+      <p class="thankyou-lead">
         Your ground-truth intelligence helps fellow RVers navigate campgrounds safely and avoid low-clearance surprises.
       </p>
 
-      <div style="background-color: #f1f5f9; padding: 12px 20px; border-radius: 6px; display: inline-block; color: #334155; font-weight: 600; margin-bottom: 1.5rem;">
+      <div class="thankyou-timer-pill">
         Redirecting to homepage in <span id="timer">5</span> seconds...
       </div>
 
-      <div>
-        <a href="/index/" class="btn">Return to Home Now →</a>
+      <div class="thankyou-actions">
+        <a href="/" class="btn">Return to Home Now &rarr;</a>
       </div>
 
     </div>
@@ -66,7 +140,7 @@ permalink: /thank-you/
       }
       if (seconds <= 0) {
         clearInterval(countdown);
-        window.location.href = "/index/";
+        window.location.href = "/";
       }
     }, 1000);
   </script>
