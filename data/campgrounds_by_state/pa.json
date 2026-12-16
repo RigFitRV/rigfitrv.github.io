@@ -1992,7 +1992,7 @@
     "lat": 40.8536,
     "lng": -75.776,
     "image": "/images/jim_thorpe_resort.jpg",
-    "mapImage": null,
+    "mapImage": "/images/jim_thorpe_resort_map.jpg",
     "address": "129 Lentz Trail, Jim Thorpe, PA 18229",
     "gps": "40.8536° N, 75.7760° W",
     "phone": "(570) 325-2644",
