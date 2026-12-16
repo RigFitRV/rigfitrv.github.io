@@ -1,4 +1,48 @@
 [
+  {
+    "id": "rv-winterization-technical-guide",
+    "slug": "rv-winterization-technical-guide",
+    "eyebrow": "Technical RV Maintenance Guide • Cold-Weather Storage",
+    "title": "Complete RV Winterization Technical Guide: Air Blow-Out & Antifreeze Protocol",
+    "subtitle": "Step-by-Step Plumbing Purge, Water Heater Bypass, Holding Tank & Chassis Protection",
+    "lead": "Protect your RV's potable PEX lines, water heater tank, pump head, and holding tank valves from freeze-burst damage with our verified 30-PSI air purge and propylene glycol winterization protocol.",
+    "region": "North America / Cold-Weather Regions",
+    "state": "US",
+    "lat": 39.8283,
+    "lng": -98.5795,
+    "image": "/images/guides/rv_winterization_guide.jpg",
+    "summary": "Step-by-step RV winterization technical manual covering water heater bypass, 30-PSI regulated air blow-out, non-toxic RV antifreeze pumping, and P-trap protection.",
+    "description": "Step-by-step RV winterization technical manual covering water heater bypass, 30-PSI regulated air blow-out, non-toxic RV antifreeze pumping, and P-trap protection.",
+    "featuredCampgroundIds": [],
+    "introHtml": "<h2>❄️ Why Proper RV Winterization Prevents Catastrophic Plumbing Damage</h2><p>Unlike residential homes with insulated basements and pressurized copper piping, RVs route thin-walled PEX tubing, plastic check valves, and low-point manifolds through unheated underbellies and exterior bays. Even a single overnight dip below <strong>32°F (0°C)</strong> can crack water pump housings, split mixing valves, and rupture water heater tanks. Combining a <strong>regulated 30-PSI compressed-air purge</strong> with <strong>non-toxic propylene glycol RV antifreeze</strong> eliminates standing water while lubricating seals for winter storage.</p><hr><h2>🛠️ Required Tools &amp; Winterizing Supplies</h2><ul><li><strong>2–3 Gallons of Pink RV/Marine Antifreeze:</strong> Must be non-toxic propylene glycol rated to -50°F or -100°F burst protection (never use toxic automotive ethylene glycol).</li><li><strong>Air Compressor with Inline Regulator &amp; Brass Blow-Out Plug:</strong> Male garden-hose thread (GHT) to quick-connect/Schrader adapter dialed strictly to <strong>30 PSI maximum</strong>.</li><li><strong>Socket Wrench &amp; Breaker Bar:</strong> 1-1/16&quot; socket for Suburban steel tanks (anode rod) or 15/16&quot; socket for Atwood/Dometic aluminum tanks (plastic drain plug).</li><li><strong>Water Pump Siphon Kit &amp; Filter Bypass:</strong> Clear pickup hose with 3-way diverter valve (if not factory-equipped) and inline water filter bypass tube.</li></ul><hr><h2>📋 Step-by-Step RV Winterization Protocol</h2><ol><li><strong>Power Down &amp; Depressurize the Water Heater:</strong> Shut off both the 120V electric element switch and LP gas switch, disconnect shore water, and open an interior hot faucet until water runs cool to prevent scalding and heating element burnout.</li><li><strong>Drain Holding &amp; Fresh Water Tanks:</strong> Dump black and gray tanks at an approved station, flush the black tank, and open the fresh water tank drain valve until empty.</li><li><strong>Drain Water Heater &amp; Open Low-Point Drains:</strong> Remove the exterior drain plug/anode rod, flip open the T&amp;P relief valve to break vacuum, and open both hot and cold low-point chassis drains along with all interior and exterior faucets.</li><li><strong>Remove Filters &amp; Bypass the Water Heater:</strong> Pull whole-house or under-sink filter cartridges (antifreeze ruins activated carbon media) and rotate the water heater bypass valves to <strong>Bypass</strong> so you do not waste 6–10 gallons of antifreeze filling the tank.</li><li><strong>Purge Lines with Regulated 30-PSI Air:</strong> Close all faucets and low-point drains, attach the brass blow-out plug to the city water inlet, and set the regulator to <strong>30 PSI</strong>. Open one hot and one cold fixture at a time—working farthest to closest, including the toilet valve, shower wand, and exterior shower—until only dry mist exits, then bump the 12V water pump for 15–30 seconds to clear the pump head.</li><li><strong>Pump Pink RV Antifreeze Through All Fixtures:</strong> Place the siphon hose into a jug of pink RV antifreeze, switch the 3-way diverter valve to winterize mode, and run the 12V pump while opening each hot and cold tap (plus toilet, outdoor shower, and washer/ice-maker lines) until solid pink fluid flows.</li><li><strong>Treat P-Traps, Toilet Seal &amp; Dump Valves:</strong> Pour 1–2 cups of pink antifreeze down every sink and shower drain, flush 1 pint to 1 quart into the black tank to protect the blade valve, and leave a thin pool in the toilet bowl to keep the rubber seal supple.</li><li><strong>Store Chassis, Batteries &amp; Exterior Seals:</strong> Disconnect 12V house batteries (or connect a temperature-compensated smart maintainer), close LP cylinder valves, reinstall low-point drain caps against pests, and store the water heater plug inside the exterior service door so residual moisture evaporates.</li></ol><blockquote><strong>Pro Maintenance Tip:</strong> Never exceed 30–40 PSI when blowing out RV water lines—unregulated shop air (90–120 PSI) will blow apart PEX crimp rings, crack plastic toilet water valves, and damage city-water check valves.</blockquote>",
+    "utilityHtml": "<h2>⚡ Winter Storage Electrical, LP &amp; Chassis Checklist</h2><ul><li><strong>12V House &amp; Chassis Batteries:</strong> Fully charge lead-acid or AGM batteries before disconnecting the negative terminal—a discharged battery can freeze at 20°F, whereas a fully charged battery resists freezing down to -50°F. For LiFePO4 lithium banks, store at 50–80% state of charge and disable charging below 32°F unless internally heated.</li><li><strong>LP Propane &amp; Appliances:</strong> Close primary tank service valves, cover regulator vents against ice/insect intrusion, and place moisture-absorbing desiccant buckets inside living areas and pass-through bays.</li><li><strong>Roof Lap Sealant &amp; Slide Gaskets:</strong> Inspect Dicor self-leveling lap sealant around roof vents, skylights, and antenna mounts before snow load arrives, and treat rubber slide-out wiper seals with silicone conditioner.</li></ul>",
+    "qa": [
+      {
+        "q": "What PSI should I set my air compressor to when blowing out RV water lines?",
+        "a": "Set your inline air pressure regulator strictly between 30 and 40 PSI (30 PSI is the safest standard). Unregulated air compressors running at 90–120 PSI can rupture PEX crimp fittings, crack plastic toilet flush valves, and blow out one-way check valves in the water pump and city water inlet."
+      },
+      {
+        "q": "How many gallons of pink RV antifreeze do I need to winterize a camper or motorhome?",
+        "a": "Most travel trailers and Class A/C motorhomes require 2 to 3 gallons of non-toxic propylene glycol RV antifreeze—provided you properly bypass the 6- to 10-gallon water heater tank first. Rigs equipped with residential refrigerators, ice makers, clothes washers, or hydronic loops may require 3 to 4 gallons."
+      },
+      {
+        "q": "Can I just blow out my RV water lines with compressed air and skip RV antifreeze?",
+        "a": "No—compressed air alone will not evacuate water trapped inside sink and shower P-traps, the bottom of the 12V water pump diaphragm, toilet ball-valve seals, or black/gray tank blade valves. Always follow a 30-PSI air purge by pumping pink propylene glycol RV antifreeze through the lines and pouring 1–2 cups into every drain trap."
+      },
+      {
+        "q": "Should I leave the water heater drain plug out or reinstalled over the winter?",
+        "a": "Leave the drain plug or anode rod out during winter storage so any remaining condensation and moisture inside the tank can evaporate cleanly, preventing corrosion and freeze expansion. Place the plug and a roll of PTFE plumber's tape inside the exterior water heater access door so you cannot forget to reinstall it during spring de-winterizing."
+      }
+    ],
+    "recommendedGearKeys": [
+      "rv-blowout-plug-regulator",
+      "camco-water-heater-bypass-kit",
+      "heavy-duty-surge-protector"
+    ],
+    "gearNote": "Essential air-purge adapters, bypass hardware, and electrical protection for winter storage.",
+    "updatePrompt": "Have a tip for winterizing tankless water heaters, residential fridges, or four-season underbellies?",
+    "publishedDate": "2026-12-16"
+  },
           {
     "id": "williamsburg-va-camping",
     "slug": "williamsburg-va",
