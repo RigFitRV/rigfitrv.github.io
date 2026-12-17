@@ -147,43 +147,53 @@
       box-shadow: 0 1px 2px rgba(0,0,0,0.04);
     }
 
-    /* Regional Guides Hub Section for State */
+    /* Compact Regional Guides Hub Section (Full-Width Inside Grid After Row 1) */
     .state-guides-section {
+      grid-column: 1 / -1;
       background: #f0fdfa;
       border: 1px solid #99f6e4;
       border-left: 4px solid #0d9488;
       border-radius: 10px;
-      padding: 1.25rem 1.4rem;
-      margin-bottom: 1.85rem;
+      padding: 0.95rem 1.1rem;
+      margin: 0.25rem 0;
     }
     .state-guides-header {
-      margin-bottom: 0.95rem;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.35rem 1rem;
+      margin-bottom: 0.65rem;
     }
     .state-guides-header h2 {
-      margin: 0 0 0.25rem;
-      font-size: 1.18rem;
+      margin: 0;
+      font-size: 1.02rem;
       color: #115e59;
-      line-height: 1.3;
+      line-height: 1.25;
     }
     .state-guides-header p {
       margin: 0;
-      font-size: 0.86rem;
+      font-size: 0.8rem;
       color: #0f766e;
     }
     .state-guides-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1rem;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.65rem;
+    }
+    @media (max-width: 900px) {
+      .state-guides-grid { grid-template-columns: repeat(2, 1fr); }
     }
     .state-guide-card {
       background: #ffffff;
       border: 1px solid #5eead4;
-      border-radius: 8px;
-      padding: 0.95rem 1.1rem;
+      border-radius: 7px;
+      padding: 0.65rem 0.8rem;
       text-decoration: none;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      gap: 0.35rem;
       transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
     }
     .state-guide-card:hover {
@@ -192,27 +202,22 @@
       transform: translateY(-1px);
     }
     .state-guide-kicker {
-      font-size: 0.72rem;
+      font-size: 0.68rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.04em;
       color: #0d9488;
-      margin-bottom: 0.25rem;
+      margin-bottom: 0.15rem;
+      display: block;
     }
     .state-guide-card h3 {
-      margin: 0 0 0.35rem;
-      font-size: 1rem;
+      margin: 0;
+      font-size: 0.9rem;
       color: #0f172a;
-      line-height: 1.32;
-    }
-    .state-guide-card p {
-      margin: 0 0 0.65rem;
-      font-size: 0.83rem;
-      color: #475569;
-      line-height: 1.42;
+      line-height: 1.28;
     }
     .state-guide-cta {
-      font-size: 0.8rem;
+      font-size: 0.76rem;
       font-weight: 700;
       color: #115e59;
     }
@@ -534,15 +539,14 @@
         margin: 1rem 0 1.35rem;
       }
       .state-guides-section {
-        padding: 1rem;
-        margin-bottom: 1.5rem;
+        padding: 0.85rem;
       }
       .state-guides-grid {
         grid-template-columns: 1fr;
-        gap: 0.85rem;
+        gap: 0.55rem;
       }
       .state-guide-card {
-        padding: 0.9rem;
+        padding: 0.6rem 0.75rem;
       }
       .section-heading-row h2 {
         font-size: 1.18rem;
@@ -640,27 +644,6 @@
       {{ currentState.intro }}
     </div>
 
-    {% if stateGuides.length > 0 %}
-    <section class="state-guides-section">
-      <div class="state-guides-header">
-        <h2>🗺️ Regional RV Travel &amp; Route Guides in {{ currentState.name }}</h2>
-        <p>Start with corridor-level highway clearances, bridge-tunnel restrictions, and clustered campground picks:</p>
-      </div>
-      <div class="state-guides-grid">
-        {% for g in stateGuides %}
-        <a href="/g/{{ g.slug }}/" class="state-guide-card">
-          <div>
-            <span class="state-guide-kicker">{{ g.region }} Corridor</span>
-            <h3>{{ g.title }}</h3>
-            <p>{{ g.summary }}</p>
-          </div>
-          <span class="state-guide-cta">Read Regional Guide &rarr;</span>
-        </a>
-        {% endfor %}
-      </div>
-    </section>
-    {% endif %}
-
     <div class="section-heading-row">
       <h2>🏕️ All Verified Campgrounds in {{ currentState.name }}</h2>
     </div>
@@ -673,6 +656,7 @@
       <button type="button" class="filter-pill" data-filter="private">Private Resorts</button>
     </div>
 
+    {% set insertGuidesAfter = 2 if currentState.rfguide else 3 %}
     <div class="camp-grid" id="stateCampGrid">
       {% if currentState.rfguide %}
       <article class="camp-grid-card rfguide-grid-card" data-is-guide="true">
@@ -714,6 +698,26 @@
           <a href="/c/{{ camp.id }}/" class="camp-grid-btn">View Rig-Fit Guide</a>
         </div>
       </article>
+
+      {% if stateGuides.length > 0 and (loop.index == insertGuidesAfter or (loop.last and loop.index < insertGuidesAfter)) %}
+      <section class="state-guides-section" id="stateGuidesBanner">
+        <div class="state-guides-header">
+          <h2>🗺️ Regional RV Travel &amp; Route Guides in {{ currentState.name }}</h2>
+          <p>Corridor clearances, bridge-tunnel rules &amp; clustered picks</p>
+        </div>
+        <div class="state-guides-grid">
+          {% for g in stateGuides %}
+          <a href="/g/{{ g.slug }}/" class="state-guide-card">
+            <div>
+              <span class="state-guide-kicker">{{ g.region }}</span>
+              <h3>{{ g.title }}</h3>
+            </div>
+            <span class="state-guide-cta">Read Guide &rarr;</span>
+          </a>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
       {% endfor %}
     </div>
 
@@ -756,6 +760,10 @@
         document.querySelectorAll('#stateFilters .filter-pill').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         const filter = btn.dataset.filter;
+        const guidesBanner = document.getElementById('stateGuidesBanner');
+        if (guidesBanner) {
+          guidesBanner.style.display = (filter === 'all') ? '' : 'none';
+        }
         document.querySelectorAll('#stateCampGrid .camp-grid-card').forEach(card => {
           if (card.dataset.isGuide === 'true') {
             card.style.display = (filter === 'all') ? 'flex' : 'none';
