@@ -58,8 +58,9 @@
   .site-header .dropdown-menu {
     display: none;
     position: absolute;
-    top: calc(100% + 0.45rem);
+    top: 100%;
     left: 0;
+    margin-top: 0.45rem;
     min-width: 185px;
     background: #ffffff;
     border: 1px solid #cbd5e1;
@@ -68,7 +69,18 @@
     padding: 0.4rem 0;
     z-index: 1100;
   }
+  /* Invisible bridge covering the visual gap so hover stays active */
+  .site-header .dropdown-menu::before {
+    content: "";
+    position: absolute;
+    top: -0.55rem;
+    left: 0;
+    right: 0;
+    height: 0.55rem;
+    background: transparent;
+  }
   .site-header .dropdown:hover .dropdown-menu,
+  .site-header .dropdown:focus-within .dropdown-menu,
   .site-header .dropdown.open .dropdown-menu {
     display: block;
   }
