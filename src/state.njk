@@ -18,7 +18,7 @@
   "MA": { "name": "Massachusetts", "intro": "Plan your Massachusetts RV adventure from Cape Cod Bay and South Plymouth pine forests to the Berkshires with verified bridge approach routes, sandy pad firmness notes, and big-rig site dimensions." },
   "MD": { "name": "Maryland", "intro": "Explore ground-truth RV campground guides across Maryland's Chesapeake Bay peninsula, Atlantic coast resorts, and Catoctin Mountain state parks. Verify bridge clearances, sandy pad firmness, and big-rig approach routes before you hitch up." },
   "NJ": { "name": "New Jersey", "intro": "Navigate New Jersey's Pine Barrens, Delaware Bayshore, and Cape May coastal campgrounds with verified rig length limits, tree canopy clearance notes, and highway approach guidance." },
-  "NY": { "name": "New York", "intro": "Plan your New York RV trip across the Catskills, Hudson Valley, Adirondacks, and Finger Lakes with verified parkway height warnings, steep grade notes, and pull-through pad dimensions." },
+  "NY": { "name": "New York", "intro": "Plan your New York RV trip across the Catskills, Hudson Valley, Adirondacks, and Finger Lakes with verified parkway height warnings, steep grade notes, and pull-through pad dimensions.", "rfguide": "/images/big_rig_camping_in_ny.jpeg", "ptlink": "https://pin.it/5I6G0GOcP" },
   "PA": { "name": "Pennsylvania", "intro": "Discover big-rig verified campgrounds across Lancaster Amish Country, the Pocono Mountains, Delaware Water Gap, and Central Pennsylvania with detailed mountain grade and turn-radius logistics." },
   "VA": { "name": "Virginia", "intro": "Plan your Virginia RV journey across the Shenandoah Valley, Skyline Drive, Blue Ridge Parkway, and Chesapeake Bay coast with verified tunnel height clearances, steep mountain grade warnings, and big-rig site dimensions." }
 } %}
@@ -291,6 +291,54 @@
       transform: translateY(-2px);
       box-shadow: 0 6px 16px rgba(15,23,42,0.08);
     }
+
+    /* Optional State RigFit Guide Infographic Card (Slot 1) */
+    .rfguide-grid-card {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+    }
+    .rfguide-grid-media {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 1;
+      background: #0b2545;
+      padding: 0;
+      overflow: hidden;
+    }
+    .rfguide-grid-thumb {
+      width: 100%;
+      height: auto;
+      max-height: 410px;
+      object-fit: contain;
+      display: block;
+    }
+    .rfguide-grid-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      padding: 0.55rem 0.75rem;
+      background: #f8fafc;
+      border-top: 1px solid #cbd5e1;
+      font-size: 0.76rem;
+      color: #475569;
+    }
+    .rfguide-grid-caption {
+      font-weight: 600;
+      color: #334155;
+    }
+    .rfguide-pin-link {
+      color: #be123c;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .rfguide-pin-link:hover {
+      text-decoration: underline;
+    }
+
     .camp-grid-media {
       position: relative;
       display: block;
@@ -523,6 +571,9 @@
         gap: 1.15rem;
         margin-bottom: 1.75rem;
       }
+      .rfguide-grid-thumb {
+        max-height: none;
+      }
       .camp-grid-body {
         padding: 1rem;
       }
@@ -623,6 +674,22 @@
     </div>
 
     <div class="camp-grid" id="stateCampGrid">
+      {% if currentState.rfguide %}
+      <article class="camp-grid-card rfguide-grid-card" data-is-guide="true">
+        <a href="{{ currentState.rfguideUrl or currentState.rfguide }}" {% if not currentState.rfguideUrl %}target="_blank" rel="noopener"{% endif %} class="rfguide-grid-media">
+          <img class="rfguide-grid-thumb"
+               src="{{ currentState.rfguide }}"
+               alt="{{ currentState.name }} Big-Rig RV Camping Guide Infographic - RigFitRV">
+        </a>
+        <div class="rfguide-grid-footer">
+          <span class="rfguide-grid-caption">{{ currentState.name }} Rig-Fit Guide</span>
+          {% if currentState.ptlink %}
+          <a href="{{ currentState.ptlink }}" target="_blank" rel="noopener nofollow" class="rfguide-pin-link">📌 Save on Pinterest</a>
+          {% endif %}
+        </div>
+      </article>
+      {% endif %}
+
       {% for camp in stateCamps %}
       <article class="camp-grid-card"
         data-rig="{{ camp.scorecard.maxRigLength }}"
@@ -690,6 +757,10 @@
         btn.classList.add('active');
         const filter = btn.dataset.filter;
         document.querySelectorAll('#stateCampGrid .camp-grid-card').forEach(card => {
+          if (card.dataset.isGuide === 'true') {
+            card.style.display = (filter === 'all') ? 'flex' : 'none';
+            return;
+          }
           const rigText = card.dataset.rig || '';
           const ownerText = card.dataset.owner || '';
           const isVerified = card.dataset.verified === 'true';
