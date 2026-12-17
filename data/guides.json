@@ -1,5 +1,50 @@
 [
   {
+    "id": "rv-toad-flat-towing-technical-guide",
+    "slug": "rv-toad-flat-towing-technical-guide",
+    "eyebrow": "Technical RV Towing Guide • Flat-Towing &amp; Toad Logistics",
+    "title": "Complete RV Toad &amp; Flat-Towing Technical Guide: Baseplates, Braking &amp; Highway Safety",
+    "subtitle": "Vehicle Compatibility, Tow Bars, Supplemental Braking, Wiring &amp; Pre-Departure Protocol",
+    "lead": "Set up a reliable four-down flat-towing system with proper tow bar geometry, supplemental braking, transfer-case Neutral verification, and campground staging discipline to protect both your motorhome chassis and towed vehicle.",
+    "region": "North America / Highway &amp; Campground Logistics",
+    "state": "US",
+    "image": "/images/rv_toad_flat_towing_guide.jpeg",
+    "rfguide": "/images/toad_staging_and_unhooking.jpeg",
+    "ptlink": "https://pin.it/4JxLX1nMf",
+    "summary": "Step-by-step RV flat-towing technical guide covering tow bar geometry, baseplates, supplemental braking systems, breakaway switches, 4WD transfer-case Neutral prep, and toad unhooking.",
+    "description": "Step-by-step RV flat-towing technical guide covering tow bar geometry, baseplates, supplemental braking systems, breakaway switches, 4WD transfer-case Neutral prep, and toad unhooking.",
+    "featuredCampgroundIds": [],
+    "introHtml": "<h2>🚙 Why Proper Flat-Towing Setup Protects Your Driveline &amp; Braking</h2><p>Flat-towing (four-down towing) lets you turn a 40-foot motorhome into a flexible touring rig, but adding a 3,500- to 5,500-pound vehicle behind your hitch changes braking distances, sway characteristics, and drivetrain loads dramatically. Correct <strong>tow bar leveling</strong>, a properly calibrated <strong>supplemental braking system</strong>, and verified <strong>transfer-case or transmission Neutral</strong> prevent catastrophic transmission damage and keep emergency stops predictable.</p><hr><h2>🛠️ Required Flat-Towing Hardware &amp; Safety Gear</h2><ul><li><strong>Frame-Mounted Baseplate:</strong> Vehicle-specific steel bracket bolted directly to the toad's frame rails, paired with removable tabs for a clean bumper profile when unhooked.</li><li><strong>Non-Binding Tow Bar (6,000–10,000 lb Rated):</strong> Self-aligning Class 3 or Class 4 tow bar with telescoping arms that release cleanly even when parked on uneven campground grades.</li><li><strong>Supplemental Braking System &amp; Breakaway Switch:</strong> Portable proportional unit or permanently installed air/vacuum system (required in most U.S. states and Canadian provinces over 3,000–4,000 lbs) plus a bumper-mounted emergency breakaway cable.</li><li><strong>Safety Cables &amp; Tow Lighting Harness:</strong> Crossed high-tensile coiled safety cables rated above the toad's GVWR, paired with a diode harness or wireless magnetic tow light kit to sync brake, tail, and turn lights.</li><li><strong>Drop/Rise Receiver Adapter (If Needed):</strong> Keeps the tow bar within <strong>&plusmn;3 inches of level</strong> between the motorhome receiver and the toad's baseplate tabs.</li></ul><hr><h2>📋 Step-by-Step Flat-Towing Hookup &amp; Departure Protocol</h2><ol><li><strong>Stage &amp; Align Straight Ahead:</strong> Park the motorhome on level ground with clear space ahead, pull the toad within 2–3 feet behind the hitch, and center the front wheels pointing strictly straight ahead.</li><li><strong>Attach Tow Bar &amp; Safety Pins:</strong> Slide the tow bar into the motorhome receiver (using a hitch pin and locking clip), extend the telescoping arms to the toad baseplate, and insert all clevis and quick-release safety pins until fully latched.</li><li><strong>Cross Safety Cables &amp; Attach Breakaway:</strong> Cross the safety cables in an <strong>X-pattern</strong> under the tow bar to cradle the tongue if a disconnect occurs, then clip the breakaway lanyard directly to the motorhome frame—never to the safety cables or tow bar arms.</li><li><strong>Connect Lighting Umbilical &amp; Charge Line:</strong> Plug in the coiled electrical cord (or mount wireless magnetic tow lights) and verify left turn, right turn, running lights, and brake lights on both the motorhome and toad before moving.</li><li><strong>Configure Transfer Case / Transmission to Tow Mode:</strong> Follow your vehicle owner's manual verbatim—for manual 4WD transfer cases like a Jeep Wrangler, shift the automatic transmission to Park, put the transfer case firmly into <strong>Neutral (N)</strong>, confirm the indicator light, and release the parking brake. Verify steering column unlock position (Accessory vs. Off).</li><li><strong>Arm Supplemental Braking System:</strong> Mount or activate the brake monitor inside the motorhome cab, check indicator LEDs, and perform a slow brake-tap test while rolling forward 10 feet straight to confirm the telescoping tow bar arms click locked and the toad brakes engage proportionally.</li><li><strong>Perform a Final Walk-Around &amp; Unhook Check:</strong> Double-check tire pressures, wheel chocks removed, mirrors clear, and total combined length. At the campground, <strong>always unhook in the designated staging lane before attempting to back up</strong>.</li></ol><blockquote><strong>Critical Flat-Towing Rule:</strong> Never back up a motorhome while a toad is flat-towed behind it. Reversing forces the towed vehicle's front caster angle to jackknife instantly, which can bend tow bar arms, tear off the baseplate, and damage both bumpers in less than two feet of travel.</blockquote>",
+    "utilityHtml": "<h2>⚡ Weights, Electrical, TPMS &amp; Road-Legal Checks</h2><ul><li><strong>GCWR &amp; Hitch Ratings:</strong> Confirm your combined motorhome weight plus fully loaded toad never exceeds the motorhome's Gross Combined Weight Rating (GCWR), and keep the receiver hitch rated well above the toad's curb weight (plus gear carried inside it).</li><li><strong>12V Toad Battery Maintenance:</strong> Supplemental braking units and onboard electronics draw continuous power during travel days. Install a fused 12V charge line from the motorhome's 7-way plug (or chassis disconnect) so the toad starts reliably at camp.</li><li><strong>Toad Tire Pressure Monitoring (TPMS):</strong> A flat tire on a towed vehicle is often invisible from the motorhome cab until the rim is ruined. Extend your RV TPMS sensors to all four toad tires and monitor temps alongside the coach.</li><li><strong>Steering &amp; Ignition Position:</strong> Many modern push-button vehicles do not lock the steering wheel, while older keyed ignitions require turning to ACC/unlocked without draining the battery—always verify the exact tow procedure for your model year.</li></ul>",
+    "qa": [
+      {
+        "q": "Can you back up a motorhome while pulling a toad vehicle?",
+        "a": "No—never back up with a flat-towed vehicle attached. Because a towed vehicle's front wheels naturally caster when pulled forward, reversing forces them to turn sharply sideways and jackknife immediately, bending the tow bar, baseplate brackets, and bumper panels."
+      },
+      {
+        "q": "Do I legally need a supplemental braking system for my toad?",
+        "a": "In almost every U.S. state and Canadian province, yes. Most jurisdictions require auxiliary braking on any towed vehicle over 3,000 to 4,000 lbs gross weight (including most SUVs and pickups), plus a functioning breakaway switch that locks the toad brakes if it ever separates from the motorhome."
+      },
+      {
+        "q": "How level does an RV tow bar need to be?",
+        "a": "Keep the tow bar within 3 inches of dead level between the motorhome receiver and the toad's baseplate mounting tabs. A high-rise or drop receiver adapter solves steep angles, reduces hopping and braking push, and keeps the tow bar arms within their safe locking geometry."
+      },
+      {
+        "q": "How do I keep my toad's battery from dying while flat-towing?",
+        "a": "Install a fused 12V auxiliary charge line from the motorhome's 7-way harness to the toad's positive battery terminal, and shut off all interior dome lights, headlights, and infotainment screens. For vehicles that require the ignition in ACC while towing, pulling the specified fuse (per the owner's manual) or adding a battery disconnect prevents parasitic drain."
+      }
+    ],
+    "recommendedGearKeys": [
+      "blue-ox-tow-bar",
+      "rvibrake3-auxiliary-brake",
+      "wireless-tow-lights",
+      "rv-tpms-system"
+    ],
+    "gearNote": "Essential non-binding tow bar, portable supplemental braking, wireless tow lighting, and real-time tire monitoring for safe four-down flat-towing.",
+    "updatePrompt": "Have a vehicle-specific flat-towing tip, transfer-case quirk, or drop-hitch measurement to share?",
+    "publishedDate": "2026-12-17"
+  },
+  {
     "id": "rv-winterization-technical-guide",
     "slug": "rv-winterization-technical-guide",
     "eyebrow": "Technical RV Maintenance Guide • Cold-Weather Storage",
@@ -9,6 +54,8 @@
     "region": "North America / Cold-Weather Regions",
     "state": "US",
     "image": "/images/rv_winterization_guide.jpg",
+    "rfguide": "/images/rv_winterizing_checklist.jpeg",
+    "ptlink": "https://pin.it/1W5kcJBcS",
     "summary": "Step-by-step RV winterization technical manual covering water heater bypass, 30-PSI regulated air blow-out, non-toxic RV antifreeze pumping, and P-trap protection.",
     "description": "Step-by-step RV winterization technical manual covering water heater bypass, 30-PSI regulated air blow-out, non-toxic RV antifreeze pumping, and P-trap protection.",
     "featuredCampgroundIds": [],
