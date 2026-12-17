@@ -199,21 +199,34 @@ permalink: "c/{{ camp.id }}.html"
       word-break: break-word;
     }
 
+    /* Thin Gray Bordered Figures & Captions for All Page Images */
+    .camp-figure {
+      margin: 1.15rem 0 1.25rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #f8fafc;
+    }
+    .camp-figure-narrow {
+      max-width: 440px;
+      margin-left: auto;
+      margin-right: auto;
+    }
     .camp-hero-wrapper {
       position: relative;
-      margin: 1rem 0 1.25rem;
+      margin: 0;
     }
-    .camp-hero-img, .camp-map-img {
+    .camp-hero-img,
+    .camp-map-img,
+    .rfguide-img {
       width: 100%;
+      display: block;
+      margin: 0;
+      border: none;
+    }
+    .camp-hero-img {
       max-height: 460px;
       object-fit: cover;
-      border-radius: 8px;
-      margin: 1rem 0 1.25rem;
-      border: 1px solid #e2e8f0;
-      display: block;
-    }
-    .camp-hero-wrapper .camp-hero-img {
-      margin: 0;
     }
     .camp-hero-badge {
       position: absolute;
@@ -228,6 +241,37 @@ permalink: "c/{{ camp.id }}.html"
       max-height: none;
       object-fit: contain;
       background: #f8fafc;
+    }
+    .rfguide-img {
+      height: auto;
+    }
+    .camp-figcaption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.4rem 0.75rem;
+      padding: 0.45rem 0.75rem;
+      border-top: 1px solid #cbd5e1;
+      background: #f8fafc;
+      font-size: 0.78rem;
+      color: #475569;
+      line-height: 1.35;
+    }
+    .camp-figcaption-center {
+      justify-content: center;
+      text-align: center;
+    }
+    .rfguide-pt-link {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: #0b2545;
+      text-decoration: none;
+      white-space: nowrap;
+      margin-left: auto;
+    }
+    .rfguide-pt-link:hover {
+      text-decoration: underline;
     }
 
     /* Recommended Gear Callout Box matching original design */
@@ -266,91 +310,65 @@ permalink: "c/{{ camp.id }}.html"
       margin: 0;
     }
 
-    /* RigFitRV Branded Infographic Card (rfguide + optional ptlink) */
-    .rfguide-box {
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-left: 4px solid #0b2545;
-      border-radius: 6px;
-      padding: 1rem 1.15rem;
-      margin: 1.25rem 0;
-      text-align: center;
+    /* Technical Pillar Callout Box (2x2 Grid for 4 Randomly Selected Technical Guides) */
+    .pillar-callout-box {
+      background-color: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 1.35rem;
+      margin: 1.5rem 0;
     }
-    .rfguide-box-header {
-      font-weight: 700;
-      font-size: 0.94rem;
-      color: #0b2545;
-      margin: 0 0 0.75rem;
-      text-align: left;
+    .pillar-callout-box h3 {
+      margin: 0 0 0.35rem;
+      color: #1e293b;
+      font-size: 1.12rem;
     }
-    .rfguide-img {
-      width: 100%;
-      max-width: 440px;
-      height: auto;
-      border-radius: 6px;
-      border: 1px solid #e2e8f0;
-      display: block;
-      margin: 0 auto;
+    .pillar-callout-box > p {
+      color: #475569;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      margin: 0 0 1rem;
     }
-    .rfguide-actions {
-      margin-top: 0.85rem;
+    .pillar-links-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.85rem;
     }
-    .btn-pinterest-sm {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.4rem;
-      background: #0b2545;
-      color: #ffffff !important;
-      font-weight: 600;
-      font-size: 0.84rem;
-      padding: 0.5rem 1.05rem;
-      border-radius: 6px;
+    .pillar-link-card {
       text-decoration: none;
-      white-space: nowrap;
-      transition: background 0.15s ease;
-    }
-    .btn-pinterest-sm:hover {
-      background: #163a66;
-    }
-
-    /* Compact Utilities & Systems Check with left color strip */
-    .systems-check-box {
-      background: #f8fafc;
+      background: #ffffff;
       border: 1px solid #e2e8f0;
-      border-left: 4px solid #0ea5e9;
       border-radius: 6px;
-      padding: 0.9rem 1.15rem;
-      margin: 1.25rem 0;
-    }
-    .systems-check-box h3 {
-      margin: 0 0 0.2rem;
-      font-size: 0.95rem;
-      color: #0f172a;
-    }
-    .systems-check-box p {
-      margin: 0 0 0.65rem;
-      font-size: 0.82rem;
-      color: #64748b;
-    }
-    .systems-pills {
+      padding: 0.9rem 1rem;
       display: flex;
-      flex-wrap: wrap;
-      gap: 0.55rem;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
     }
-    .sys-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
+    .pillar-link-card:hover {
+      border-color: #2563eb;
+      box-shadow: 0 2px 6px rgba(37, 99, 235, 0.08);
+    }
+    .pillar-link-kicker {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      display: block;
+      color: #2563eb;
+    }
+    .pillar-link-card h4 {
+      margin: 0.3rem 0 0.35rem;
+      color: #0f172a;
+      font-size: 0.96rem;
+      line-height: 1.32;
+    }
+    .pillar-link-card p {
+      margin: 0;
       font-size: 0.8rem;
-      font-weight: 600;
-      padding: 0.35rem 0.75rem;
-      border-radius: 6px;
-      text-decoration: none;
+      color: #64748b;
+      line-height: 1.4;
     }
-    .sys-pill-blue { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
-    .sys-pill-amber { background: #fffbeb; color: #b45309; border: 1px solid #fde68a; }
-    .sys-pill-teal { background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; }
 
     /* Short horizontal Community Intelligence box with right-aligned button */
     .community-box {
@@ -599,6 +617,9 @@ permalink: "c/{{ camp.id }}.html"
         margin-bottom: 0;
       }
 
+      .camp-figure-narrow {
+        max-width: 100%;
+      }
       .camp-hero-img {
         max-height: 240px;
       }
@@ -607,29 +628,24 @@ permalink: "c/{{ camp.id }}.html"
         top: 10px;
         right: 10px;
       }
+      .camp-figcaption {
+        font-size: 0.74rem;
+        padding: 0.4rem 0.65rem;
+      }
 
       .gear-callout,
-      .rfguide-box,
-      .systems-check-box,
+      .pillar-callout-box,
       .community-box,
       .featured-hubs-box,
       .owner-claim-box {
         padding: 0.85rem 0.95rem;
       }
-
-      .rfguide-img {
-        max-width: 100%;
+      .pillar-link-card {
+        padding: 0.9rem;
       }
-      .btn-pinterest-sm {
-        display: flex;
-        width: 100%;
-        box-sizing: border-box;
-        padding: 0.6rem 0.95rem;
-      }
-
-      .sys-pill {
-        flex: 1 1 auto;
-        justify-content: center;
+      .pillar-links-grid {
+        grid-template-columns: 1fr;
+        gap: 0.85rem;
       }
 
       .community-box,
@@ -750,42 +766,64 @@ permalink: "c/{{ camp.id }}.html"
       {% set rfGuideUrl = (camp.rfguide or "") | trim %}
       {% if rfGuideUrl and (rfGuideUrl.startsWith("http://") or rfGuideUrl.startsWith("https://") or rfGuideUrl.startsWith("/")) %}
       {% set ptPinUrl = (camp.ptlink or "") | trim %}
-      <div class="rfguide-box">
-        <div class="rfguide-box-header">📋 {{ camp.name }} Rig-Fit Quick Guide</div>
+      <figure class="camp-figure camp-figure-narrow">
         <img
           class="rfguide-img"
           src="{{ rfGuideUrl }}"
-          alt="{{ camp.name }} RV Rig-Fit Quick Guide Infographic"
+          alt="{{ camp.name }} RV Rig-Fit Quick Guide infographic for {{ camp.city }}, {{ camp.state }}"
           loading="lazy"
-          onerror="this.closest('.rfguide-box').style.display='none'"
+          onerror="this.closest('figure').style.display='none'"
         >
-        {% if ptPinUrl and (ptPinUrl.startsWith("http://") or ptPinUrl.startsWith("https://")) %}
-        <div class="rfguide-actions">
-          <a href="{{ ptPinUrl }}" target="_blank" rel="noopener noreferrer" class="btn-pinterest-sm">📌 Save on Pinterest</a>
-        </div>
-        {% endif %}
-      </div>
+        <figcaption class="camp-figcaption{% if not (ptPinUrl and (ptPinUrl.startsWith('http://') or ptPinUrl.startsWith('https://'))) %} camp-figcaption-center{% endif %}">
+          <span>{{ camp.name }} &mdash; Rig-Fit Quick Guide</span>
+          {% if ptPinUrl and (ptPinUrl.startsWith("http://") or ptPinUrl.startsWith("https://")) %}
+          <a href="{{ ptPinUrl }}" target="_blank" rel="noopener noreferrer" class="rfguide-pt-link">📌 Save on Pinterest</a>
+          {% endif %}
+        </figcaption>
+      </figure>
       {% endif %}
 
-      <div class="systems-check-box">
-        <h3>🛠️ Verified Rig-Fit Utilities &amp; Systems Check</h3>
-        <p>Before pulling onto regional highways or into tight back-in loops, verify your RV systems against local site infrastructure:</p>
-        <div class="systems-pills">
-          <a href="/g/rv-towing-routing-logistics/" class="sys-pill sys-pill-blue">✅ Towing &amp; Routing</a>
-          <a href="/g/rv-electrical-power-management/" class="sys-pill sys-pill-amber">⚡ Power &amp; Surge</a>
-          <a href="/g/rv-water-plumbing-management/" class="sys-pill sys-pill-teal">💧 Sewer &amp; Water</a>
+      {% set techGuides = [] %}
+      {% for g in guides %}
+        {% if not g.featuredCampgroundIds or g.featuredCampgroundIds.length == 0 %}
+          {% set techGuides = (techGuides.push(g), techGuides) %}
+        {% endif %}
+      {% endfor %}
+
+      {% if techGuides.length > 0 %}
+      {% set shuffledTechGuides = techGuides | shuffle %}
+      <div class="pillar-callout-box">
+        <h3>🛠️ Essential RV Systems &amp; Routing Guides</h3>
+        <p>Before pulling onto regional highways or into tight back-in loops, verify your rig's dimensions, power setup, water protection, and off-grid connectivity against real-world campground limits:</p>
+        <div class="pillar-links-grid">
+          {% set accentColors = ["#2563eb", "#d97706", "#059669", "#7c3aed"] %}
+          {% for tech in shuffledTechGuides %}
+            {% if loop.index0 < 4 %}
+            <a href="/g/{{ tech.slug }}/" class="pillar-link-card">
+              <div>
+                <span class="pillar-link-kicker" style="color: {{ accentColors[loop.index0] }};">Technical Pillar Guide</span>
+                <h4>{{ tech.title }} &rarr;</h4>
+              </div>
+              <p>{{ tech.summary }}</p>
+            </a>
+            {% endif %}
+          {% endfor %}
         </div>
       </div>
+      {% endif %}
 
       <hr>
       <h2>🏕️ Campground Overview &amp; Atmosphere</h2>
       {% if camp.image %}
-      <div class="camp-hero-wrapper">
-        <img class="camp-hero-img" src="{{ camp.image }}" alt="{{ camp.name }} campground view in {{ camp.city }}, {{ camp.state }}" onerror="this.parentElement.style.display='none'">
-        {% if camp.ownerVerified %}
-        <img class="camp-hero-badge" src="/images/owner-verified-badge.svg" alt="Owner Verified Campground">
-        {% endif %}
-      </div>
+      <figure class="camp-figure">
+        <div class="camp-hero-wrapper">
+          <img class="camp-hero-img" src="{{ camp.image }}" alt="{{ camp.name }} RV campground view in {{ camp.city }}, {{ camp.state }}" onerror="this.closest('figure').style.display='none'">
+          {% if camp.ownerVerified %}
+          <img class="camp-hero-badge" src="/images/owner-verified-badge.svg" alt="{{ camp.name }} Owner Verified Campground Badge">
+          {% endif %}
+        </div>
+        <figcaption class="camp-figcaption">{{ camp.name }} in {{ camp.city }}, {{ camp.state }}</figcaption>
+      </figure>
       {% endif %}
       <p>{{ camp.content.overview }}</p>
 
@@ -809,13 +847,19 @@ permalink: "c/{{ camp.id }}.html"
       {% if camp.content.loopsAB %}<p><strong>Wooded &amp; Small-Rig Loops:</strong> {{ camp.content.loopsAB }}</p>{% endif %}
 
       {% if camp.mapImage %}
-  <hr>
-  <h2>🗺️ Official Campground Layout Map</h2>
-  <img class="camp-map-img" src="{{ camp.mapImage }}" alt="{{ camp.name }} Official Campground Layout Map" onerror="this.style.display='none'">
-  {% if camp.mapImage2 %}
-    <img class="camp-map-img" src="{{ camp.mapImage2 }}" alt="{{ camp.name }} Official Campground Layout Map Page 2" style="margin-top: 1rem;" onerror="this.style.display='none'">
-  {% endif %}
-{% endif %}
+      <hr>
+      <h2>🗺️ Official Campground Layout Map</h2>
+      <figure class="camp-figure">
+        <img class="camp-map-img" src="{{ camp.mapImage }}" alt="{{ camp.name }} official campground layout map in {{ camp.city }}, {{ camp.state }}" loading="lazy" onerror="this.closest('figure').style.display='none'">
+        <figcaption class="camp-figcaption">{{ camp.name }} Official Campground Map{% if camp.mapImage2 %} (Page 1){% endif %}</figcaption>
+      </figure>
+      {% if camp.mapImage2 %}
+      <figure class="camp-figure">
+        <img class="camp-map-img" src="{{ camp.mapImage2 }}" alt="{{ camp.name }} official campground layout map page 2 in {{ camp.city }}, {{ camp.state }}" loading="lazy" onerror="this.closest('figure').style.display='none'">
+        <figcaption class="camp-figcaption">{{ camp.name }} Official Campground Map (Page 2)</figcaption>
+      </figure>
+      {% endif %}
+      {% endif %}
 
       <hr>
       <h2>🚗 Toad Unhook Strategy</h2>
@@ -888,7 +932,7 @@ permalink: "c/{{ camp.id }}.html"
         {% for other in closestCamps %}
         <div class="nearby-card">
           <span class="nearby-dist-badge">{{ other.distanceMiles }} mi away</span>
-          <img src="{{ other.image or '/images/' + other.id + '.jpg' }}" alt="{{ other.name }}" onerror="this.style.display='none'">
+          <img src="{{ other.image or '/images/' + other.id + '.jpg' }}" alt="{{ other.name }} RV campground in {{ other.city }}, {{ other.state }}" onerror="this.style.display='none'">
           <div class="nearby-card-body">
             <h3>{{ other.name }}</h3>
             <div class="nearby-card-meta">{{ other.city }}, {{ other.state }}</div>
