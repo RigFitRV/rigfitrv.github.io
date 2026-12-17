@@ -266,6 +266,54 @@ permalink: "c/{{ camp.id }}.html"
       margin: 0;
     }
 
+    /* RigFitRV Branded Infographic Card (rfguide + optional ptlink) */
+    .rfguide-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 4px solid #0b2545;
+      border-radius: 6px;
+      padding: 1rem 1.15rem;
+      margin: 1.25rem 0;
+      text-align: center;
+    }
+    .rfguide-box-header {
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: #0b2545;
+      margin: 0 0 0.75rem;
+      text-align: left;
+    }
+    .rfguide-img {
+      width: 100%;
+      max-width: 440px;
+      height: auto;
+      border-radius: 6px;
+      border: 1px solid #e2e8f0;
+      display: block;
+      margin: 0 auto;
+    }
+    .rfguide-actions {
+      margin-top: 0.85rem;
+    }
+    .btn-pinterest-sm {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      background: #0b2545;
+      color: #ffffff !important;
+      font-weight: 600;
+      font-size: 0.84rem;
+      padding: 0.5rem 1.05rem;
+      border-radius: 6px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.15s ease;
+    }
+    .btn-pinterest-sm:hover {
+      background: #163a66;
+    }
+
     /* Compact Utilities & Systems Check with left color strip */
     .systems-check-box {
       background: #f8fafc;
@@ -561,11 +609,22 @@ permalink: "c/{{ camp.id }}.html"
       }
 
       .gear-callout,
+      .rfguide-box,
       .systems-check-box,
       .community-box,
       .featured-hubs-box,
       .owner-claim-box {
         padding: 0.85rem 0.95rem;
+      }
+
+      .rfguide-img {
+        max-width: 100%;
+      }
+      .btn-pinterest-sm {
+        display: flex;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 0.6rem 0.95rem;
       }
 
       .sys-pill {
@@ -686,6 +745,26 @@ permalink: "c/{{ camp.id }}.html"
           </div>
           <p class="gear-disclosure">Note: As an Amazon Associate, we earn from qualifying purchases at no extra cost to you.</p>
         </div>
+      {% endif %}
+
+      {% set rfGuideUrl = (camp.rfguide or "") | trim %}
+      {% if rfGuideUrl and (rfGuideUrl.startsWith("http://") or rfGuideUrl.startsWith("https://") or rfGuideUrl.startsWith("/")) %}
+      {% set ptPinUrl = (camp.ptlink or "") | trim %}
+      <div class="rfguide-box">
+        <div class="rfguide-box-header">📋 {{ camp.name }} Rig-Fit Quick Guide</div>
+        <img
+          class="rfguide-img"
+          src="{{ rfGuideUrl }}"
+          alt="{{ camp.name }} RV Rig-Fit Quick Guide Infographic"
+          loading="lazy"
+          onerror="this.closest('.rfguide-box').style.display='none'"
+        >
+        {% if ptPinUrl and (ptPinUrl.startsWith("http://") or ptPinUrl.startsWith("https://")) %}
+        <div class="rfguide-actions">
+          <a href="{{ ptPinUrl }}" target="_blank" rel="noopener noreferrer" class="btn-pinterest-sm">📌 Save on Pinterest</a>
+        </div>
+        {% endif %}
+      </div>
       {% endif %}
 
       <div class="systems-check-box">
