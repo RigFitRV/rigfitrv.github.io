@@ -571,12 +571,12 @@
       "loopsAB": "Perimeter back-in sites under mature woodland canopy offer direct access and views of Panther Lake."
     }
   },
-  {
+    {
     "id": "paradise-valley-homestead",
     "name": "Paradise Valley Homestead",
     "ownertype": "Private Campground",
     "addedDate": "2026-10-22",
-    "updatedDate": null,
+    "updatedDate": "2026-12-18",
     "ownerVerified": false,
     "ownerTip": null,
     "state": "NJ",
@@ -592,7 +592,7 @@
     "gps": "41.0803° N, 74.4747° W",
     "phone": "(973) 697-3800",
     "website": "https://www.hipcamp.com/en-US/land/new-jersey-paradise-valley-homestead-lz9h9kpj",
-    "summary": "Independent 33-acre woodland property surrounded by protected state land in Northwest NJ, offering quiet field sites for camper vans and rigs under 30 ft, hiking trails, and a natural waterfall.",
+    "summary": "Primitive, off-grid 33-acre Hipcamp property in Oak Ridge, NJ with no hookups and level field sites for camper vans and RVs strictly under 30 ft (Sites 1-4), plus hiking trails and a waterfall.",
     "scorecard": {
       "maxRigLength": "Strictly 30 ft Max (Sites 1-4 Field Sites)",
       "toadFriendliness": "Moderate (mowed field entrance area provides pull-in space)",
@@ -602,25 +602,13 @@
     },
     "approach": {
       "title": "Approach & Routing Guidance: NJ Route 23 to Dirt Access Road",
-      "text": "Accessed off NJ Route 23 in Oak Ridge. Route 23 is a paved state highway, but the final 2 miles transition onto a dirt forest road. Maintain steady 10-15 mph speeds and watch for minor gravel rutting.",
-      "recommendedGear": {
-        "gearKey": "garmin-rv-890",
-        "reason": "Keeps you on major state highways until the exact dirt turn-off point in Passaic/Sussex County."
-      }
+      "text": "Accessed off NJ Route 23 in Oak Ridge. Route 23 is a paved state highway, but the final 2 miles transition onto a dirt forest road. Maintain steady 10-15 mph speeds and watch for minor gravel rutting."
     },
     "toadStrategy": {
-      "text": "Small camper vans and trailers under 30 ft can pull straight into Sites 1-4 in the lower mowed field; unhook towed vehicles at the field entrance if maneuvering into shaded tree spots.",
-      "recommendedGear": {
-        "gearKey": "rv-dash-cam-backup-camera",
-        "reason": "Provides extra visibility when maneuvering camper vans or small rigs down narrow gravel access stretches."
-      }
+      "text": "Small camper vans and trailers under 30 ft can pull straight into Sites 1-4 in the lower mowed field; unhook towed vehicles at the field entrance if maneuvering into shaded tree spots."
     },
     "content": {
-      "overview": "Paradise Valley Homestead offers a rustic, off-grid woodland camping experience set on 33 acres surrounded by watershed land, featuring walking trails, a waterfall ravine, and complete solitude.",
-      "recommendedGear": {
-        "gearKey": "tri-lynx-blocks",
-        "reason": "Essential for establishing level stability on mowed grass and natural earth field pads."
-      },
+      "overview": "Paradise Valley Homestead offers a rustic, off-grid dry-camping experience (no hookups) set on 33 acres surrounded by watershed land in Oak Ridge, NJ, featuring walking trails, a waterfall ravine, and complete solitude. Because this is private woodland acreage rather than a resort park, there is no formal numbered loop map.",
       "loopC": "Sites 1 through 4 are located in the mowed, fairly level front fields, designed specifically for small travel trailers, camper vans, and small Class C motorhomes under 30 ft.",
       "loopsAB": "Sites 5 through 10 are situated deeper into the woods and mountain slope, reserved exclusively for tent camping and 4WD high-clearance vehicles."
     }
