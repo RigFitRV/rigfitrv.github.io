@@ -17,8 +17,23 @@
   "CT": { "name": "Connecticut", "intro": "Plan your Connecticut RV getaway with ground-truth guides spanning Long Island Sound coastal resorts to quiet Berkshire foothill campgrounds. Learn essential routing around historic low-arch stone bridges, narrow town green turnarounds, and maximum pad capacities across the Constitution State." },
   "MA": { "name": "Massachusetts", "intro": "Plan your Massachusetts RV adventure from Cape Cod Bay and South Plymouth pine forests to the Berkshires with verified bridge approach routes, sandy pad firmness notes, and big-rig site dimensions." },
   "MD": { "name": "Maryland", "intro": "Explore ground-truth RV campground guides across Maryland's Chesapeake Bay peninsula, Atlantic coast resorts, and Catoctin Mountain state parks. Verify bridge clearances, sandy pad firmness, and big-rig approach routes before you hitch up." },
-  "NJ": { "name": "New Jersey", "intro": "Navigate New Jersey's Pine Barrens, Delaware Bayshore, and Cape May coastal campgrounds with verified rig length limits, tree canopy clearance notes, and highway approach guidance." },
-  "NY": { "name": "New York", "intro": "Plan your New York RV trip across the Catskills, Hudson Valley, Adirondacks, and Finger Lakes with verified parkway height warnings, steep grade notes, and pull-through pad dimensions.", "rfguide": "/images/big_rig_camping_in_ny.jpeg", "ptlink": "https://pin.it/5I6G0GOcP" },
+  "NJ": {
+    "name": "New Jersey",
+    "seoTitle": "Big-Rig Friendly Campgrounds NJ: Maps & GSP Rules | RigFitRV",
+    "h1": "Big-Rig Friendly Campgrounds in New Jersey",
+    "metaDescription": "Browse verified big-rig friendly campgrounds in NJ with custom campground maps, Garden State Parkway routing, tree canopy clearances, and max site lengths.",
+    "intro": "Find big-rig friendly campgrounds in NJ across the Pine Barrens, Delaware Bayshore, and Cape May coast with verified campground maps, rig length limits, tree canopy clearance notes, and Garden State Parkway approach guidance."
+  },
+  "NY": {
+    "name": "New York",
+    "seoTitle": "Big Rig Camping in NY: Campground Maps & Clearance Guides | RigFitRV",
+    "h1": "Big Rig Camping in New York",
+    "metaDescription": "Plan big rig camping in NY with verified campground maps, site lengths, parkway height warnings, and approach routes across the Catskills, Adirondacks, and Finger Lakes.",
+    "intro": "Plan big rig camping in NY across the Catskills, Hudson Valley, Adirondacks, and Finger Lakes with verified campground maps, parkway height warnings, steep grade notes, and pull-through pad dimensions.",
+    "rfguide": "/images/big_rig_camping_in_ny.jpeg",
+    "rfguideAlt": "Big Rig Camping in NY Infographic - RigFitRV",
+    "ptlink": "https://pin.it/5I6G0GOcP"
+  },
   "PA": { "name": "Pennsylvania", "intro": "Discover big-rig verified campgrounds across Lancaster Amish Country, the Pocono Mountains, Delaware Water Gap, and Central Pennsylvania with detailed mountain grade and turn-radius logistics." },
   "VA": { "name": "Virginia", "intro": "Plan your Virginia RV journey across the Shenandoah Valley, Skyline Drive, Blue Ridge Parkway, and Chesapeake Bay coast with verified tunnel height clearances, steep mountain grade warnings, and big-rig site dimensions." }
 } %}
@@ -30,20 +45,23 @@
     {% set stateGuides = (stateGuides.push(g), stateGuides) %}
   {% endif %}
 {% endfor %}
+{% set pageTitle = currentState.seoTitle or (currentState.name + " RV Campground & Rig-Fit Guides - RigFitRV") %}
+{% set pageH1 = currentState.h1 or (currentState.name + " RV Campground Guides") %}
+{% set pageMetaDesc = currentState.metaDescription or ("Showing " + stateCamps.length + " verified big-rig RV campground guides" + (" and " + stateGuides.length + " regional route guides" if stateGuides.length > 0 else "") + " in " + currentState.name + ". Check clearances, max rig lengths, and approach routes.") %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ currentState.name }} RV Campground &amp; Rig-Fit Guides - RigFitRV</title>
-  <meta name="description" content="Showing {{ stateCamps.length }} verified big-rig RV campground guides{% if stateGuides.length > 0 %} and {{ stateGuides.length }} regional route guides{% endif %} in {{ currentState.name }}. Check clearances, max rig lengths, and approach routes.">
+  <title>{{ pageTitle }}</title>
+  <meta name="description" content="{{ pageMetaDesc }}">
   <link rel="canonical" href="https://rigfitrv.com/states/{{ stateCode | lower }}/">
   <link rel="stylesheet" href="/style.css">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="RigFitRV">
-  <meta property="og:title" content="{{ currentState.name }} RV Campground & Rig-Fit Guides - RigFitRV">
-  <meta property="og:description" content="Showing {{ stateCamps.length }} verified big-rig RV campground guides in {{ currentState.name }}. Check clearances, max rig lengths, and approach routes.">
+  <meta property="og:title" content="{{ pageTitle }}">
+  <meta property="og:description" content="{{ pageMetaDesc }}">
   <meta property="og:url" content="https://rigfitrv.com/states/{{ stateCode | lower }}/">
 
   <!-- Auto-Generated Structured Data Graph (CollectionPage + ItemList + BreadcrumbList) -->
@@ -55,7 +73,7 @@
         "@type": "CollectionPage",
         "@id": "https://rigfitrv.com/states/{{ stateCode | lower }}/#webpage",
         "url": "https://rigfitrv.com/states/{{ stateCode | lower }}/",
-        "name": {{ (currentState.name + " RV Campground & Rig-Fit Guides - RigFitRV") | dump | safe }},
+        "name": {{ pageTitle | dump | safe }},
         "description": {{ currentState.intro | dump | safe }},
         "isPartOf": {
           "@id": "https://rigfitrv.com/#website"
@@ -636,7 +654,7 @@
     </nav>
 
     <div class="state-header">
-      <h1>{{ currentState.name }} RV Campground Guides</h1>
+      <h1>{{ pageH1 }}</h1>
       <p class="state-subtitle">Showing {{ stateCamps.length }} verified big-rig guides{% if stateGuides.length > 0 %} &amp; {{ stateGuides.length }} regional route guide{% if stateGuides.length > 1 %}s{% endif %}{% endif %} in {{ currentState.name }}</p>
     </div>
 
@@ -663,7 +681,7 @@
         <a href="{{ currentState.rfguideUrl or currentState.rfguide }}" {% if not currentState.rfguideUrl %}target="_blank" rel="noopener"{% endif %} class="rfguide-grid-media">
           <img class="rfguide-grid-thumb"
                src="{{ currentState.rfguide }}"
-               alt="{{ currentState.name }} Big-Rig RV Camping Guide Infographic - RigFitRV">
+               alt="{{ currentState.rfguideAlt or (currentState.name + ' Big-Rig RV Camping Guide Infographic - RigFitRV') }}">
         </a>
         <div class="rfguide-grid-footer">
           <span class="rfguide-grid-caption">{{ currentState.name }} Rig-Fit Guide</span>
