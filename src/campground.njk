@@ -3,18 +3,25 @@ pagination:
   data: campgrounds
   size: 1
   alias: camp
-permalink: "c/{{ camp.id }}.html"
+permalink: "c/{{ camp.id }}/index.html"
 ---
+{% set campTitle = (camp.name + " Campground Map & Big-Rig Guide (" + camp.city + ", " + camp.state + ") - RigFitRV") if camp.mapImage else (camp.name + " RV Guide: Rig Clearance, Loop Fit & Approach (" + camp.city + ", " + camp.state + ") - RigFitRV") %}
+{% set campMetaDesc = ("View the " + camp.name + " campground map, max RV rig length, tree clearances, and approach routes in " + camp.city + ", " + camp.state + ".") if camp.mapImage else camp.summary %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ camp.name }} RV Guide: Rig Clearance, Loop Fit &amp; Toad Maneuverability - RigFitRV</title>
-  <meta name="description" content="{{ camp.summary }}">
+  <title>{{ campTitle }}</title>
+  <meta name="description" content="{{ campMetaDesc }}">
   <link rel="canonical" href="https://rigfitrv.com/c/{{ camp.id }}/">
   <link rel="stylesheet" href="/style.css">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RigFitRV">
+  <meta property="og:title" content="{{ campTitle }}">
+  <meta property="og:description" content="{{ campMetaDesc }}">
+  <meta property="og:url" content="https://rigfitrv.com/c/{{ camp.id }}/">
 
   <!-- Auto-Generated Structured Data Graph (WebPage + Campground + BreadcrumbList) -->
   <script type="application/ld+json">
@@ -25,8 +32,8 @@ permalink: "c/{{ camp.id }}.html"
         "@type": "WebPage",
         "@id": "https://rigfitrv.com/c/{{ camp.id }}/#webpage",
         "url": "https://rigfitrv.com/c/{{ camp.id }}/",
-        "name": {{ (camp.name + " RV Guide: Rig Clearance, Loop Fit & Toad Maneuverability - RigFitRV") | dump | safe }},
-        "description": {{ camp.summary | dump | safe }},
+        "name": {{ campTitle | dump | safe }},
+        "description": {{ campMetaDesc | dump | safe }},
         "isPartOf": {
           "@id": "https://rigfitrv.com/#website"
         },
