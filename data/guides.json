@@ -1,5 +1,46 @@
 [
   {
+  "id": "garden-state-parkway-rv-rules-guide",
+  "slug": "garden-state-parkway-rv-rules",
+  "eyebrow": "Technical RV Routing Guide • New Jersey",
+  "title": "Garden State Parkway RV Rules &amp; Interchange 105 Guide",
+  "subtitle": "Weight Cutoffs, Non-Commercial Motorhome Rules, Towing Laws &amp; E-ZPass Tolls",
+  "lead": "Know where heavy trucks stop at Interchange 105, how older NJ Parkway signs differ from current rules, and when to bypass onto the New Jersey Turnpike (I-95).",
+  "region": "New Jersey",
+  "state": "NJ",
+  "lat": 40.2149,
+  "lng": -74.0844,
+  "image": "/images/garden-state-parkway-rv-rules-guide.jpeg",
+  "rfguide": "/images/garden-state-parkway-rv-rules-rfguide.jpeg",
+  "ptlink": "https://pin.it/G6yuW0ZxW",
+  "summary": "Verified New Jersey Turnpike Authority rules for driving RVs, motorhomes, travel trailers, and flat-towed vehicles on the Garden State Parkway, including the Interchange 105 cutoff, N.J.A.C. 19:9-1.9 towing requirements, and toll peak hours.",
+  "featuredCampgroundIds": [],
+  "introHtml": "<h2>🛣️ The Interchange 105 Cutoff Explained</h2><p>The Garden State Parkway (GSP) is one of the most misunderstood corridors on the East Coast for RV travelers. Under official New Jersey Turnpike Authority (NJTA) regulations, heavy trucks registered at 10,000 lbs or more, with 6 tires, or with 3 or more axles are prohibited north of Interchange 105 (Route 36 South / Tinton Falls). South of Interchange 105, heavier commercial traffic is permitted.</p><p>You may still spot older roadside warning signs referencing 3.5 tons (7,000 lbs). Those legacy signs predate NJTA's current published 10,000-lb commercial truck threshold, so check your RV's registration class before heading north of Exit 105.</p><hr><h2>🚐 Non-Commercial RVs, Motorhomes &amp; Turnpikes</h2><p>Non-commercial passenger vehicles and standard motorhomes are generally permitted on the Parkway, provided they are capable of maintaining at least 35 mph on level grades and are free of overhanging or unsecured loads. Still, bigger Class A motorhomes and tall fifth wheels should treat the northern GSP carefully.</p><h3>When to Use the NJ Turnpike (I-95) Instead</h3><ul><li><strong>North of Interchange 105 in a Big Rig:</strong> If your rig is heavy, dual-rear-wheel, or 3+ axles, or you simply want wider shoulders and straightforward commercial-grade bridge clearances, run the New Jersey Turnpike (I-95) north of Exit 105.</li><li><strong>Towing a Trailer or Toad in High Winds:</strong> NJTA restricts trailers and recreational towed setups during high-wind events or severe winter weather advisories. Monitor NJDOT alerts before merging onto coastal bridges.</li><li><strong>Rear-Overhang &amp; Height Checks:</strong> Under N.J.A.C. 19:9-1.9, loads may not extend more than 4 feet past the rear of the vehicle or trailer, or more than 12 inches laterally / 24 inches vertically on passenger vehicle setups.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Run your dedicated RV GPS set to your exact height, weight, and axle count before leaving South Jersey. Standard car navigation apps routinely push drivers past Interchange 105 into tighter northern lanes and toll approaches.</blockquote>",
+  "utilityHtml": "<h2>💳 Towing Rules, Tolls &amp; Peak-Hour Timing</h2><ul><li><strong>One-Vehicle Towing Limit (N.J.A.C. 19:9-1.9):</strong> Only one vehicle may be towed behind a motorhome or passenger vehicle. Double-towing (such as a fifth wheel plus a boat or utility trailer) is prohibited.</li><li><strong>Mandatory Safety Hardware:</strong> Towed vehicles must use a proper hitch bar paired with safety chains strong enough to hold if disconnected, plus synchronized brakes, brake lights, and turn signals controlled by the driver. (Trailers at 3,000 lbs gross weight or less may operate without brakes only if towed by a vehicle weighing at least 2.5x the trailer's gross weight.)</li><li><strong>E-ZPass Peak Hours &amp; Discounts:</strong> NJTA defines peak hours as 7:00 AM–9:00 AM and 4:30 PM–6:30 PM Monday through Friday, plus all day Saturday and Sunday. Check your axle count on your E-ZPass statement after passing through toll barriers.</li><li><strong>Stay Right &amp; Zero Backing:</strong> Keep right except to pass, and never attempt U-turns or backing on ramps or shoulders.</li></ul>",
+  "qa": [
+    {
+      "q": "Can I drive a Class A motorhome or fifth wheel north of Interchange 105 on the Garden State Parkway?",
+      "a": "NJTA prohibits heavy trucks registered at 10,000 lbs or more, with 6 tires, or with 3 or more axles north of Interchange 105. Non-commercial passenger vehicles and standard motorhomes are generally permitted, though tall Class A rigs and fifth wheels should strongly consider taking the NJ Turnpike (I-95) north of Exit 105 for wider lanes and commercial bridge clearances."
+    },
+    {
+      "q": "Are double-towed trailers or flat-towed vehicles allowed on the Garden State Parkway?",
+      "a": "Flat-towing a single vehicle or pulling one trailer is permitted under N.J.A.C. 19:9-1.9 as long as you use a hitch bar with safety chains and synchronized brake lights, turn signals, and brakes. Towing more than one vehicle (triple/double towing) is prohibited."
+    },
+    {
+      "q": "When are Garden State Parkway E-ZPass peak hours for RVs?",
+      "a": "Peak hours run 7:00 AM to 9:00 AM and 4:30 PM to 6:30 PM Monday through Friday (based on entry time), and all day Saturday and Sunday. Trailer owners with a Class 1 E-ZPass tag may qualify for NJTA's published trailer discount."
+    }
+  ],
+  "recommendedGearKeys": [
+    "garmin-rv-890",
+    "rv-tpms-system",
+    "rvibrake3-auxiliary-brake"
+  ],
+  "gearNote": "Set your RV GPS dimensions before merging onto the Parkway, and verify synchronized braking and tire pressure before long coastal runs.",
+  "updatePrompt": "Spotted updated clearance signage or toll-barrier changes along the Garden State Parkway?",
+  "publishedDate": "2026-12-18"
+},
+  {
     "id": "rv-toad-flat-towing-technical-guide",
     "slug": "rv-toad-flat-towing-technical-guide",
     "eyebrow": "Technical RV Towing Guide • Flat-Towing &amp; Toad Logistics",
