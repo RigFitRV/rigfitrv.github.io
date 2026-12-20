@@ -5,994 +5,1037 @@ pagination:
   alias: camp
 permalink: "c/{{ camp.id }}/index.html"
 ---
-​<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{{ camp.name }} RV Guide: Rig Clearance, Loop Fit &amp; Toad Maneuverability - RigFitRV</title>
-<meta name="description" content="{{ camp.summary }}">
-<link rel="canonical" href="https://rigfitrv.com/c/{{ camp.id }}/">
-<link rel="stylesheet" href="/style.css">
-<link rel="icon" type="image/x-icon" href="/favicon.ico">
-​<!-- Auto-Generated Structured Data Graph (WebPage + Campground + BreadcrumbList) -->
-<script type="application/ld+json">
-{
-"@context": "https://schema.org",
-"@graph": [
-{
-"@type": "WebPage",
-"@id": "https://rigfitrv.com/c/{{ camp.id }}/#webpage",
-"url": "https://rigfitrv.com/c/{{ camp.id }}/",
-"name": {{ (camp.name + " RV Guide: Rig Clearance, Loop Fit & Toad Maneuverability - RigFitRV") | dump | safe }},
-"description": {{ camp.summary | dump | safe }},
-"isPartOf": {
-"@id": "https://rigfitrv.com/#website"
-},
-"about": {
-"@id": "https://rigfitrv.com/c/{{ camp.id }}/#campground"
-},
-"mainEntity": {
-"@id": "https://rigfitrv.com/c/{{ camp.id }}/#campground"
-}{% if camp.addedDate %},
-"datePublished": {{ camp.addedDate | dump | safe }}{% endif %}{% if camp.updatedDate %},
-"dateModified": {{ camp.updatedDate | dump | safe }}{% endif %}
-},
-{
-"@type": "Campground",
-"@id": "https://rigfitrv.com/c/{{ camp.id }}/#campground",
-"name": {{ camp.name | dump | safe }},
-"description": {{ camp.summary | dump | safe }},
-"url": "https://rigfitrv.com/c/{{ camp.id }}/",
-{% if camp.website %}"sameAs": {{ camp.website | dump | safe }},{% endif %}
-{% if camp.phone %}"telephone": {{ camp.phone | dump | safe }},{% endif %}
-{% if camp.image %}"image": "https://rigfitrv.com{{ camp.image }}",{% endif %}
-"address": {
-"@type": "PostalAddress",
-"streetAddress": {{ camp.address | dump | safe }},
-"addressLocality": {{ camp.city | dump | safe }},
-"addressRegion": {{ camp.state | dump | safe }},
-"addressCountry": "US"
-},
-"geo": {
-"@type": "GeoCoordinates",
-"latitude": {{ camp.lat }},
-"longitude": {{ camp.lng }}
-},
-"amenityFeature": [
-{
-"@type": "LocationFeatureSpecification",
-"name": "Maximum Rig Length",
-"value": {{ camp.scorecard.maxRigLength | dump | safe }}
-},
-{
-"@type": "LocationFeatureSpecification",
-"name": "Toad Friendliness",
-"value": {{ camp.scorecard.toadFriendliness | dump | safe }}
-},
-{
-"@type": "LocationFeatureSpecification",
-"name": "Tree Clearance",
-"value": {{ camp.scorecard.treeClearance | dump | safe }}
-}
-]
-},
-{
-"@type": "BreadcrumbList",
-"@id": "https://rigfitrv.com/c/{{ camp.id }}/#breadcrumb",
-"itemListElement": [
-{
-"@type": "ListItem",
-"position": 1,
-"name": "Home",
-"item": "https://rigfitrv.com/"
-},
-{
-"@type": "ListItem",
-"position": 2,
-"name": {{ (camp.state + " Campgrounds") | dump | safe }},
-"item": "https://rigfitrv.com/states/{{ camp.state | lower }}/"
-},
-{
-"@type": "ListItem",
-"position": 3,
-"name": {{ camp.name | dump | safe }},
-"item": "https://rigfitrv.com/c/{{ camp.id }}/"
-}
-]
-}
-]
-}
-</script>
-​<style>
-/* Visible Breadcrumb Navigation */
-.breadcrumb-nav {
-display: flex;
-flex-wrap: wrap;
-align-items: center;
-gap: 0.4rem;
-font-size: 0.82rem;
-color: #64748b;
-margin: 0 0 0.75rem 0;
-}
-.breadcrumb-nav a {
-color: #2563eb;
-text-decoration: none;
-font-weight: 500;
-}
-.breadcrumb-nav a:hover {
-text-decoration: underline;
-}
-.breadcrumb-sep {
-color: #94a3b8;
-}
-.breadcrumb-current {
-color: #334155;
-font-weight: 600;
-}
-​/* Owner Verified Trust Banner */
-.owner-verified-banner {
-background: #f0fdf4;
-border: 1px solid #86efac;
-border-left: 4px solid #16a34a;
-border-radius: 6px;
-padding: 0.9rem 1.15rem;
-margin: 0.85rem 0 1.25rem;
-}
-.owner-verified-header {
-display: flex;
-align-items: center;
-justify-content: space-between;
-flex-wrap: wrap;
-gap: 0.5rem;
-font-weight: 700;
-font-size: 0.94rem;
-color: #15803d;
-}
-.owner-verified-date {
-font-size: 0.8rem;
-font-weight: 600;
-color: #166534;
-background: #dcfce7;
-padding: 0.2rem 0.6rem;
-border-radius: 999px;
-}
-.owner-tip-quote {
-margin: 0.55rem 0 0;
-font-size: 0.88rem;
-color: #1e293b;
-line-height: 1.45;
-}
-​/* Two-tone details table matching original design */
-.campground-info-table {
-width: 100%;
-border-collapse: collapse;
-margin: 1.25rem 0;
-border: 1px solid #e2e8f0;
-border-radius: 8px;
-overflow: hidden;
-}
-.campground-info-table th,
-.campground-info-table td {
-padding: 0.75rem 1rem;
-border-bottom: 1px solid #e2e8f0;
-text-align: left;
-font-size: 0.92rem;
-}
-.campground-info-table tr:last-child th,
-.campground-info-table tr:last-child td {
-border-bottom: none;
-}
-.campground-info-table th {
-width: 34%;
-background-color: #f1f5f9;
-color: #1e293b;
-font-weight: 600;
-}
-.campground-info-table td {
-background-color: #ffffff;
-color: #334155;
-word-break: break-word;
-}
-​/* Thin Gray Bordered Figures & Captions for All Page Images */
-.camp-figure {
-margin: 1.15rem 0 1.25rem;
-border: 1px solid #cbd5e1;
-border-radius: 8px;
-overflow: hidden;
-background: #f8fafc;
-}
-.camp-figure-narrow {
-max-width: 440px;
-margin-left: auto;
-margin-right: auto;
-}
-.camp-hero-wrapper {
-position: relative;
-margin: 0;
-}
-.camp-hero-img,
-.camp-map-img,
-.rfguide-img {
-width: 100%;
-display: block;
-margin: 0;
-border: none;
-}
-.camp-hero-img {
-max-height: 460px;
-object-fit: cover;
-}
-.camp-hero-badge {
-position: absolute;
-top: 14px;
-right: 14px;
-width: 84px;
-height: auto;
-pointer-events: none;
-filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.35));
-}
-.camp-map-img {
-max-height: none;
-object-fit: contain;
-background: #f8fafc;
-}
-.rfguide-img {
-height: auto;
-}
-.camp-figcaption {
-display: flex;
-align-items: center;
-justify-content: space-between;
-flex-wrap: wrap;
-gap: 0.4rem 0.75rem;
-padding: 0.45rem 0.75rem;
-border-top: 1px solid #cbd5e1;
-background: #f8fafc;
-font-size: 0.78rem;
-color: #475569;
-line-height: 1.35;
-}
-.camp-figcaption-center {
-justify-content: center;
-text-align: center;
-}
-.rfguide-pt-link {
-font-size: 0.76rem;
-font-weight: 600;
-color: #0b2545;
-text-decoration: none;
-white-space: nowrap;
-margin-left: auto;
-}
-.rfguide-pt-link:hover {
-text-decoration: underline;
-}
-​/* Responsive Media Grid (Maps, Infographic & Approach Video) */
-.camp-media-grid {
-display: grid;
-gap: 1rem;
-margin: 1.15rem 0 1.25rem;
-align-items: start;
-}
-.camp-media-grid-1 {
-grid-template-columns: 1fr;
-}
-.camp-media-grid-2 {
-grid-template-columns: repeat(2, 1fr);
-}
-.camp-media-grid-3 {
-grid-template-columns: repeat(3, 1fr);
-}
-.camp-media-grid-4 {
-grid-template-columns: repeat(2, 1fr);
-}
-.camp-media-grid .camp-figure {
-margin: 0;
-}
-.camp-video-wrapper {
-position: relative;
-width: 100%;
-aspect-ratio: 16 / 9;
-background: #0f172a;
-}
-.camp-video-wrapper iframe {
-position: absolute;
-inset: 0;
-width: 100%;
-height: 100%;
-border: 0;
-display: block;
-}
-​/* Recommended Gear Callout Box matching original design */
-.gear-callout {
-background: #f8fafc;
-border: 1px solid #e2e8f0;
-border-left: 4px solid #2563eb;
-border-radius: 6px;
-padding: 0.9rem 1.15rem;
-margin: 1.15rem 0;
-}
-.gear-callout-header {
-font-weight: 700;
-font-size: 0.92rem;
-color: #0f172a;
-margin-bottom: 0.35rem;
-}
-.gear-callout-body {
-font-size: 0.86rem;
-color: #334155;
-line-height: 1.45;
-margin-bottom: 0.45rem;
-}
-.gear-callout-body a {
-color: #2563eb;
-font-weight: 700;
-text-decoration: underline;
-}
-.gear-callout-body a:hover {
-color: #1d4ed8;
-}
-.gear-disclosure {
-font-size: 0.74rem;
-font-style: italic;
-color: #64748b;
-margin: 0;
-}
-​/* Technical Pillar Callout Box (2x2 Grid for 4 Randomly Selected Technical Guides) */
-.pillar-callout-box {
-background-color: #f8fafc;
-border: 1px solid #cbd5e1;
-border-radius: 8px;
-padding: 1.35rem;
-margin: 1.5rem 0;
-}
-.pillar-callout-box h3 {
-margin: 0 0 0.35rem;
-color: #1e293b;
-font-size: 1.12rem;
-}
-.pillar-callout-box > p {
-color: #475569;
-font-size: 0.88rem;
-line-height: 1.5;
-margin: 0 0 1rem;
-}
-.pillar-links-grid {
-display: grid;
-grid-template-columns: repeat(2, 1fr);
-gap: 0.85rem;
-}
-.pillar-link-card {
-text-decoration: none;
-background: #ffffff;
-border: 1px solid #e2e8f0;
-border-radius: 6px;
-padding: 0.9rem 1rem;
-display: flex;
-flex-direction: column;
-justify-content: space-between;
-transition: border-color 0.15s ease, box-shadow 0.15s ease;
-}
-.pillar-link-card:hover {
-border-color: #2563eb;
-box-shadow: 0 2px 6px rgba(37, 99, 235, 0.08);
-}
-.pillar-link-kicker {
-font-size: 0.72rem;
-font-weight: 700;
-text-transform: uppercase;
-letter-spacing: 0.03em;
-display: block;
-color: #2563eb;
-}
-.pillar-link-card h4 {
-margin: 0.3rem 0 0.35rem;
-color: #0f172a;
-font-size: 0.96rem;
-line-height: 1.32;
-}
-.pillar-link-card p {
-margin: 0;
-font-size: 0.8rem;
-color: #64748b;
-line-height: 1.4;
-}
-​/* Short horizontal Community Intelligence box with right-aligned button */
-.community-box {
-background: #eff6ff;
-border: 1px solid #bfdbfe;
-border-left: 4px solid #2563eb;
-border-radius: 6px;
-padding: 0.85rem 1.15rem;
-margin: 1.5rem 0 0.85rem;
-display: flex;
-align-items: center;
-justify-content: space-between;
-gap: 1rem;
-}
-.community-box-text h3 {
-margin: 0 0 0.2rem;
-font-size: 0.98rem;
-color: #0f172a;
-}
-.community-box-text p {
-margin: 0;
-font-size: 0.84rem;
-color: #475569;
-}
-.btn-primary-sm {
-display: inline-block;
-background: #2563eb;
-color: #ffffff !important;
-font-weight: 600;
-font-size: 0.84rem;
-padding: 0.5rem 0.95rem;
-border-radius: 6px;
-text-decoration: none;
-white-space: nowrap;
-flex-shrink: 0;
-}
-.btn-primary-sm:hover { background: #1d4ed8; }
-​/* Compact Featured in Regional Hub Guides box with full-width link */
-.featured-hubs-box {
-background: #f0fdfa;
-border: 1px solid #99f6e4;
-border-left: 4px solid #0d9488;
-border-radius: 6px;
-padding: 0.75rem 1.15rem;
-margin-bottom: 0.85rem;
-}
-.featured-hubs-header {
-display: flex;
-align-items: baseline;
-justify-content: space-between;
-flex-wrap: wrap;
-gap: 0.4rem;
-margin-bottom: 0.5rem;
-}
-.featured-hubs-header h3 {
-margin: 0;
-font-size: 0.94rem;
-color: #115e59;
-}
-.featured-hubs-header span {
-font-size: 0.78rem;
-color: #0f766e;
-}
-.featured-hub-link {
-display: flex;
-align-items: center;
-justify-content: space-between;
-width: 100%;
-box-sizing: border-box;
-background: #ffffff;
-border: 1px solid #5eead4;
-border-radius: 5px;
-padding: 0.48rem 0.85rem;
-margin-top: 0.4rem;
-color: #0f766e !important;
-font-weight: 600;
-font-size: 0.85rem;
-text-decoration: none;
-transition: background 0.15s ease, border-color 0.15s ease;
-}
-.featured-hub-link:first-of-type {
-margin-top: 0;
-}
-.featured-hub-link:hover {
-background: #ccfbf1;
-border-color: #0d9488;
-color: #134e4a !important;
-}
-.featured-hub-arrow {
-font-size: 0.8rem;
-font-weight: 700;
-white-space: nowrap;
-margin-left: 0.75rem;
-}
-​/* Short horizontal Owner Claim box with button on left, text on right */
-.owner-claim-box {
-background: #faf5ff;
-border: 1px solid #e9d5ff;
-border-left: 4px solid #7e22ce;
-border-radius: 6px;
-padding: 0.85rem 1.15rem;
-margin-bottom: 1rem;
-display: flex;
-align-items: center;
-justify-content: flex-start;
-gap: 1.15rem;
-}
-.owner-claim-text h3 { margin: 0 0 0.2rem; font-size: 0.98rem; color: #581c87; }
-.owner-claim-text p { margin: 0; font-size: 0.84rem; color: #6b21a8; }
-.btn-purple-sm {
-display: inline-block;
-background: #7e22ce;
-color: #ffffff !important;
-font-weight: 600;
-font-size: 0.84rem;
-padding: 0.5rem 0.95rem;
-border-radius: 6px;
-text-decoration: none;
-white-space: nowrap;
-flex-shrink: 0;
-}
-.btn-purple-sm:hover { background: #6b21a8; }
-​/* Nearby Rig-Fit Guides with distance badge */
-.nearby-section {
-max-width: 820px;
-margin: 2rem auto 2.5rem;
-text-align: center;
-}
-.nearby-section h2 { font-size: 1.35rem; color: #0f172a; margin-bottom: 0.3rem; }
-.nearby-section > p { color: #64748b; font-size: 0.88rem; margin-bottom: 1.25rem; }
-.nearby-grid {
-display: grid;
-grid-template-columns: repeat(2, 1fr);
-gap: 1.25rem;
-text-align: left;
-}
-.nearby-card {
-background: #ffffff;
-border: 1px solid #e2e8f0;
-border-radius: 8px;
-overflow: hidden;
-display: flex;
-flex-direction: column;
-position: relative;
-box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-}
-.nearby-dist-badge {
-position: absolute;
-top: 10px;
-right: 10px;
-background: #16a34a;
-color: #ffffff;
-font-size: 0.72rem;
-font-weight: 700;
-padding: 0.2rem 0.55rem;
-border-radius: 999px;
-box-shadow: 0 1px 3px rgba(0,0,0,0.2);
-}
-.nearby-card img {
-width: 100%;
-height: 145px;
-object-fit: cover;
-background: #e2e8f0;
-}
-.nearby-card-body { padding: 1rem; flex: 1; display: flex; flex-direction: column; }
-.nearby-card-body h3 { margin: 0 0 0.25rem; font-size: 1rem; color: #0f172a; }
-.nearby-card-meta { font-size: 0.8rem; color: #64748b; margin-bottom: 0.5rem; }
-.nearby-card-rig { font-size: 0.82rem; color: #334155; margin-bottom: 0.9rem; flex: 1; }
-.nearby-btn {
-display: block;
-text-align: center;
-background: #2563eb;
-color: #ffffff !important;
-font-weight: 600;
-font-size: 0.85rem;
-padding: 0.5rem;
-border-radius: 6px;
-text-decoration: none;
-}
-.nearby-btn:hover { background: #1d4ed8; }
-​/* Mobile & Tablet Responsive Overrides (Desktop > 768px Unchanged) */
-@media (max-width: 768px) {
-.container {
-padding-left: 0.75rem !important;
-padding-right: 0.75rem !important;
-}
-.article-card {
-padding: 1.05rem !important;
-}
-.article-card h1 {
-font-size: 1.48rem !important;
-line-height: 1.26 !important;
-margin-bottom: 0.85rem !important;
-}
-.article-card h2 {
-font-size: 1.2rem !important;
-line-height: 1.3 !important;
-}
-​/* Stack Info Table Rows Cleanly on Small Screens */
-.campground-info-table,
-.campground-info-table tbody,
-.campground-info-table tr,
-.campground-info-table th,
-.campground-info-table td {
-display: block;
-width: 100%;
-box-sizing: border-box;
-}
-.campground-info-table tr {
-border-bottom: 1px solid #e2e8f0;
-}
-.campground-info-table tr:last-child {
-border-bottom: none;
-}
-.campground-info-table th {
-border-bottom: none;
-padding: 0.55rem 0.85rem 0.25rem;
-font-size: 0.82rem;
-text-transform: uppercase;
-letter-spacing: 0.03em;
-color: #475569;
-}
-.campground-info-table td {
-border-bottom: none;
-padding: 0.25rem 0.85rem 0.65rem;
-font-size: 0.92rem;
-}
-​/* Tighten Scorecard & Callouts */
-.scorecard {
-padding: 0.85rem 1rem !important;
-}
-.scorecard ul {
-padding-left: 1.15rem !important;
-margin: 0 !important;
-}
-.scorecard li {
-margin-bottom: 0.45rem;
-}
-.scorecard li:last-child {
-margin-bottom: 0;
-}
-​.camp-figure-narrow {
-max-width: 100%;
-}
-.camp-media-grid,
-.camp-media-grid-1,
-.camp-media-grid-2,
-.camp-media-grid-3,
-.camp-media-grid-4 {
-grid-template-columns: 1fr;
-}
-.camp-hero-img {
-max-height: 240px;
-}
-.camp-hero-badge {
-width: 66px;
-top: 10px;
-right: 10px;
-}
-.camp-figcaption {
-font-size: 0.74rem;
-padding: 0.4rem 0.65rem;
-}
-​.gear-callout,
-.pillar-callout-box,
-.community-box,
-.featured-hubs-box,
-.owner-claim-box {
-padding: 0.85rem 0.95rem;
-}
-.pillar-link-card {
-padding: 0.9rem;
-}
-.pillar-links-grid {
-grid-template-columns: 1fr;
-gap: 0.85rem;
-}
-​.community-box,
-.owner-claim-box {
-flex-direction: column;
-align-items: stretch;
-gap: 0.75rem;
-}
-​/* Put Owner Claim Heading Above Button on Mobile */
-.owner-claim-box .owner-claim-text {
-order: 1;
-}
-.owner-claim-box .btn-purple-sm {
-order: 2;
-}
-​.btn-primary-sm,
-.btn-purple-sm {
-display: block;
-width: 100%;
-text-align: center;
-box-sizing: border-box;
-padding: 0.6rem 0.95rem;
-}
-​.featured-hub-link {
-flex-direction: column;
-align-items: flex-start;
-gap: 0.3rem;
-padding: 0.6rem 0.8rem;
-}
-.featured-hub-arrow {
-margin-left: 0;
-}
-​.nearby-section {
-margin: 1.5rem auto 2rem;
-}
-.nearby-grid {
-grid-template-columns: 1fr;
-gap: 1rem;
-}
-}
-</style>
-</head>
-<body data-campground-id="{{ camp.id }}">
-{% include "header.njk" %}
-​{% set usedKeys = [] %}
-​<div class="container">
-<div class="article-card">
-<nav class="breadcrumb-nav" aria-label="Breadcrumb">
-<a href="/">Home</a>
-<span class="breadcrumb-sep">&rsaquo;</span>
-<a href="/states/{{ camp.state | lower }}/">{{ camp.state }} Campgrounds</a>
-<span class="breadcrumb-sep">&rsaquo;</span>
-<span class="breadcrumb-current">{{ camp.name }}</span>
-</nav>
-​<h1>{{ camp.name }} RV Guide: Rig Clearance, Loop Fit & Toad Maneuverability</h1>
-​{% if camp.ownerVerified %}
-<div class="owner-verified-banner">
-<div class="owner-verified-header">
-<span>✔ Owner-Verified Rig Clearance & Approach Profile</span>
-{% if camp.updatedDate %}
-<span class="owner-verified-date">Last Verified {{ camp.updatedDate | shortMonthYear }}</span>
-{% endif %}
-</div>
-{% if camp.ownerTip %}
-<p class="owner-tip-quote"><strong>From the Park Manager:</strong> “{{ camp.ownerTip }}”</p>
-{% endif %}
-</div>
-{% endif %}
-​<table class="campground-info-table">
-<tr><th>🏕️ Ownership Type</th><td>{{ camp.ownertype }}</td></tr>
-<tr><th>📍 Physical Address</th><td>{{ camp.address }}</td></tr>
-<tr><th>🌐 GPS Coordinates</th><td>{{ camp.gps }} ({{ camp.lat }}, {{ camp.lng }})</td></tr>
-<tr><th>📞 Phone Number</th><td><a href="tel:{{ camp.phone }}">{{ camp.phone }}</a></td></tr>
-<tr><th>🔗 Official Website</th><td><a href="{{ camp.website }}" target="_blank" rel="noopener">{{ camp.name }}</a></td></tr>
-</table>
-​<hr>
-<h2>🚚 The Quick Rig-Fit Scorecard</h2>
-<div class="scorecard">
-<ul>
-<li><strong>Max Rig Length:</strong> {{ camp.scorecard.maxRigLength }}</li>
-<li><strong>Toad Friendliness:</strong> {{ camp.scorecard.toadFriendliness }}</li>
-<li><strong>Tree Clearance:</strong> {{ camp.scorecard.treeClearance }}</li>
-<li><strong>Best Big-Rig Loops:</strong> {{ camp.scorecard.bestBigRigLoops }}</li>
-<li><strong>Best Small-Rig Loops:</strong> {{ camp.scorecard.bestSmallRigLoops }}</li>
-</ul>
-</div>
-​<hr>
-<h2>🚧 {{ camp.approach.title or "Approach & Routing Warning" }}</h2>
-<p>{{ camp.approach.text }}</p>
-​{% set approachProducts = products | productsByCategory(["navigation", "safety"], 1, usedKeys) %}
-{% if approachProducts.length > 0 %}
-{% set approachProduct = approachProducts[0] %}
-{% set usedKeys = usedKeys.concat([approachProduct.key]) %}
-{% set prodUrl = approachProduct.affiliateUrl or approachProduct.url or approachProduct.affiliateLink or approachProduct.link or approachProduct.amazonUrl %}
-<div class="gear-callout">
-<div class="gear-callout-header">🧭 {{ approachProduct.title or "Recommended RV Navigation & Safety" }}</div>
-<div class="gear-callout-body">
-<strong>Recommended Gear:</strong>
-{% if prodUrl %}<a href="{{ prodUrl }}" target="_blank" rel="nofollow noopener sponsored">{{ approachProduct.productName or approachProduct.title or approachProduct.name }}</a>{% else %}<strong>{{ approachProduct.productName or approachProduct.title or approachProduct.name }}</strong>{% endif %}
-{% if approachProduct.description %}— {{ approachProduct.description }}{% endif %}
-</div>
-<p class="gear-disclosure">Note: As an Amazon Associate, we earn from qualifying purchases at no extra cost to you.</p>
-</div>
-{% endif %}
-​{% set techGuides = [] %}
-{% for g in guides %}
-{% if not g.featuredCampgroundIds or g.featuredCampgroundIds.length == 0 %}
-{% set techGuides = (techGuides.push(g), techGuides) %}
-{% endif %}
-{% endfor %}
-​{% if techGuides.length > 0 %}
-{% set shuffledTechGuides = techGuides | shuffle %}
-<div class="pillar-callout-box">
-<h3>🛠️ Essential RV Systems & Routing Guides</h3>
-<p>Before pulling onto regional highways or into tight back-in loops, verify your rig's dimensions, power setup, water protection, and off-grid connectivity against real-world campground limits:</p>
-<div class="pillar-links-grid">
-{% set accentColors = ["#2563eb", "#d97706", "#059669", "#7c3aed"] %}
-{% for tech in shuffledTechGuides %}
-{% if loop.index0 < 4 %}
-<a href="/g/{{ tech.slug }}/" class="pillar-link-card">
-<div>
-<span class="pillar-link-kicker" style="color: {{ accentColors[loop.index0] }};">Technical Pillar Guide</span>
-<h4>{{ tech.title }} →</h4>
-</div>
-<p>{{ tech.summary }}</p>
-</a>
-{% endif %}
-{% endfor %}
-</div>
-</div>
-{% endif %}
-​<hr>
-<h2>🏕️ Campground Overview & Atmosphere</h2>
-{% if camp.image %}
-<figure class="camp-figure">
-<div class="camp-hero-wrapper">
-<img class="camp-hero-img" src="{{ camp.image }}" alt="{{ camp.name }} RV campground view in {{ camp.city }}, {{ camp.state }}" onerror="this.closest('figure').style.display='none'">
-{% if camp.ownerVerified %}
-<img class="camp-hero-badge" src="/images/owner-verified-badge.svg" alt="{{ camp.name }} Owner Verified Campground Badge">
-{% endif %}
-</div>
-<figcaption class="camp-figcaption">{{ camp.name }} in {{ camp.city }}, {{ camp.state }}</figcaption>
-</figure>
-{% endif %}
-<p>{{ camp.content.overview }}</p>
-​{% set overviewProducts = products | productsByCategory(["electrical", "water", "leveling", "connectivity"], 1, usedKeys) %}
-{% if overviewProducts.length > 0 %}
-{% set contentProduct = overviewProducts[0] %}
-{% set usedKeys = usedKeys.concat([contentProduct.key]) %}
-{% set prodUrl = contentProduct.affiliateUrl or contentProduct.url or contentProduct.affiliateLink or contentProduct.link or contentProduct.amazonUrl %}
-<div class="gear-callout">
-<div class="gear-callout-header">🛠️ {{ contentProduct.title or "Recommended Campsite Gear" }}</div>
-<div class="gear-callout-body">
-<strong>Recommended Gear:</strong>
-{% if prodUrl %}<a href="{{ prodUrl }}" target="_blank" rel="nofollow noopener sponsored">{{ contentProduct.productName or contentProduct.title or contentProduct.name }}</a>{% else %}<strong>{{ contentProduct.productName or contentProduct.title or contentProduct.name }}</strong>{% endif %}
-{% if contentProduct.description %}— {{ contentProduct.description }}{% endif %}
-</div>
-<p class="gear-disclosure">Note: As an Amazon Associate, we earn from qualifying purchases at no extra cost to you.</p>
-</div>
-{% endif %}
-​{% if camp.content.loopC %}<p><strong>Big-Rig & Full-Hookup Loops:</strong> {{ camp.content.loopC }}</p>{% endif %}
-{% if camp.content.loopsAB %}<p><strong>Wooded & Small-Rig Loops:</strong> {{ camp.content.loopsAB }}</p>{% endif %}
-​{% set map1Url = (camp.mapImage or "") | trim %}
-{% set map2Url = (camp.mapImage2 or "") | trim %}
-{% set hasMap1 = true if map1Url else false %}
-{% set hasMap2 = true if map2Url else false %}
-{% set rfGuideUrl = (camp.rfguide or "") | trim %}
-{% set hasGuide = true if (rfGuideUrl and (rfGuideUrl.startsWith("http://") or rfGuideUrl.startsWith("https://") or rfGuideUrl.startsWith("/"))) else false %}
-{% set ptPinUrl = (camp.ptlink or "") | trim %}
-{% set hasPtLink = true if (ptPinUrl and (ptPinUrl.startsWith("http://") or ptPinUrl.startsWith("https://"))) else false %}
-{% set rawVideo = (camp.approachVideo or "") | trim %}
-{% set ytId = "" %}
-{% if rawVideo %}
-{% if "youtu.be/" in rawVideo %}
-{% set ytId = rawVideo.split("youtu.be/")[1].split("?")[0].split("&")[0].split("/")[0].split("#")[0] | trim %}
-{% elif "/shorts/" in rawVideo %}
-{% set ytId = rawVideo.split("/shorts/")[1].split("?")[0].split("&")[0].split("/")[0].split("#")[0] | trim %}
-{% elif "/embed/" in rawVideo %}
-{% set ytId = rawVideo.split("/embed/")[1].split("?")[0].split("&")[0].split("/")[0].split("#")[0] | trim %}
-{% elif "v=" in rawVideo %}
-{% set ytId = rawVideo.split("v=")[1].split("&")[0].split("?")[0].split("/")[0].split("#")[0] | trim %}
-{% elif rawVideo.length == 11 and " " not in rawVideo and "/" not in rawVideo and "?" not in rawVideo %}
-{% set ytId = rawVideo %}
-{% endif %}
-{% if ytId.length != 11 %}
-{% set ytId = "" %}
-{% endif %}
-{% endif %}
-{% set hasVideo = true if ytId else false %}
-{% set hasAnyMap = true if (hasMap1 or hasMap2) else false %}
-{% set mapLabel = "Maps" if (hasMap1 and hasMap2) else "Map" %}
-{% set mediaCount = (1 if hasMap1 else 0) + (1 if hasMap2 else 0) + (1 if hasGuide else 0) + (1 if hasVideo else 0) %}
-{% if mediaCount > 0 %}
-<hr>
-<h2>{% if hasAnyMap and hasGuide and hasVideo %}🗺️ Campground {{ mapLabel }}, Guide & Video{% elif hasAnyMap and hasGuide %}🗺️ Campground {{ mapLabel }} & Quick Guide{% elif hasAnyMap and hasVideo %}🗺️ Campground {{ mapLabel }} & Approach Video{% elif hasGuide and hasVideo %}📌 Rig-Fit Quick Guide & Approach Video{% elif hasAnyMap %}🗺️ Official Campground Layout {{ mapLabel }}{% elif hasGuide %}📌 Rig-Fit Quick Guide{% else %}🎥 Approach Video{% endif %}</h2>
-<div class="camp-media-grid camp-media-grid-{{ mediaCount }}">
-{% if hasMap1 %}
-<figure class="camp-figure">
-<img class="camp-map-img" src="{{ map1Url }}" alt="{{ camp.name }} official campground layout map{% if hasMap2 %} page 1{% endif %} in {{ camp.city }}, {{ camp.state }}" loading="lazy" onerror="this.closest('figure').style.display='none'">
-<figcaption class="camp-figcaption">{{ camp.name }} Official Campground Map{% if hasMap2 %} (Page 1){% endif %}</figcaption>
-</figure>
-{% endif %}
-{% if hasMap2 %}
-<figure class="camp-figure">
-<img class="camp-map-img" src="{{ map2Url }}" alt="{{ camp.name }} official campground layout map page 2 in {{ camp.city }}, {{ camp.state }}" loading="lazy" onerror="this.closest('figure').style.display='none'">
-<figcaption class="camp-figcaption">{{ camp.name }} Official Campground Map (Page 2)</figcaption>
-</figure>
-{% endif %}
-{% if hasGuide %}
-<figure class="camp-figure{% if mediaCount == 1 %} camp-figure-narrow{% endif %}">
-<img
-class="rfguide-img"
-src="{{ rfGuideUrl }}"
-alt="{{ camp.name }} RV Rig-Fit Quick Guide infographic for {{ camp.city }}, {{ camp.state }}"
-loading="lazy"
-onerror="this.closest('figure').style.display='none'"
->
-<figcaption class="camp-figcaption{% if not hasPtLink %} camp-figcaption-center{% endif %}">
-<span>{{ camp.name }} — Rig-Fit Quick Guide</span>
-{% if hasPtLink %}
-<a href="{{ ptPinUrl }}" target="_blank" rel="noopener noreferrer" class="rfguide-pt-link">📌 Save on Pinterest</a>
-{% endif %}
-</figcaption>
-</figure>
-{% endif %}
-{% if hasVideo %}
-<figure class="camp-figure">
-<div class="camp-video-wrapper">
-<iframe
-src="https://www.youtube-nocookie.com/embed/{{ ytId }}"
-title="{{ camp.name }} RV approach video"
-loading="lazy"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-referrerpolicy="strict-origin-when-cross-origin"
-allowfullscreen
-></iframe>
-</div>
-<figcaption class="camp-figcaption">{{ camp.name }} — Approach Video</figcaption>
-</figure>
-{% endif %}
-</div>
-{% endif %}
-​<hr>
-<h2>🚗 Toad Unhook Strategy</h2>
-<p>{{ camp.toadStrategy.text or camp.toadStrategy }}</p>
-​{% set toadProducts = products | productsByCategory("towing", 1, usedKeys) %}
-{% if toadProducts.length > 0 %}
-{% set toadProduct = toadProducts[0] %}
-{% set usedKeys = usedKeys.concat([toadProduct.key]) %}
-{% set prodUrl = toadProduct.affiliateUrl or toadProduct.url or toadProduct.affiliateLink or toadProduct.link or toadProduct.amazonUrl %}
-<div class="gear-callout">
-<div class="gear-callout-header">📷 {{ toadProduct.title or "Recommended Towing & Blind-Spot Gear" }}</div>
-<div class="gear-callout-body">
-<strong>Recommended Gear:</strong>
-{% if prodUrl %}<a href="{{ prodUrl }}" target="_blank" rel="nofollow noopener sponsored">{{ toadProduct.productName or toadProduct.title or toadProduct.name }}</a>{% else %}<strong>{{ toadProduct.productName or toadProduct.title or toadProduct.name }}</strong>{% endif %}
-{% if toadProduct.description %}— {{ toadProduct.description }}{% endif %}
-</div>
-<p class="gear-disclosure">Note: As an Amazon Associate, we earn from qualifying purchases at no extra cost to you.</p>
-</div>
-{% endif %}
-​<hr>
-<div class="community-box">
-<div class="community-box-text">
-<h3>📣 RVer Community Intelligence: Help Us Keep This Updated!</h3>
-<p>Recently stayed at {{ camp.name }}? Share updated branch clearances or approach route notes.</p>
-</div>
-<a href="/submit/?campground={{ camp.id }}" class="btn-primary-sm">+ Submit a Ground-Truth Update</a>
-</div>
-​{% set matchingGuides = guides | guidesForCamp(camp.id) %}
-{% if matchingGuides.length > 0 %}
-<div class="featured-hubs-box">
-<div class="featured-hubs-header">
-<h3>🗺️ Featured in Regional Hub Guides</h3>
-<span>This campground is curated in our regional RV trip & route guides:</span>
-</div>
-{% for guide in matchingGuides %}
-<a href="/g/{{ guide.slug or guide.id }}/" class="featured-hub-link">
-<span>{{ guide.title }}</span>
-<span class="featured-hub-arrow">Explore Guide →</span>
-</a>
-{% endfor %}
-</div>
-{% endif %}
-​<div class="owner-claim-box">
-{% if camp.ownerVerified %}
-<a href="/widget-generator/?id={{ camp.id }}" class="btn-purple-sm">Update Listing & Get Badge</a>
-<div class="owner-claim-text">
-<h3>✔ Verified Owner Portal</h3>
-<p>Keep your seasonal road clearances, loop specs, and park manager tips fresh—or grab your embeddable RigFitRV Verified badge.</p>
-</div>
-{% else %}
-<a href="/widget-generator/?id={{ camp.id }}" class="btn-purple-sm">Claim & Highlight Your Campground</a>
-<div class="owner-claim-text">
-<h3>🏢 Own or Manage This Campground?</h3>
-<p>Claim your official RigFitRV listing to verify site dimensions, update seasonal amenities, and highlight big-rig friendly loops.</p>
-</div>
-{% endif %}
-</div>
-</div>
-​{% set closestCamps = campgrounds | nearbyCamps(camp, 2) %}
-{% if closestCamps.length > 0 %}
-<div class="nearby-section">
-<h2>Nearby Rig-Fit Guides</h2>
-<p>Closest verified big-rig campgrounds near {{ camp.city }}, {{ camp.state }}</p>
-<div class="nearby-grid">
-{% for other in closestCamps %}
-<div class="nearby-card">
-<span class="nearby-dist-badge">{{ other.distanceMiles }} mi away</span>
-<img src="{{ other.image or '/images/' + other.id + '.jpg' }}" alt="{{ other.name }} RV campground in {{ other.city }}, {{ other.state }}" onerror="this.style.display='none'">
-<div class="nearby-card-body">
-<h3>{{ other.name }}</h3>
-<div class="nearby-card-meta">{{ other.city }}, {{ other.state }}</div>
-<div class="nearby-card-rig"><strong>Max Length:</strong> {{ other.scorecard.maxRigLength }}</div>
-<a href="/c/{{ other.id }}/" class="nearby-btn">View Rig-Fit Guide</a>
-</div>
-</div>
-{% endfor %}
-</div>
-</div>
-{% endif %}
-</div>
-​{% include "footer.njk" %}
-</body>
-</html>
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;{{ camp.name }} RV Guide: Rig Clearance, Loop Fit &amp;amp; Toad Maneuverability - RigFitRV&lt;/title&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;{{ camp.summary }}&quot;&gt;
+  &lt;link rel=&quot;canonical&quot; href=&quot;https://rigfitrv.com/c/{{ camp.id }}/&quot;&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;/style.css&quot;&gt;
+  &lt;link rel=&quot;icon&quot; type=&quot;image/x-icon&quot; href=&quot;/favicon.ico&quot;&gt;
+
+  &lt;!-- Auto-Generated Structured Data Graph (WebPage + Campground + BreadcrumbList) --&gt;
+  &lt;script type=&quot;application/ld+json&quot;&gt;
+  {
+    &quot;@context&quot;: &quot;https://schema.org&quot;,
+    &quot;@graph&quot;: [
+      {
+        &quot;@type&quot;: &quot;WebPage&quot;,
+        &quot;@id&quot;: &quot;https://rigfitrv.com/c/{{ camp.id }}/#webpage&quot;,
+        &quot;url&quot;: &quot;https://rigfitrv.com/c/{{ camp.id }}/&quot;,
+        &quot;name&quot;: {{ (camp.name + &quot; RV Guide: Rig Clearance, Loop Fit &amp; Toad Maneuverability - RigFitRV&quot;) | dump | safe }},
+        &quot;description&quot;: {{ camp.summary | dump | safe }},
+        &quot;isPartOf&quot;: {
+          &quot;@id&quot;: &quot;https://rigfitrv.com/#website&quot;
+        },
+        &quot;about&quot;: {
+          &quot;@id&quot;: &quot;https://rigfitrv.com/c/{{ camp.id }}/#campground&quot;
+        },
+        &quot;mainEntity&quot;: {
+          &quot;@id&quot;: &quot;https://rigfitrv.com/c/{{ camp.id }}/#campground&quot;
+        }{% if camp.addedDate %},
+        &quot;datePublished&quot;: {{ camp.addedDate | dump | safe }}{% endif %}{% if camp.updatedDate %},
+        &quot;dateModified&quot;: {{ camp.updatedDate | dump | safe }}{% endif %}
+      },
+      {
+        &quot;@type&quot;: &quot;Campground&quot;,
+        &quot;@id&quot;: &quot;https://rigfitrv.com/c/{{ camp.id }}/#campground&quot;,
+        &quot;name&quot;: {{ camp.name | dump | safe }},
+        &quot;description&quot;: {{ camp.summary | dump | safe }},
+        &quot;url&quot;: &quot;https://rigfitrv.com/c/{{ camp.id }}/&quot;,
+        {% if camp.website %}&quot;sameAs&quot;: {{ camp.website | dump | safe }},{% endif %}
+        {% if camp.phone %}&quot;telephone&quot;: {{ camp.phone | dump | safe }},{% endif %}
+        {% if camp.image %}&quot;image&quot;: &quot;https://rigfitrv.com{{ camp.image }}&quot;,{% endif %}
+        &quot;address&quot;: {
+          &quot;@type&quot;: &quot;PostalAddress&quot;,
+          &quot;streetAddress&quot;: {{ camp.address | dump | safe }},
+          &quot;addressLocality&quot;: {{ camp.city | dump | safe }},
+          &quot;addressRegion&quot;: {{ camp.state | dump | safe }},
+          &quot;addressCountry&quot;: &quot;US&quot;
+        },
+        &quot;geo&quot;: {
+          &quot;@type&quot;: &quot;GeoCoordinates&quot;,
+          &quot;latitude&quot;: {{ camp.lat }},
+          &quot;longitude&quot;: {{ camp.lng }}
+        },
+        &quot;amenityFeature&quot;: [
+          {
+            &quot;@type&quot;: &quot;LocationFeatureSpecification&quot;,
+            &quot;name&quot;: &quot;Maximum Rig Length&quot;,
+            &quot;value&quot;: {{ camp.scorecard.maxRigLength | dump | safe }}
+          },
+          {
+            &quot;@type&quot;: &quot;LocationFeatureSpecification&quot;,
+            &quot;name&quot;: &quot;Toad Friendliness&quot;,
+            &quot;value&quot;: {{ camp.scorecard.toadFriendliness | dump | safe }}
+          },
+          {
+            &quot;@type&quot;: &quot;LocationFeatureSpecification&quot;,
+            &quot;name&quot;: &quot;Tree Clearance&quot;,
+            &quot;value&quot;: {{ camp.scorecard.treeClearance | dump | safe }}
+          }
+        ]
+      },
+      {
+        &quot;@type&quot;: &quot;BreadcrumbList&quot;,
+        &quot;@id&quot;: &quot;https://rigfitrv.com/c/{{ camp.id }}/#breadcrumb&quot;,
+        &quot;itemListElement&quot;: [
+          {
+            &quot;@type&quot;: &quot;ListItem&quot;,
+            &quot;position&quot;: 1,
+            &quot;name&quot;: &quot;Home&quot;,
+            &quot;item&quot;: &quot;https://rigfitrv.com/&quot;
+          },
+          {
+            &quot;@type&quot;: &quot;ListItem&quot;,
+            &quot;position&quot;: 2,
+            &quot;name&quot;: {{ (camp.state + &quot; Campgrounds&quot;) | dump | safe }},
+            &quot;item&quot;: &quot;https://rigfitrv.com/states/{{ camp.state | lower }}/&quot;
+          },
+          {
+            &quot;@type&quot;: &quot;ListItem&quot;,
+            &quot;position&quot;: 3,
+            &quot;name&quot;: {{ camp.name | dump | safe }},
+            &quot;item&quot;: &quot;https://rigfitrv.com/c/{{ camp.id }}/&quot;
+          }
+        ]
+      }
+    ]
+  }
+  &lt;/script&gt;
+
+  &lt;style&gt;
+    /* Visible Breadcrumb Navigation */
+    .breadcrumb-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.82rem;
+      color: #64748b;
+      margin: 0 0 0.75rem 0;
+    }
+    .breadcrumb-nav a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .breadcrumb-nav a:hover {
+      text-decoration: underline;
+    }
+    .breadcrumb-sep {
+      color: #94a3b8;
+    }
+    .breadcrumb-current {
+      color: #334155;
+      font-weight: 600;
+    }
+
+    /* Owner Verified Trust Banner */
+    .owner-verified-banner {
+      background: #f0fdf4;
+      border: 1px solid #86efac;
+      border-left: 4px solid #16a34a;
+      border-radius: 6px;
+      padding: 0.9rem 1.15rem;
+      margin: 0.85rem 0 1.25rem;
+    }
+    .owner-verified-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: #15803d;
+    }
+    .owner-verified-date {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #166534;
+      background: #dcfce7;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+    }
+    .owner-tip-quote {
+      margin: 0.55rem 0 0;
+      font-size: 0.88rem;
+      color: #1e293b;
+      line-height: 1.45;
+    }
+
+    /* Two-tone details table matching original design */
+    .campground-info-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.25rem 0;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .campground-info-table th,
+    .campground-info-table td {
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid #e2e8f0;
+      text-align: left;
+      font-size: 0.92rem;
+    }
+    .campground-info-table tr:last-child th,
+    .campground-info-table tr:last-child td {
+      border-bottom: none;
+    }
+    .campground-info-table th {
+      width: 34%;
+      background-color: #f1f5f9;
+      color: #1e293b;
+      font-weight: 600;
+    }
+    .campground-info-table td {
+      background-color: #ffffff;
+      color: #334155;
+      word-break: break-word;
+    }
+
+    /* Thin Gray Bordered Figures &amp; Captions for All Page Images */
+    .camp-figure {
+      margin: 1.15rem 0 1.25rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #f8fafc;
+    }
+    .camp-figure-narrow {
+      max-width: 440px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .camp-hero-wrapper {
+      position: relative;
+      margin: 0;
+    }
+    .camp-hero-img,
+    .camp-map-img,
+    .rfguide-img {
+      width: 100%;
+      display: block;
+      margin: 0;
+      border: none;
+    }
+    .camp-hero-img {
+      max-height: 460px;
+      object-fit: cover;
+    }
+    .camp-hero-badge {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 84px;
+      height: auto;
+      pointer-events: none;
+      filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.35));
+    }
+    .camp-map-img {
+      max-height: none;
+      object-fit: contain;
+      background: #f8fafc;
+    }
+    .rfguide-img {
+      height: auto;
+    }
+    .camp-figcaption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.4rem 0.75rem;
+      padding: 0.45rem 0.75rem;
+      border-top: 1px solid #cbd5e1;
+      background: #f8fafc;
+      font-size: 0.78rem;
+      color: #475569;
+      line-height: 1.35;
+    }
+    .camp-figcaption-center {
+      justify-content: center;
+      text-align: center;
+    }
+    .rfguide-pt-link {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: #0b2545;
+      text-decoration: none;
+      white-space: nowrap;
+      margin-left: auto;
+    }
+    .rfguide-pt-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive Media Grid (Maps, Infographic &amp; Approach Video) */
+    .camp-media-grid {
+      display: grid;
+      gap: 1rem;
+      margin: 1.15rem 0 1.25rem;
+      align-items: start;
+    }
+    .camp-media-grid-1 {
+      grid-template-columns: 1fr;
+    }
+    .camp-media-grid-2 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .camp-media-grid-3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    .camp-media-grid-4 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .camp-media-grid .camp-figure {
+      margin: 0;
+    }
+    .camp-video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #0f172a;
+    }
+    .camp-video-wrapper iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    /* Recommended Gear Callout Box matching original design */
+    .gear-callout {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 4px solid #2563eb;
+      border-radius: 6px;
+      padding: 0.9rem 1.15rem;
+      margin: 1.15rem 0;
+    }
+    .gear-callout-header {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: #0f172a;
+      margin-bottom: 0.35rem;
+    }
+    .gear-callout-body {
+      font-size: 0.86rem;
+      color: #334155;
+      line-height: 1.45;
+      margin-bottom: 0.45rem;
+    }
+    .gear-callout-body a {
+      color: #2563eb;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+    .gear-callout-body a:hover {
+      color: #1d4ed8;
+    }
+    .gear-disclosure {
+      font-size: 0.74rem;
+      font-style: italic;
+      color: #64748b;
+      margin: 0;
+    }
+
+    /* Technical Pillar Callout Box (2x2 Grid for 4 Randomly Selected Technical Guides) */
+    .pillar-callout-box {
+      background-color: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 1.35rem;
+      margin: 1.5rem 0;
+    }
+    .pillar-callout-box h3 {
+      margin: 0 0 0.35rem;
+      color: #1e293b;
+      font-size: 1.12rem;
+    }
+    .pillar-callout-box &gt; p {
+      color: #475569;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      margin: 0 0 1rem;
+    }
+    .pillar-links-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.85rem;
+    }
+    .pillar-link-card {
+      text-decoration: none;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 0.9rem 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .pillar-link-card:hover {
+      border-color: #2563eb;
+      box-shadow: 0 2px 6px rgba(37, 99, 235, 0.08);
+    }
+    .pillar-link-kicker {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      display: block;
+      color: #2563eb;
+    }
+    .pillar-link-card h4 {
+      margin: 0.3rem 0 0.35rem;
+      color: #0f172a;
+      font-size: 0.96rem;
+      line-height: 1.32;
+    }
+    .pillar-link-card p {
+      margin: 0;
+      font-size: 0.8rem;
+      color: #64748b;
+      line-height: 1.4;
+    }
+
+    /* Short horizontal Community Intelligence box with right-aligned button */
+    .community-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-left: 4px solid #2563eb;
+      border-radius: 6px;
+      padding: 0.85rem 1.15rem;
+      margin: 1.5rem 0 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .community-box-text h3 {
+      margin: 0 0 0.2rem;
+      font-size: 0.98rem;
+      color: #0f172a;
+    }
+    .community-box-text p {
+      margin: 0;
+      font-size: 0.84rem;
+      color: #475569;
+    }
+    .btn-primary-sm {
+      display: inline-block;
+      background: #2563eb;
+      color: #ffffff !important;
+      font-weight: 600;
+      font-size: 0.84rem;
+      padding: 0.5rem 0.95rem;
+      border-radius: 6px;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .btn-primary-sm:hover { background: #1d4ed8; }
+
+    /* Compact Featured in Regional Hub Guides box with full-width link */
+    .featured-hubs-box {
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-left: 4px solid #0d9488;
+      border-radius: 6px;
+      padding: 0.75rem 1.15rem;
+      margin-bottom: 0.85rem;
+    }
+    .featured-hubs-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.5rem;
+    }
+    .featured-hubs-header h3 {
+      margin: 0;
+      font-size: 0.94rem;
+      color: #115e59;
+    }
+    .featured-hubs-header span {
+      font-size: 0.78rem;
+      color: #0f766e;
+    }
+    .featured-hub-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      box-sizing: border-box;
+      background: #ffffff;
+      border: 1px solid #5eead4;
+      border-radius: 5px;
+      padding: 0.48rem 0.85rem;
+      margin-top: 0.4rem;
+      color: #0f766e !important;
+      font-weight: 600;
+      font-size: 0.85rem;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .featured-hub-link:first-of-type {
+      margin-top: 0;
+    }
+    .featured-hub-link:hover {
+      background: #ccfbf1;
+      border-color: #0d9488;
+      color: #134e4a !important;
+    }
+    .featured-hub-arrow {
+      font-size: 0.8rem;
+      font-weight: 700;
+      white-space: nowrap;
+      margin-left: 0.75rem;
+    }
+
+    /* Short horizontal Owner Claim box with button on left, text on right */
+    .owner-claim-box {
+      background: #faf5ff;
+      border: 1px solid #e9d5ff;
+      border-left: 4px solid #7e22ce;
+      border-radius: 6px;
+      padding: 0.85rem 1.15rem;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 1.15rem;
+    }
+    .owner-claim-text h3 { margin: 0 0 0.2rem; font-size: 0.98rem; color: #581c87; }
+    .owner-claim-text p { margin: 0; font-size: 0.84rem; color: #6b21a8; }
+    .btn-purple-sm {
+      display: inline-block;
+      background: #7e22ce;
+      color: #ffffff !important;
+      font-weight: 600;
+      font-size: 0.84rem;
+      padding: 0.5rem 0.95rem;
+      border-radius: 6px;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .btn-purple-sm:hover { background: #6b21a8; }
+
+    /* Nearby Rig-Fit Guides with distance badge */
+    .nearby-section {
+      max-width: 820px;
+      margin: 2rem auto 2.5rem;
+      text-align: center;
+    }
+    .nearby-section h2 { font-size: 1.35rem; color: #0f172a; margin-bottom: 0.3rem; }
+    .nearby-section &gt; p { color: #64748b; font-size: 0.88rem; margin-bottom: 1.25rem; }
+    .nearby-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+      text-align: left;
+    }
+    .nearby-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    .nearby-dist-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: #16a34a;
+      color: #ffffff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+    }
+    .nearby-card img {
+      width: 100%;
+      height: 145px;
+      object-fit: cover;
+      background: #e2e8f0;
+    }
+    .nearby-card-body { padding: 1rem; flex: 1; display: flex; flex-direction: column; }
+    .nearby-card-body h3 { margin: 0 0 0.25rem; font-size: 1rem; color: #0f172a; }
+    .nearby-card-meta { font-size: 0.8rem; color: #64748b; margin-bottom: 0.5rem; }
+    .nearby-card-rig { font-size: 0.82rem; color: #334155; margin-bottom: 0.9rem; flex: 1; }
+    .nearby-btn {
+      display: block;
+      text-align: center;
+      background: #2563eb;
+      color: #ffffff !important;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .nearby-btn:hover { background: #1d4ed8; }
+
+    /* Mobile &amp; Tablet Responsive Overrides (Desktop &gt; 768px Unchanged) */
+    @media (max-width: 768px) {
+      .container {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+      }
+      .article-card {
+        padding: 1.05rem !important;
+      }
+      .article-card h1 {
+        font-size: 1.48rem !important;
+        line-height: 1.26 !important;
+        margin-bottom: 0.85rem !important;
+      }
+      .article-card h2 {
+        font-size: 1.2rem !important;
+        line-height: 1.3 !important;
+      }
+
+      /* Stack Info Table Rows Cleanly on Small Screens */
+      .campground-info-table,
+      .campground-info-table tbody,
+      .campground-info-table tr,
+      .campground-info-table th,
+      .campground-info-table td {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      .campground-info-table tr {
+        border-bottom: 1px solid #e2e8f0;
+      }
+      .campground-info-table tr:last-child {
+        border-bottom: none;
+      }
+      .campground-info-table th {
+        border-bottom: none;
+        padding: 0.55rem 0.85rem 0.25rem;
+        font-size: 0.82rem;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+        color: #475569;
+      }
+      .campground-info-table td {
+        border-bottom: none;
+        padding: 0.25rem 0.85rem 0.65rem;
+        font-size: 0.92rem;
+      }
+
+      /* Tighten Scorecard &amp; Callouts */
+      .scorecard {
+        padding: 0.85rem 1rem !important;
+      }
+      .scorecard ul {
+        padding-left: 1.15rem !important;
+        margin: 0 !important;
+      }
+      .scorecard li {
+        margin-bottom: 0.45rem;
+      }
+      .scorecard li:last-child {
+        margin-bottom: 0;
+      }
+
+      .camp-figure-narrow {
+        max-width: 100%;
+      }
+      .camp-media-grid,
+      .camp-media-grid-1,
+      .camp-media-grid-2,
+      .camp-media-grid-3,
+      .camp-media-grid-4 {
+        grid-template-columns: 1fr;
+      }
+      .camp-hero-img {
+        max-height: 240px;
+      }
+      .camp-hero-badge {
+        width: 66px;
+        top: 10px;
+        right: 10px;
+      }
+      .camp-figcaption {
+        font-size: 0.74rem;
+        padding: 0.4rem 0.65rem;
+      }
+
+      .gear-callout,
+      .pillar-callout-box,
+      .community-box,
+      .featured-hubs-box,
+      .owner-claim-box {
+        padding: 0.85rem 0.95rem;
+      }
+      .pillar-link-card {
+        padding: 0.9rem;
+      }
+      .pillar-links-grid {
+        grid-template-columns: 1fr;
+        gap: 0.85rem;
+      }
+
+      .community-box,
+      .owner-claim-box {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.75rem;
+      }
+
+      /* Put Owner Claim Heading Above Button on Mobile */
+      .owner-claim-box .owner-claim-text {
+        order: 1;
+      }
+      .owner-claim-box .btn-purple-sm {
+        order: 2;
+      }
+
+      .btn-primary-sm,
+      .btn-purple-sm {
+        display: block;
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+        padding: 0.6rem 0.95rem;
+      }
+
+      .featured-hub-link {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.3rem;
+        padding: 0.6rem 0.8rem;
+      }
+      .featured-hub-arrow {
+        margin-left: 0;
+      }
+
+      .nearby-section {
+        margin: 1.5rem auto 2rem;
+      }
+      .nearby-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body data-campground-id=&quot;{{ camp.id }}&quot;&gt;
+  {% include &quot;header.njk&quot; %}
+
+  {% set usedKeys = [] %}
+
+  &lt;div class=&quot;container&quot;&gt;
+    &lt;div class=&quot;article-card&quot;&gt;
+      &lt;nav class=&quot;breadcrumb-nav&quot; aria-label=&quot;Breadcrumb&quot;&gt;
+        &lt;a href=&quot;/&quot;&gt;Home&lt;/a&gt;
+        &lt;span class=&quot;breadcrumb-sep&quot;&gt;&amp;rsaquo;&lt;/span&gt;
+        &lt;a href=&quot;/states/{{ camp.state | lower }}/&quot;&gt;{{ camp.state }} Campgrounds&lt;/a&gt;
+        &lt;span class=&quot;breadcrumb-sep&quot;&gt;&amp;rsaquo;&lt;/span&gt;
+        &lt;span class=&quot;breadcrumb-current&quot;&gt;{{ camp.name }}&lt;/span&gt;
+      &lt;/nav&gt;
+
+      <h1>{{ camp.name }} RV Guide: Rig Clearance, Loop Fit &amp; Toad Maneuverability</h1>
+
+      {% if camp.ownerVerified %}
+      <div class="owner-verified-banner">
+        <div class="owner-verified-header">
+          <span>✔ Owner-Verified Rig Clearance &amp; Approach Profile</span>
+          {% if camp.updatedDate %}
+          <span class="owner-verified-date">Last Verified {{ camp.updatedDate | shortMonthYear }}</span>
+          {% endif %}
+        </div>
+        {% if camp.ownerTip %}
+        <p class="owner-tip-quote"><strong>From the Park Manager:</strong> &ldquo;{{ camp.ownerTip }}&rdquo;</p>
+        {% endif %}
+      </div>
+      {% endif %}
+
+      <table class="campground-info-table">
+        <tr><th>🏕️ Ownership Type</th><td>{{ camp.ownertype }}</td></tr>
+        <tr><th>📍 Physical Address</th><td>{{ camp.address }}</td></tr>
+        <tr><th>🌐 GPS Coordinates</th><td>{{ camp.gps }} ({{ camp.lat }}, {{ camp.lng }})</td></tr>
+        <tr><th>📞 Phone Number</th><td><a href="tel:{{ camp.phone }}">{{ camp.phone }}</a></td></tr>
+        <tr><th>🔗 Official Website</th><td><a href="{{ camp.website }}" target="_blank" rel="noopener">{{ camp.name }}</a></td></tr>
+      </table>
+
+      <hr>
+      <h2>🚚 The Quick Rig-Fit Scorecard</h2>
+      <div class="scorecard">
+        <ul>
+          <li><strong>Max Rig Length:</strong> {{ camp.scorecard.maxRigLength }}</li>
+          <li><strong>Toad Friendliness:</strong> {{ camp.scorecard.toadFriendliness }}</li>
+          <li><strong>Tree Clearance:</strong> {{ camp.scorecard.treeClearance }}</li>
+          <li><strong>Best Big-Rig Loops:</strong> {{ camp.scorecard.bestBigRigLoops }}</li>
+          <li><strong>Best Small-Rig Loops:</strong> {{ camp.scorecard.bestSmallRigLoops }}</li>
+        </ul>
+      </div>
+
+      <hr>
+      <h2>🚧 {{ camp.approach.title or "Approach & Routing Warning" }}</h2>
+      <p>{{ camp.approach.text }}</p>
+
+      {% set approachProducts = products | productsByCategory(["navigation", "safety"], 1, usedKeys) %}
+      {% if approachProducts.length > 0 %}
+        {% set approachProduct = approachProducts[0] %}
+        {% set usedKeys = usedKeys.concat([approachProduct.key]) %}
+        {% set prodUrl = approachProduct.affiliateUrl or approachProduct.url or approachProduct.affiliateLink or approachProduct.link or approachProduct.amazonUrl %}
+        <div class="gear-callout">
+          <div class="gear-callout-header">🧭 {{ approachProduct.title or "Recommended RV Navigation & Safety" }}</div>
+          <div class="gear-callout-body">
+            <strong>Recommended Gear:</strong>
+            {% if prodUrl %}<a href="{{ prodUrl }}" target="_blank" rel="nofollow noopener sponsored">{{ approachProduct.productName or approachProduct.title or approachProduct.name }}</a>{% else %}<strong>{{ approachProduct.productName or approachProduct.title or approachProduct.name }}</strong>{% endif %}
+            {% if approachProduct.description %}&mdash; {{ approachProduct.description }}{% endif %}
+          </div>
+          <p class="gear-disclosure">Note: As an Amazon Associate, we earn from qualifying purchases at no extra cost to you.</p>
+        </div>
+      {% endif %}
+
+      {% set techGuides = [] %}
+      {% for g in guides %}
+        {% if not g.featuredCampgroundIds or g.featuredCampgroundIds.length == 0 %}
+          {% set techGuides = (techGuides.push(g), techGuides) %}
+        {% endif %}
+      {% endfor %}
+
+      {% if techGuides.length > 0 %}
+      {% set shuffledTechGuides = techGuides | shuffle %}
+      <div class="pillar-callout-box">
+        <h3>🛠️ Essential RV Systems &amp; Routing Guides</h3>
+        <p>Before pulling onto regional highways or into tight back-in loops, verify your rig's dimensions, power setup, water protection, and off-grid connectivity against real-world campground limits:</p>
+        <div class="pillar-links-grid">
+          {% set accentColors = ["#2563eb", "#d97706", "#059669", "#7c3aed"] %}
+          {% for tech in shuffledTechGuides %}
+            {% if loop.index0 < 4 %}
+            <a href="/g/{{ tech.slug }}/" class="pillar-link-card">
+              <div>
+                <span class="pillar-link-kicker" style="color: {{ accentColors[loop.index0] }};">Technical Pillar Guide</span>
+                <h4>{{ tech.title }} &rarr;</h4>
+              </div>
+              <p>{{ tech.summary }}</p>
+            </a>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+
+      <hr>
+      <h2>🏕️ Campground Overview &amp; Atmosphere</h2>
+      {% if camp.image %}
+      <figure class="camp-figure">
+        <div class="camp-hero-wrapper">
+          <img class="camp-hero-img" src="{{ camp.image }}" alt="{{ camp.name }} RV campground view in {{ camp.city }}, {{ camp.state }}" onerror="this.closest('figure').style.display='none'">
+          {% if camp.ownerVerified %}
+          <img class="camp-hero-badge" src="/images/owner-verified-badge.svg" alt="{{ camp.name }} Owner Verified Campground Badge">
+          {% endif %}
+        </div>
+        <figcaption class="camp-figcaption">{{ camp.name }} in {{ camp.city }}, {{ camp.state }}</figcaption>
+      </figure>
+      {% endif %}
+      <p>{{ camp.content.overview }}</p>
+
+      {% set overviewProducts = products | productsByCategory(["electrical", "water", "leveling", "connectivity"], 1, usedKeys) %}
+      {% if overviewProducts.length > 0 %}
+        {% set contentProduct = overviewProducts[0] %}
+        {% set usedKeys = usedKeys.concat([contentProduct.key]) %}
+        {% set prodUrl = contentProduct.affiliateUrl or contentProduct.url or contentProduct.affiliateLink or contentProduct.link or contentProduct.amazonUrl %}
+        <div class="gear-callout">
+          <div class="gear-callout-header">🛠️ {{ contentProduct.title or "Recommended Campsite Gear" }}</div>
+          <div class="gear-callout-body">
+            <strong>Recommended Gear:</strong>
+            {% if prodUrl %}<a href="{{ prodUrl }}" target="_blank" rel="nofollow noopener sponsored">{{ contentProduct.productName or contentProduct.title or contentProduct.name }}</a>{% else %}<strong>{{ contentProduct.productName or contentProduct.title or contentProduct.name }}</strong>{% endif %}
+            {% if contentProduct.description %}&mdash; {{ contentProduct.description }}{% endif %}
+          </div>
+          <p class="gear-disclosure">Note: As an Amazon Associate, we earn from qualifying purchases at no extra cost to you.</p>
+        </div>
+      {% endif %}
+
+      {% if camp.content.loopC %}<p><strong>Big-Rig &amp; Full-Hookup Loops:</strong> {{ camp.content.loopC }}</p>{% endif %}
+      {% if camp.content.loopsAB %}<p><strong>Wooded &amp; Small-Rig Loops:</strong> {{ camp.content.loopsAB }}</p>{% endif %}
+
+      {% set map1Url = (camp.mapImage or "") | trim %}
+      {% set map2Url = (camp.mapImage2 or "") | trim %}
+      {% set hasMap1 = true if map1Url else false %}
+      {% set hasMap2 = true if map2Url else false %}
+      {% set rfGuideUrl = (camp.rfguide or "") | trim %}
+      {% set hasGuide = true if (rfGuideUrl and (rfGuideUrl.startsWith("http://") or rfGuideUrl.startsWith("https://") or rfGuideUrl.startsWith("/"))) else false %}
+      {% set ptPinUrl = (camp.ptlink or "") | trim %}
+      {% set hasPtLink = true if (ptPinUrl and (ptPinUrl.startsWith("http://") or ptPinUrl.startsWith("https://"))) else false %}
+      {% set rawVideo = (camp.approachVideo or "") | trim %}
+      {% set ytId = "" %}
+      {% if rawVideo %}
+        {% if "youtu.be/" in rawVideo %}
+          {% set ytId = rawVideo.split("youtu.be/")[1].split("?")[0].split("&")[0].split("/")[0].split("#")[0] | trim %}
+        {% elif "/shorts/" in rawVideo %}
+          {% set ytId = rawVideo.split("/shorts/")[1].split("?")[0].split("&")[0].split("/")[0].split("#")[0] | trim %}
+        {% elif "/embed/" in rawVideo %}
+          {% set ytId = rawVideo.split("/embed/")[1].split("?")[0].split("&")[0].split("/")[0].split("#")[0] | trim %}
+        {% elif "v=" in rawVideo %}
+          {% set ytId = rawVideo.split("v=")[1].split("&")[0].split("?")[0].split("/")[0].split("#")[0] | trim %}
+        {% elif rawVideo.length == 11 and " " not in rawVideo and "/" not in rawVideo and "?" not in rawVideo %}
+          {% set ytId = rawVideo %}
+        {% endif %}
+        {% if ytId.length != 11 %}
+          {% set ytId = "" %}
+        {% endif %}
+      {% endif %}
+      {% set hasVideo = true if ytId else false %}
+      {% set hasAnyMap = true if (hasMap1 or hasMap2) else false %}
+      {% set mapLabel = "Maps" if (hasMap1 and hasMap2) else "Map" %}
+      {% set mediaCount = (1 if hasMap1 else 0) + (1 if hasMap2 else 0) + (1 if hasGuide else 0) + (1 if hasVideo else 0) %}
+      {% if mediaCount > 0 %}
+      <hr>
+      <h2>{% if hasAnyMap and hasGuide and hasVideo %}🗺️ Campground {{ mapLabel }}, Guide &amp; Video{% elif hasAnyMap and hasGuide %}🗺️ Campground {{ mapLabel }} &amp; Quick Guide{% elif hasAnyMap and hasVideo %}🗺️ Campground {{ mapLabel }} &amp; Approach Video{% elif hasGuide and hasVideo %}📌 Rig-Fit Quick Guide &amp; Approach Video{% elif hasAnyMap %}🗺️ Official Campground Layout {{ mapLabel }}{% elif hasGuide %}📌 Rig-Fit Quick Guide{% else %}🎥 Approach Video{% endif %}</h2>
+      <div class="camp-media-grid camp-media-grid-{{ mediaCount }}">
+        {% if hasMap1 %}
+        <figure class="camp-figure">
+          <img class="camp-map-img" src="{{ map1Url }}" alt="{{ camp.name }} official campground layout map{% if hasMap2 %} page 1{% endif %} in {{ camp.city }}, {{ camp.state }}" loading="lazy" onerror="this.closest('figure').style.display='none'">
+          <figcaption class="camp-figcaption">{{ camp.name }} Official Campground Map{% if hasMap2 %} (Page 1){% endif %}</figcaption>
+        </figure>
+        {% endif %}
+        {% if hasMap2 %}
+        <figure class="camp-figure">
+          <img class="camp-map-img" src="{{ map2Url }}" alt="{{ camp.name }} official campground layout map page 2 in {{ camp.city }}, {{ camp.state }}" loading="lazy" onerror="this.closest('figure').style.display='none'">
+          <figcaption class="camp-figcaption">{{ camp.name }} Official Campground Map (Page 2)</figcaption>
+        </figure>
+        {% endif %}
+        {% if hasGuide %}
+        <figure class="camp-figure{% if mediaCount == 1 %} camp-figure-narrow{% endif %}">
+          <img
+            class="rfguide-img"
+            src="{{ rfGuideUrl }}"
+            alt="{{ camp.name }} RV Rig-Fit Quick Guide infographic for {{ camp.city }}, {{ camp.state }}"
+            loading="lazy"
+            onerror="this.closest('figure').style.display='none'"
+          >
+          <figcaption class="camp-figcaption{% if not hasPtLink %} camp-figcaption-center{% endif %}">
+            <span>{{ camp.name }} &mdash; Rig-Fit Quick Guide</span>
+            {% if hasPtLink %}
+            <a href="{{ ptPinUrl }}" target="_blank" rel="noopener noreferrer" class="rfguide-pt-link">📌 Save on Pinterest</a>
+            {% endif %}
+          </figcaption>
+        </figure>
+        {% endif %}
+        {% if hasVideo %}
+        <figure class="camp-figure">
+          <div class="camp-video-wrapper">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/{{ ytId }}"
+              title="{{ camp.name }} RV approach video"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <figcaption class="camp-figcaption">{{ camp.name }} &mdash; Approach Video</figcaption>
+        </figure>
+        {% endif %}
+      </div>
+      {% endif %}
+
+      <hr>
+      <h2>🚗 Toad Unhook Strategy</h2>
+      <p>{{ camp.toadStrategy.text or camp.toadStrategy }}</p>
+
+      {% set toadProducts = products | productsByCategory("towing", 1, usedKeys) %}
+      {% if toadProducts.length > 0 %}
+        {% set toadProduct = toadProducts[0] %}
+        {% set usedKeys = usedKeys.concat([toadProduct.key]) %}
+        {% set prodUrl = toadProduct.affiliateUrl or toadProduct.url or toadProduct.affiliateLink or toadProduct.link or toadProduct.amazonUrl %}
+        <div class="gear-callout">
+          <div class="gear-callout-header">📷 {{ toadProduct.title or "Recommended Towing & Blind-Spot Gear" }}</div>
+          <div class="gear-callout-body">
+            <strong>Recommended Gear:</strong>
+            {% if prodUrl %}<a href="{{ prodUrl }}" target="_blank" rel="nofollow noopener sponsored">{{ toadProduct.productName or toadProduct.title or toadProduct.name }}</a>{% else %}<strong>{{ toadProduct.productName or toadProduct.title or toadProduct.name }}</strong>{% endif %}
+            {% if toadProduct.description %}&mdash; {{ toadProduct.description }}{% endif %}
+          </div>
+          <p class="gear-disclosure">Note: As an Amazon Associate, we earn from qualifying purchases at no extra cost to you.</p>
+        </div>
+      {% endif %}
+
+      <hr>
+      <div class="community-box">
+        <div class="community-box-text">
+          <h3>📣 RVer Community Intelligence: Help Us Keep This Updated!</h3>
+          <p>Recently stayed at {{ camp.name }}? Share updated branch clearances or approach route notes.</p>
+        </div>
+        <a href="/submit/?campground={{ camp.id }}" class="btn-primary-sm">+ Submit a Ground-Truth Update</a>
+      </div>
+
+      {% set matchingGuides = guides | guidesForCamp(camp.id) %}
+      {% if matchingGuides.length > 0 %}
+      <div class="featured-hubs-box">
+        <div class="featured-hubs-header">
+          <h3>🗺️ Featured in Regional Hub Guides</h3>
+          <span>This campground is curated in our regional RV trip &amp; route guides:</span>
+        </div>
+        {% for guide in matchingGuides %}
+        <a href="/g/{{ guide.slug or guide.id }}/" class="featured-hub-link">
+          <span>{{ guide.title }}</span>
+          <span class="featured-hub-arrow">Explore Guide &rarr;</span>
+        </a>
+        {% endfor %}
+      </div>
+      {% endif %}
+
+      <div class="owner-claim-box">
+        {% if camp.ownerVerified %}
+        <a href="/widget-generator/?id={{ camp.id }}" class="btn-purple-sm">Update Listing &amp; Get Badge</a>
+        <div class="owner-claim-text">
+          <h3>✔ Verified Owner Portal</h3>
+          <p>Keep your seasonal road clearances, loop specs, and park manager tips fresh—or grab your embeddable RigFitRV Verified badge.</p>
+        </div>
+        {% else %}
+        <a href="/widget-generator/?id={{ camp.id }}" class="btn-purple-sm">Claim &amp; Highlight Your Campground</a>
+        <div class="owner-claim-text">
+          <h3>🏢 Own or Manage This Campground?</h3>
+          <p>Claim your official RigFitRV listing to verify site dimensions, update seasonal amenities, and highlight big-rig friendly loops.</p>
+        </div>
+        {% endif %}
+      </div>
+    </div>
+
+    {% set closestCamps = campgrounds | nearbyCamps(camp, 2) %}
+    {% if closestCamps.length > 0 %}
+    <div class="nearby-section">
+      <h2>Nearby Rig-Fit Guides</h2>
+      <p>Closest verified big-rig campgrounds near {{ camp.city }}, {{ camp.state }}</p>
+      <div class="nearby-grid">
+        {% for other in closestCamps %}
+        <div class="nearby-card">
+          <span class="nearby-dist-badge">{{ other.distanceMiles }} mi away</span>
+          <img src="{{ other.image or '/images/' + other.id + '.jpg' }}" alt="{{ other.name }} RV campground in {{ other.city }}, {{ other.state }}" onerror="this.style.display='none'">
+          <div class="nearby-card-body">
+            <h3>{{ other.name }}</h3>
+            <div class="nearby-card-meta">{{ other.city }}, {{ other.state }}</div>
+            <div class="nearby-card-rig"><strong>Max Length:</strong> {{ other.scorecard.maxRigLength }}</div>
+            <a href="/c/{{ other.id }}/" class="nearby-btn">View Rig-Fit Guide</a>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+  &lt;/div&gt;
+
+  {% include "footer.njk" %}
+&lt;/body&gt;
+&lt;/html&gt;
