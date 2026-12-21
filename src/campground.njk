@@ -274,33 +274,42 @@ permalink: "c/{{ camp.id }}/index.html"
       text-decoration: underline;
     }
 
-    /* Responsive Media Grid (Maps, Infographic & Approach Video) */
-    .camp-media-grid {
+    /* Responsive Two-Row Media Section (Maps Row + Guide & Video Row) */
+    .camp-media-section {
+      margin: 1.15rem 0 1.25rem;
+    }
+    .camp-maps-grid,
+    .camp-guide-video-grid {
       display: grid;
       gap: 1rem;
-      margin: 1.15rem 0 1.25rem;
       align-items: start;
     }
-    .camp-media-grid-1 {
+    .camp-maps-grid-1,
+    .camp-guide-video-grid-1 {
       grid-template-columns: 1fr;
     }
-    .camp-media-grid-2 {
+    .camp-maps-grid-2,
+    .camp-guide-video-grid-2 {
       grid-template-columns: repeat(2, 1fr);
     }
-    .camp-media-grid-3 {
-      grid-template-columns: repeat(3, 1fr);
+    .camp-guide-video-row-spaced {
+      margin-top: 20px;
     }
-    .camp-media-grid-4 {
-      grid-template-columns: repeat(2, 1fr);
-    }
-    .camp-media-grid .camp-figure {
+    .camp-media-section .camp-figure {
       margin: 0;
+    }
+    .camp-media-single-portrait {
+      max-width: 460px;
+      margin: 0 auto !important;
     }
     .camp-video-wrapper {
       position: relative;
       width: 100%;
       aspect-ratio: 16 / 9;
       background: #0f172a;
+    }
+    .camp-video-wrapper-short {
+      aspect-ratio: 9 / 16;
     }
     .camp-video-wrapper iframe {
       position: absolute;
@@ -657,12 +666,16 @@ permalink: "c/{{ camp.id }}/index.html"
       .camp-figure-narrow {
         max-width: 100%;
       }
-      .camp-media-grid,
-      .camp-media-grid-1,
-      .camp-media-grid-2,
-      .camp-media-grid-3,
-      .camp-media-grid-4 {
+      .camp-maps-grid,
+      .camp-maps-grid-1,
+      .camp-maps-grid-2,
+      .camp-guide-video-grid,
+      .camp-guide-video-grid-1,
+      .camp-guide-video-grid-2 {
         grid-template-columns: 1fr;
+      }
+      .camp-media-single-portrait {
+        max-width: 100%;
       }
       .camp-hero-img {
         max-height: 240px;
@@ -874,11 +887,13 @@ permalink: "c/{{ camp.id }}/index.html"
       {% set map2Url = (camp.mapImage2 or "") | trim %}
       {% set hasMap1 = true if map1Url else false %}
       {% set hasMap2 = true if map2Url else false %}
+      {% set mapCount = (1 if hasMap1 else 0) + (1 if hasMap2 else 0) %}
       {% set rfGuideUrl = (camp.rfguide or "") | trim %}
       {% set hasGuide = true if (rfGuideUrl and (rfGuideUrl.startsWith("http://") or rfGuideUrl.startsWith("https://") or rfGuideUrl.startsWith("/"))) else false %}
       {% set ptPinUrl = (camp.ptlink or "") | trim %}
       {% set hasPtLink = true if (ptPinUrl and (ptPinUrl.startsWith("http://") or ptPinUrl.startsWith("https://"))) else false %}
       {% set rawVideo = (camp.approachVideo or "") | trim %}
+      {% set isShort = true if "/shorts/" in rawVideo else false %}
       {% set ytId = "" %}
       {% if rawVideo %}
         {% if "youtu.be/" in rawVideo %}
@@ -897,56 +912,65 @@ permalink: "c/{{ camp.id }}/index.html"
         {% endif %}
       {% endif %}
       {% set hasVideo = true if ytId else false %}
-      {% set hasAnyMap = true if (hasMap1 or hasMap2) else false %}
-      {% set mapLabel = "Maps" if (hasMap1 and hasMap2) else "Map" %}
-      {% set mediaCount = (1 if hasMap1 else 0) + (1 if hasMap2 else 0) + (1 if hasGuide else 0) + (1 if hasVideo else 0) %}
+      {% set gvCount = (1 if hasGuide else 0) + (1 if hasVideo else 0) %}
+      {% set hasAnyMap = true if mapCount > 0 else false %}
+      {% set mapLabel = "Maps" if mapCount == 2 else "Map" %}
+      {% set mediaCount = mapCount + gvCount %}
       {% if mediaCount > 0 %}
       <hr>
       <h2>{% if hasAnyMap and hasGuide and hasVideo %}🗺️ Campground {{ mapLabel }}, Guide &amp; Video{% elif hasAnyMap and hasGuide %}🗺️ Campground {{ mapLabel }} &amp; Quick Guide{% elif hasAnyMap and hasVideo %}🗺️ Campground {{ mapLabel }} &amp; Approach Video{% elif hasGuide and hasVideo %}📌 Rig-Fit Quick Guide &amp; Approach Video{% elif hasAnyMap %}🗺️ Official Campground Layout {{ mapLabel }}{% elif hasGuide %}📌 Rig-Fit Quick Guide{% else %}🎥 Approach Video{% endif %}</h2>
-      <div class="camp-media-grid camp-media-grid-{{ mediaCount }}">
-        {% if hasMap1 %}
-        <figure class="camp-figure">
-          <img class="camp-map-img" src="{{ map1Url }}" alt="{{ camp.name }} official campground layout map{% if hasMap2 %} page 1{% endif %} in {{ camp.city }}, {{ camp.state }}" loading="lazy" onerror="this.closest('figure').style.display='none'">
-          <figcaption class="camp-figcaption">{{ camp.name }} Official Campground Map{% if hasMap2 %} (Page 1){% endif %}</figcaption>
-        </figure>
+      <div class="camp-media-section">
+        {% if hasAnyMap %}
+        <div class="camp-maps-grid camp-maps-grid-{{ mapCount }}">
+          {% if hasMap1 %}
+          <figure class="camp-figure">
+            <img class="camp-map-img" src="{{ map1Url }}" alt="{{ camp.name }} official campground layout map{% if hasMap2 %} page 1{% endif %} in {{ camp.city }}, {{ camp.state }}" loading="lazy" onerror="this.closest('figure').style.display='none'">
+            <figcaption class="camp-figcaption">{{ camp.name }} Official Campground Map{% if hasMap2 %} (Page 1){% endif %}</figcaption>
+          </figure>
+          {% endif %}
+          {% if hasMap2 %}
+          <figure class="camp-figure">
+            <img class="camp-map-img" src="{{ map2Url }}" alt="{{ camp.name }} official campground layout map page 2 in {{ camp.city }}, {{ camp.state }}" loading="lazy" onerror="this.closest('figure').style.display='none'">
+            <figcaption class="camp-figcaption">{{ camp.name }} Official Campground Map (Page 2)</figcaption>
+          </figure>
+          {% endif %}
+        </div>
         {% endif %}
-        {% if hasMap2 %}
-        <figure class="camp-figure">
-          <img class="camp-map-img" src="{{ map2Url }}" alt="{{ camp.name }} official campground layout map page 2 in {{ camp.city }}, {{ camp.state }}" loading="lazy" onerror="this.closest('figure').style.display='none'">
-          <figcaption class="camp-figcaption">{{ camp.name }} Official Campground Map (Page 2)</figcaption>
-        </figure>
-        {% endif %}
-        {% if hasGuide %}
-        <figure class="camp-figure{% if mediaCount == 1 %} camp-figure-narrow{% endif %}">
-          <img
-            class="rfguide-img"
-            src="{{ rfGuideUrl }}"
-            alt="{{ camp.name }} RV Rig-Fit Quick Guide infographic for {{ camp.city }}, {{ camp.state }}"
-            loading="lazy"
-            onerror="this.closest('figure').style.display='none'"
-          >
-          <figcaption class="camp-figcaption{% if not hasPtLink %} camp-figcaption-center{% endif %}">
-            <span>{{ camp.name }} &mdash; Rig-Fit Quick Guide</span>
-            {% if hasPtLink %}
-            <a href="{{ ptPinUrl }}" target="_blank" rel="noopener noreferrer" class="rfguide-pt-link">📌 Save on Pinterest</a>
-            {% endif %}
-          </figcaption>
-        </figure>
-        {% endif %}
-        {% if hasVideo %}
-        <figure class="camp-figure">
-          <div class="camp-video-wrapper">
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/{{ ytId }}"
-              title="{{ camp.name }} RV approach video"
+        {% if gvCount > 0 %}
+        <div class="camp-guide-video-grid camp-guide-video-grid-{{ gvCount }}{% if hasAnyMap %} camp-guide-video-row-spaced{% endif %}">
+          {% if hasGuide %}
+          <figure class="camp-figure{% if gvCount == 1 %} camp-media-single-portrait{% endif %}">
+            <img
+              class="rfguide-img"
+              src="{{ rfGuideUrl }}"
+              alt="{{ camp.name }} RV Rig-Fit Quick Guide infographic for {{ camp.city }}, {{ camp.state }}"
               loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
-          </div>
-          <figcaption class="camp-figcaption">{{ camp.name }} &mdash; Approach Video</figcaption>
-        </figure>
+              onerror="this.closest('figure').style.display='none'"
+            >
+            <figcaption class="camp-figcaption{% if not hasPtLink %} camp-figcaption-center{% endif %}">
+              <span>{{ camp.name }} &mdash; Rig-Fit Quick Guide</span>
+              {% if hasPtLink %}
+              <a href="{{ ptPinUrl }}" target="_blank" rel="noopener noreferrer" class="rfguide-pt-link">📌 Save on Pinterest</a>
+              {% endif %}
+            </figcaption>
+          </figure>
+          {% endif %}
+          {% if hasVideo %}
+          <figure class="camp-figure{% if gvCount == 1 and isShort %} camp-media-single-portrait{% endif %}">
+            <div class="camp-video-wrapper{% if isShort %} camp-video-wrapper-short{% endif %}">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/{{ ytId }}"
+                title="{{ camp.name }} RV approach video"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <figcaption class="camp-figcaption">{{ camp.name }} &mdash; Approach Video</figcaption>
+          </figure>
+          {% endif %}
+        </div>
         {% endif %}
       </div>
       {% endif %}
