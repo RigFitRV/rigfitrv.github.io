@@ -191,6 +191,16 @@ eleventyExcludeFromCollections: true
       border-radius: 4px;
       margin-left: 0.35rem;
     }
+    .badge-noguide {
+      display: inline-block;
+      padding: 0.06rem 0.42rem;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: #3730a3;
+      background: #e0e7ff;
+      border-radius: 4px;
+      margin-left: 0.35rem;
+    }
 
     /* Mobile & Tablet Responsive Overrides (Desktop > 768px Unchanged) */
     @media (max-width: 768px) {
@@ -258,6 +268,7 @@ eleventyExcludeFromCollections: true
   {# Separate Regional Guides vs. Technical Guides #}
   {% set regionalGuides = [] %}
   {% set technicalGuides = [] %}
+  {% set guidedCampgroundIds = [] %}
   {% if guides %}
     {% for guide in guides %}
       {% set gType = (guide.type or guide.category or "") | lower %}
@@ -266,6 +277,13 @@ eleventyExcludeFromCollections: true
         {% set technicalGuides = (technicalGuides.push(guide), technicalGuides) %}
       {% else %}
         {% set regionalGuides = (regionalGuides.push(guide), regionalGuides) %}
+      {% endif %}
+      {% if guide.featuredCampgroundIds %}
+        {% for gid in guide.featuredCampgroundIds %}
+          {% if gid and (gid not in guidedCampgroundIds) %}
+            {% set guidedCampgroundIds = (guidedCampgroundIds.push(gid), guidedCampgroundIds) %}
+          {% endif %}
+        {% endfor %}
       {% endif %}
     {% endfor %}
   {% endif %}
@@ -280,6 +298,7 @@ eleventyExcludeFromCollections: true
   {% set npsCount = 0 %}
   {% set otherTypeCount = 0 %}
   {% set withMapCount = 0 %}
+  {% set inGuideCount = 0 %}
 
   {% for camp in allCampgrounds %}
     {% if camp.state and (camp.state not in statesList) %}
@@ -306,9 +325,13 @@ eleventyExcludeFromCollections: true
     {% if camp.mapImage %}
       {% set withMapCount = withMapCount + 1 %}
     {% endif %}
+    {% if camp.id in guidedCampgroundIds %}
+      {% set inGuideCount = inGuideCount + 1 %}
+    {% endif %}
   {% endfor %}
   {% set sortedStates = statesList | sort %}
   {% set missingMapCount = totalCampgrounds - withMapCount %}
+  {% set missingGuideCount = totalCampgrounds - inGuideCount %}
 
   <main class="container stats-main">
     <div class="article-card stats-article">
@@ -382,6 +405,10 @@ eleventyExcludeFromCollections: true
             <td>Listings with Custom Approach Map Image</td>
             <td class="stats-num">{{ withMapCount }} / {{ totalCampgrounds }}</td>
           </tr>
+          <tr>
+            <td>Listings Featured in a Guide</td>
+            <td class="stats-num">{{ inGuideCount }} / {{ totalCampgrounds }}</td>
+          </tr>
         </tbody>
       </table>
 
@@ -427,6 +454,7 @@ eleventyExcludeFromCollections: true
       <div class="audit-filter-bar" role="group" aria-label="Filter directory list">
         <button type="button" class="audit-filter-btn active" onclick="filterStatsList('all', this)">All ({{ totalCampgrounds }})</button>
         <button type="button" class="audit-filter-btn" onclick="filterStatsList('nomap', this)">No Approach Map ({{ missingMapCount }})</button>
+        <button type="button" class="audit-filter-btn" onclick="filterStatsList('noguide', this)">Not in a Guide ({{ missingGuideCount }})</button>
         <button type="button" class="audit-filter-btn" onclick="filterStatsList('verified', this)">Owner-Verified ({{ verifiedCount }})</button>
       </div>
 
@@ -455,13 +483,14 @@ eleventyExcludeFromCollections: true
           <ul class="stats-list">
             {% for camp in allCampgrounds | sort(false, false, "name") %}
               {% if camp.state == st %}
-                <li class="camp-audit-item" data-verified="{{ 'true' if camp.ownerVerified else 'false' }}" data-nomap="{{ 'false' if camp.mapImage else 'true' }}">
+                <li class="camp-audit-item" data-verified="{{ 'true' if camp.ownerVerified else 'false' }}" data-nomap="{{ 'false' if camp.mapImage else 'true' }}" data-noguide="{{ 'false' if (camp.id in guidedCampgroundIds) else 'true' }}">
                   <a href="/c/{{ camp.id }}/">{{ camp.name }}</a>
                   <span style="color: #64748b; font-size: 0.85rem;">
                     &mdash; {{ camp.city }}, {{ camp.state }} ({{ camp.ownertype }})
                   </span>
                   {% if camp.ownerVerified %}<span class="badge-verified">Owner-Verified</span>{% endif %}
                   {% if not camp.mapImage %}<span class="badge-nomap">No Map</span>{% endif %}
+                  {% if camp.id not in guidedCampgroundIds %}<span class="badge-noguide">No Guide</span>{% endif %}
                 </li>
               {% endif %}
             {% endfor %}
@@ -484,9 +513,11 @@ eleventyExcludeFromCollections: true
         group.querySelectorAll('.camp-audit-item').forEach(item => {
           const isVerified = item.getAttribute('data-verified') === 'true';
           const isNoMap = item.getAttribute('data-nomap') === 'true';
+          const isNoGuide = item.getAttribute('data-noguide') === 'true';
           const show =
             mode === 'all' ||
             (mode === 'nomap' && isNoMap) ||
+            (mode === 'noguide' && isNoGuide) ||
             (mode === 'verified' && isVerified);
           item.style.display = show ? '' : 'none';
           if (show) visibleInGroup++;
