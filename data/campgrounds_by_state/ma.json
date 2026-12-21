@@ -1,5 +1,45 @@
 [
   {
+  "id": "normandy-farms-campground",
+  "name": "Normandy Farms Family Camping Resort",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-21",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "MA",
+  "city": "Foxborough",
+  "featured": true,
+  "lat": 42.0414,
+  "lng": -71.2812,
+  "image": "/images/normandy-farms-campground.jpg",
+  "mapImage": "/images/normandy-farms-campground-map.jpg",
+  "address": "72 West Street, Foxborough, MA 02035",
+  "gps": "42.0414° N, 71.2812° W",
+  "phone": "+1 (866) 673-2767",
+  "website": "https://www.normandyfarms.com/",
+  "summary": "Premier 100+ acre, 400-site independent family-owned campground between Boston, Providence, and Cape Cod with paved interior roads, 50-amp full-hookup pull-throughs, and easy I-495/I-95 access.",
+  "scorecard": {
+    "maxRigLength": "Up to 45 ft+ (accommodates largest manufactured coaches)",
+    "toadFriendliness": "Moderate to Good (2-vehicle max per site; no car dollies or trailers on pads; no early-arrival holding area)",
+    "treeClearance": "Mixed / Wooded Resort (sunny open pull-throughs; mature canopy shade in older wooded sections)",
+    "bestBigRigLoops": "Premium 50A full-hookup pull-through sites (blocks 101-1506)",
+    "bestSmallRigLoops": "Basic/Basic Upgraded water-and-electric wooded sections and rental clusters"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "From Providence/South (I-95 N): Take Exit 12B to I-495 N, then Exit 36A to Route 1 N for 1 mile, and turn right onto Thurston Street (1.4 miles to the resort on the right). From Boston/North (I-93 S / I-95 S): PROPANE WARNING — transporting propane is prohibited through Boston tunnels; bypass downtown via I-95 S to Exit 19, take Route 1 S for 6.7 miles, and turn left onto Thurston Street (1.4 miles to the resort on the right). From I-90 (Mass Pike)/West: Take I-495 S to Exit 36A, Route 1 N 1 mile, right onto Thurston Street. During Patriots games or Gillette Stadium concerts, take I-95 Exit 13A (Mansfield) to Forbes Blvd, right on Chauncy St / MA-106, right on North Grove St, and cross South St onto West St."
+  },
+  "toadStrategy": {
+    "text": "Arrive no earlier than 3:00 PM check-in — Normandy Farms has no early-arrival holding area. Strict 9 MPH speed limit inside the park; private golf carts, ATVs, and motorized scooters are not permitted. Because there is a 2-vehicle max per site and no car dollies or utility trailers allowed on pads, flat-tow setups should unhook cleanly at the pad or confirm temporary parking with the front office if using a dolly."
+  },
+  "content": {
+    "overview": "Established on a farm dating back to 1759 and operating as a campground since 1971, Normandy Farms spans 100+ wooded acres roughly 30 minutes from Boston, Providence, and Cape Cod. Open April 1 through November 15 (check-in 3:00 PM, check-out 12:00 PM), the resort features roughly 400 paved-road sites, 4 pools (including indoor heated), jacuzzi/sauna, fitness center, bike park, disc golf, dog park, camp store, and top-rated bathhouses.",
+    "loopC": "Paved interior roads serve Premium 50-amp full-hookup sites (water, sewer, cable, 20/30/50A) across blocks 101-1506, including sunny, wide pull-through pads built for 40-45 ft+ Class A coaches and large fifth-wheels.",
+    "loopsAB": "Full-hookup 30A, Basic Upgraded (water/cable/30A or 50A), Basic (water/electric), and tent sites sit under taller mature tree cover, alongside dedicated Safari Tent, Cabin/A-Frame, and Yurt rental clusters."
+  }
+},
+  {
   "id": "nickerson-state-park",
   "name": "Nickerson State Park",
   "ownertype": "State Park",
