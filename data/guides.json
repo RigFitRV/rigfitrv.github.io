@@ -1,4 +1,47 @@
 [
+    {
+    "id": "ny-state-parkways-rv-avoid-guide",
+    "slug": "ny-state-parkways-rv-avoid",
+    "eyebrow": "Technical RV Routing Guide • New York",
+    "title": "New York State Parkways You Must Avoid in an RV",
+    "subtitle": "Low Bridge Clearances, Legal Restrictions &amp; Big-Rig Safe Alternates",
+    "lead": "Know which New York State, NYC, and Long Island parkways drop under 9 feet, why car GPS units route big rigs onto them, and which interstates to use instead.",
+    "region": "New York",
+    "state": "NY",
+    "image": "/images/ny-state-parkways-rv-avoid-guide.jpeg",
+    "rfguide": "/images/ny-state-parkways-rv-guide.jpg",
+    "ptlink": "",
+    "summary": "Verified New York State and NYC parkway restrictions for motorhomes, travel trailers, and fifth wheels, including documented low bridge clearances, prohibited parkways, and safe interstate alternate routes.",
+    "featuredCampgroundIds": [],
+    "introHtml": "<h2>🛣️ Why New York Parkways Trap Big Rigs</h2><p>New York's downstate, Long Island, and Hudson Valley parkway network was built in the early 20th century for passenger cars, not modern motorhomes or fifth wheels. Many overhead stone-arch bridges carry posted warnings as low as 6'11&quot; and documented clearances under 9 feet, leaving zero margin for Class A, Class C, Super C, or tall travel trailers.</p><p>Standard car navigation apps routinely push drivers onto parkways to shave minutes off a trip. Treat the entire downstate, Westchester, and Long Island parkway network as off-limits for big rigs.</p><hr><h2>🚧 Parkways &amp; Documented Low Clearances</h2><ul><li><strong>Southern State Parkway (Long Island):</strong> Fletcher Ave at 8'2&quot;, Cross Island Pkwy junction at 8'4&quot;, Franklin Ave at 8'8&quot;, and Eagle Ave at 8'11&quot;.</li><li><strong>Northern State Parkway (Long Island):</strong> NY-25B at 8'9&quot;, NY-107 and I.U. Willets Rd at 9'3&quot;.</li><li><strong>Saw Mill River Parkway (Westchester):</strong> Route 984 at 8'11&quot;.</li><li><strong>Bronx River Parkway (Bronx &amp; Westchester):</strong> Park Ave Viaduct at 9'8&quot;, Tuckahoe Rd at 9'10&quot;.</li><li><strong>NYC Parkway System (No Trucks / Commercial Rigs):</strong> Belt Parkway, Cross Island Parkway, Grand Central Parkway (most sections), Henry Hudson Parkway (north of 59th St), Hutchinson River Parkway, Jackie Robinson Parkway, Mosholu Parkway, Pelham Parkway, Ocean Parkway, FDR Drive, and Korean War Veterans Parkway.</li><li><strong>Hudson Valley &amp; Westchester:</strong> Avoid Taconic State Parkway, Cross County Parkway, Bear Mountain Parkway, Long Mountain Parkway, and Lake Welch Parkway.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Run a dedicated RV GPS set to your exact loaded height, length, and weight before crossing into New York City, Westchester, or Long Island. Add 6 to 12 inches of safety buffer above your highest AC shroud, vent lid, or Starlink mount.</blockquote>",
+    "utilityHtml": "<h2>🚨 Safe Alternates &amp; Emergency Protocol</h2><ul><li><strong>North–South through Hudson Valley &amp; NYC Metro:</strong> Stay on I-87 (NY State Thruway), I-95, or I-684 for commercial-grade bridge clearances and full shoulders.</li><li><strong>Westchester &amp; Lower Hudson Crossings:</strong> Use I-287 (Mario Cuomo Bridge) or I-84 instead of Cross County or Bear Mountain Parkways.</li><li><strong>Long Island Access:</strong> Use I-495 (Long Island Expressway) exclusively and verify local surface street clearances past your exit.</li><li><strong>If You Enter a Parkway by Mistake:</strong> Never try to clear an upcoming low bridge or back down an entrance ramp. Pull safely onto the shoulder, turn on your hazard lights, set warning triangles if safe, and call 911 for police escort off the parkway.</li></ul>",
+    "qa": [
+      {
+        "q": "Can a motorhome or travel trailer legally drive on New York State parkways?",
+        "a": "Commercial vehicles, trucks, and tractor-trailers are prohibited on New York City and state parkways, and posted height restrictions as low as 6'11\" effectively exclude almost all motorhomes, fifth wheels, and tall travel trailers. Treat the entire downstate, Westchester, and Long Island parkway network as off-limits for big rigs."
+      },
+      {
+        "q": "What is the lowest bridge clearance on New York parkways?",
+        "a": "Official NYC and state parkway warnings cite posted clearances as low as 6'11\", with documented NYSDOT bridge clearances including 8'2\" on the Southern State Parkway (Fletcher Ave), 8'9\" on the Northern State Parkway (NY-25B), 8'11\" on the Saw Mill River Parkway, and 9'8\" on the Bronx River Parkway."
+      },
+      {
+        "q": "What is the safest big-rig route across Long Island or around New York City?",
+        "a": "Use I-495 (Long Island Expressway) on Long Island, I-87 (NY State Thruway) and I-684 for north-south Hudson Valley travel, I-95 along the coast, and I-287 or I-84 for east-west crossings."
+      },
+      {
+        "q": "What should I do if I accidentally enter a New York parkway in my RV?",
+        "a": "Do not try to make it under the next overpass or back down a ramp in traffic. Pull onto the shoulder as far right as safely possible, turn on your hazard lights, set warning triangles if safe, and call 911 for police escort off the parkway."
+      }
+    ],
+    "recommendedGearKeys": [
+      "garmin-rv-890",
+      "rv-tpms-system",
+      "rvibrake3-auxiliary-brake"
+    ],
+    "gearNote": "Set your dedicated RV GPS dimensions before approaching New York City, Westchester, or Long Island, and double-check tire pressures and braking hardware ahead of heavy interstate detours.",
+    "updatePrompt": "Spotted a new bridge height posting, detour, or entrance warning sign on a New York parkway?",
+    "publishedDate": "2026-12-22"
+  },
   {
   "id": "garden-state-parkway-rv-rules-guide",
   "slug": "garden-state-parkway-rv-rules",
