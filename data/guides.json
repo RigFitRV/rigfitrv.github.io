@@ -1,4 +1,51 @@
 [
+      {
+    "id": "central-pa-susquehanna-valley-camping",
+    "slug": "central-pa-susquehanna-valley",
+    "eyebrow": "Regional RV Travel Guide • Central Pennsylvania",
+    "title": "Central PA &amp; Susquehanna Valley RV Navigation &amp; Camping Guide",
+    "subtitle": "I-80 &amp; US-11/15 Big-Rig Approaches, AOAA Staging &amp; Valley Campground Guide",
+    "lead": "Navigate Central Pennsylvania's Susquehanna River corridors, PA-487 mountain grades, and active CSVT highway construction with four vetted big-rig bases near Coal Township, Elysburg, Mifflintown, and Benton.",
+    "region": "Central PA / Susquehanna Valley",
+    "state": "PA",
+    "lat": 40.7934,
+    "lng": -76.7872,
+    "image": "/images/central-pa-susquehanna-valley-guide.jpg",
+    "summary": "Expert RV camping and routing guide for Central PA and the Susquehanna Valley. Covers I-80/I-81/US-11/15 approaches, CSVT bypass construction, Trailhead AOAA toy-hauler logistics, Knoebels trailer access, and four mapped campgrounds.",
+    "featuredCampgroundIds": [
+      "trailhead-campground",
+      "knoebels-campground",
+      "buttonwood-campground",
+      "ricketts-glen-state-park"
+    ],
+    "introHtml": "<h2>🌲 Why Central PA &amp; the Susquehanna Valley is a Prime RV Hub</h2><p>Central Pennsylvania's river valleys connect three distinct RV trips in one compact corridor: massive ride-in OHV access at the Anthracite Outdoor Adventure Area (AOAA) in Coal Township, classic family camping next door to Knoebels Amusement Resort in Elysburg, and Appalachian state-park waterfalls north of I-80 at Ricketts Glen. With wide pull-throughs at Trailhead and long valley routes via I-80 and US-11/15, it's an accessible alternative to tighter Pocono or Catskills backroads.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>East-west travel centers on I-80, while north-south river travel follows US-11/15, PA-61, and US-22/322. Plan around mountain inclines on PA-487 and active work zones on the Central Susquehanna Valley Transportation (CSVT) project near Shamokin Dam.</p><h3>Key Highway Approaches</h3><ul><li><strong>I-80 to Knoebels &amp; Elysburg (Exit 232):</strong> Take Buckhorn Exit 232 onto PA-42 South to Catawissa, cross the bridge, and bear right up PA-487 South for 6 miles to Knoebels Campground. Approaching from the west via I-80 Exit 224 (Danville), follow PA-54 East to PA-487 North.</li><li><strong>Trailhead Campground &amp; AOAA (Coal Township, PA-125):</strong> Reach 4086 PA-125 via PA-61 and Sunbury/Shamokin rather than narrow coal-region shortcuts. Expect rolling hills and bring adequate tow power in wet or winter weather.</li><li><strong>Active CSVT Bypass Construction (Sunbury / Shamokin Dam):</strong> PennDOT's Northern Section (PA-147 to US-15 near Winfield) is open, while Southern Section construction near PA-61 (Veterans Memorial Bridge) and US-11/15 continues toward completion in 2027–2029. Allow extra braking room in shifted lanes.</li></ul><blockquote><strong>Pro Prep Tip:</strong> Trailhead Campground is electric-only (30A/50A) with no water or sewer hookups and only a hand pump on site. Fill your fresh tank before climbing PA-125 and plan to dump at a truck stop on your way home.</blockquote>",
+    "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power &amp; Hookups:</strong> Trailhead Campground provides 120V/30A (and 50A on most sites) with pull-through lengths from 75' to 135', ideal for long toy-hauler combos—but zero water/sewer hookups. Knoebels offers 30A/50A electric with fill and dump stations on property.</li><li><strong>Grades &amp; Weather:</strong> Valley fog hangs low along the Susquehanna River in spring and fall mornings. On PA-125 into Coal Township in winter, 4WD and tire chains are recommended on the entry hill.</li><li><strong>Cellular Coverage:</strong> AT&amp;T and T-Mobile 5G reach reliably around Shamokin and Coal Township, with weaker signal pockets inside wooded valleys around PA-487 and Benton.</li></ul>",
+    "qa": [
+      {
+        "q": "Can a long truck and toy-hauler combo fit into Trailhead Campground near AOAA?",
+        "a": "Yes. Trailhead Campground offers spacious pull-through sites ranging from 75 feet up to 135 feet designed for large tow-rig and toy-hauler combinations, with direct ride-in/ride-out trail access to the 8,000+ acre Anthracite Outdoor Adventure Area via the main driveway."
+      },
+      {
+        "q": "Does Trailhead Campground have water or sewer hookups for RVs?",
+        "a": "No. Trailhead Campground is electric-only (30A and 50A on most sites) with portable toilets, no showers, no sewer dump, and hand-pump water only. Fill your RV fresh water tank before arriving and use a truck stop dump station on your drive home."
+      },
+      {
+        "q": "What is the best trailer route from I-80 to Knoebels Campground?",
+        "a": "From I-80 East or West, take Buckhorn Exit 232 onto PA-42 South to Catawissa, cross the bridge, and follow PA-487 South for 6 miles (watch the incline past Catawissa) directly to the campground entrance. From I-80 traveling eastbound, Exit 224 (Danville) to PA-54 East and PA-487 North is also straightforward."
+      },
+      {
+        "q": "Is CSVT highway construction affecting RV traffic along US-11/15 near Sunbury?",
+        "a": "Yes. While the CSVT Northern Section linking PA-147 and US-15 south of Winfield is open, Southern Section work continues around Shamokin Dam, US-11/15, and the PA-61 Veterans Memorial Bridge connector (mainline targeted for Fall 2027). Stay alert for shifted lanes and slower commercial traffic."
+      }
+    ],
+    "recommendedGearKeys": [
+      "garmin-rv-890",
+      "heavy-duty-surge-protector"
+    ],
+    "gearNote": "Dedicated RV GPS helps route cleanly around active CSVT work zones and PA-487 grades, while surge protection guards older valley pedestals.",
+    "updatePrompt": "Encountered a new CSVT detour, grade warning, or site layout change in Central PA or the Susquehanna Valley?",
+    "publishedDate": "2026-12-22"
+  },
     {
     "id": "ny-state-parkways-rv-avoid-guide",
     "slug": "ny-state-parkways-rv-avoid",
