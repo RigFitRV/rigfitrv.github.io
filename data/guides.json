@@ -11,6 +11,8 @@
   "lat": 42.3601,
   "lng": -71.0589,
   "image": "/images/greater-boston-eastern-ma-guide.jpeg",
+    "rfguide": "/images/greater-boston-eastern-ma-infographic.jpeg",
+  "ptlink": "https://pin.it/1q3ISnj8J",
   "summary": "Expert RV camping guide for Greater Boston and Eastern Massachusetts. Verified clearances around Storrow and Memorial Drive, tunnel propane restrictions, outer-belt I-495/I-95 routing, and reviews of eight basecamp parks.",
   "featuredCampgroundIds": [
     "normandy-farms-campground",
