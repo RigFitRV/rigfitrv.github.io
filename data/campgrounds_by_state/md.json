@@ -226,7 +226,7 @@
     "website": "https://dnr.maryland.gov/publiclands/pages/eastern/pocomokeriver.aspx",
     "websiteLabel": "Pocomoke River State Park Website",
     "image": "/images/pocomoke-river-state-park-shad-landing.jpg",
-    "mapImage": null,
+    "mapImage": "/images/pocomoke-river-state-park-shad-landing-map.gif",
     "summary": "Verified RV clearance, routing guidance, and campground insights for Pocomoke River State Park - Shad Landing in Snow Hill, Maryland.",
     "scorecard": {
       "maxRigLength": "40 feet",
