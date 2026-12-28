@@ -1218,6 +1218,7 @@
     "summary": "Verified big-rig routing, clearance warnings, and campground guides across Pennsylvania Dutch Country.",
     "description": "Verified big-rig routing, clearance warnings, and campground guides across Pennsylvania Dutch Country.",
     "featuredCampgroundIds": [
+      "country-acres-campground",
       "lake-in-wood-camping-resort",
       "starlite-camping-resort",
       "circle-m-thousand-trails",
