@@ -1,5 +1,45 @@
 [
   {
+  "id": "country-acres-campground",
+  "name": "Country Acres Campground",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-28",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "PA",
+  "city": "Gordonville",
+  "featured": true,
+  "lat": 40.0137,
+  "lng": -76.1443,
+  "image": "/images/country-acres-campground.jpg",
+  "mapImage": "/images/country-acres-campground-map.jpg",
+  "address": "20 Leven Road, Gordonville, PA 17529",
+  "gps": "40.0137° N, 76.1443° W",
+  "phone": "+1 (717) 687-8014",
+  "website": "https://bird-in-hand.com/country-acres-campground/",
+  "summary": "Family-owned Lancaster County campground just off US-30 (Bird-in-Hand Family of Properties, open mid-March to mid-December) offering level gravel pull-through and full-hookup 50-amp sites, dedicated Big Rig West and Big Rig East sections, complimentary 2-hour Amish farmland bus tours, and easy highway access without back-road covered-bridge hazards.",
+  "scorecard": {
+    "maxRigLength": "Big-rig friendly (dedicated Big Rig West & East pull-through and back-in sections)",
+    "toadFriendliness": "High (check in off Leven Road; pull-throughs stay coupled, wide gravel lanes for unhooking)",
+    "treeClearance": "Open to moderate (open gravel pads in Big Rig sections; mix of open and shaded central sites)",
+    "bestBigRigLoops": "Big Rig West (870-895) & Big Rig East (920-936)",
+    "bestSmallRigLoops": "Pop-Up/Tent section (842, 843, 846, 848-855, 857) & Primitive Tenting (860, 861, 863)"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "Approach via US-30 (Lincoln Highway East). From the junction of PA-896 and US-30, continue east about 2.75 miles and turn north directly onto Leven Road into the campground. Stay on US-30 until Leven Road rather than cutting through rural Lancaster County back roads, which feature narrow shoulders, horse-and-buggy traffic, and low-clearance covered bridges."
+  },
+  "toadStrategy": {
+    "text": "Stay coupled until you pull off US-30 onto Leven Road and check in at the camp office (lobby open 8 am to 9 pm). If you reserved a Big Rig West or Big Rig East back-in site, unhook near the wide gravel entry lanes by the bathhouse/laundry staging area before backing in; pull-through guests can remain hitched straight through."
+  },
+  "content": {
+    "overview": "Clean, quiet 18-acre park with 100 sites (no seasonal sites), beach-style outdoor pool, three 24/7 laundry locations, fenced dog run, cable TV, free Wi-Fi, and 2:00 pm site check-out. Complimentary 2-hour Amish farmland bus tours depart directly from the property.",
+    "loopC": "Big Rig West (sites 870-895, northwest loop around bathhouse/laundry) and Big Rig East (sites 920-936, east of Leven Road) provide level gravel 30/50-amp full-hookup sites with cable and easier turning radii.",
+    "loopsAB": "Central RV sites (801-811, 813-828, 834, 836-838, 859; site 812 is a Class A rental) mix open and shaded full-hookup pads, while pop-up/tent sites (842-857) and primitive sites (860-863) sit along the north Amish farmland edge near the walking path."
+  }
+},
+  {
   "id": "knoebels-campground",
   "name": "Knoebels Campground",
   "ownertype": "Private Campground",
