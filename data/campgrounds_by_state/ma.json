@@ -1,5 +1,165 @@
 [
   {
+  "id": "spacious-skies-minute-man",
+  "name": "Spacious Skies Minute Man",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-28",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "MA",
+  "city": "Littleton",
+  "featured": true,
+  "lat": 42.5516,
+  "lng": -71.5376,
+  "image": "/images/spacious-skies-minute-man.jpg",
+  "mapImage": "/images/spacious-skies-minute-man-map.jpg",
+  "address": "264 Ayer Road, Littleton, MA 01460",
+  "gps": "42.5516° N, 71.5376° W",
+  "phone": "+1 (978) 772-0042",
+  "website": "https://spaciousskiescampgrounds.com/minute-man/",
+  "summary": "Wooded 100-site campground in Littleton, MA just 2.5 miles west of I-495 (open mid-April to mid-November) serving as a base for Boston, Concord, and Lexington, with a heated pool, dog runs, camp store, and 19 full-hookup 50-amp sites alongside narrower, hilly inner forest lanes.",
+  "scorecard": {
+    "maxRigLength": "Up to ~40 ft (limited 50A FHU selection; narrow/hilly inner loops in spots)",
+    "toadFriendliness": "Moderate (stay coupled to check in off Ayer Rd; unhook before tighter hilly loops)",
+    "treeClearance": "Moderate to tight (mature pine and hardwood canopy; watch inner curves and overhead branches)",
+    "bestBigRigLoops": "50A full-hookup sites (such as #1, #2, #78, #80, #81)",
+    "bestSmallRigLoops": "30A water/electric sites and inner wooded loops"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "Exit I-495 onto MA-2 West / MA-110 toward Ayer and Littleton, then follow Ayer Road about 2.5 miles west of I-495 to the park entrance. Use I-495 and Route 2 to bypass Boston's Storrow Drive and Memorial Drive low bridges as well as downtown tunnel restrictions."
+  },
+  "toadStrategy": {
+    "text": "Stay hitched when pulling off Ayer Road to check in at the office and camp store near the entrance. Because interior gravel lanes narrow and pitch around wooded loops, confirm your exact site fit and unhook before navigating into tighter back-in sections."
+  },
+  "content": {
+    "overview": "Peaceful, heavily wooded 100-site campground close to Minute Man National Historical Park, Walden Pond, and commuter access to Boston. Amenities include a heated pool, rec hall, laundry, small camp store, on-site propane, dump station, playground, and two dog runs. Note that Wi-Fi can slow down on busy weekends.",
+    "loopC": "The 19 full-hookup 50-amp sites (especially #1, #2, #78, #80, and #81) offer the largest, flattest gravel pads for rigs approaching 40 feet; confirm length when booking since spaces nearest the entrance hear some Ayer Road traffic.",
+    "loopsAB": "30-amp full-hookup sites and 30-amp water/electric sites sit under mature trees with strong privacy, though site lengths and levelness vary widely across hilly terrain and suit shorter trailers, pop-ups, and tents best."
+  }
+},
+{
+  "id": "boston-cape-cod-koa",
+  "name": "Boston / Cape Cod KOA Holiday",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-28",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "MA",
+  "city": "Middleborough",
+  "featured": true,
+  "lat": 41.9083,
+  "lng": -70.9117,
+  "image": "/images/boston-cape-cod-koa.jpg",
+  "mapImage": "/images/boston-cape-cod-koa-map.jpg",
+  "address": "438 Plymouth Street, Middleborough, MA 02346",
+  "gps": "41.9083° N, 70.9117° W",
+  "phone": "+1 (508) 947-6435",
+  "website": "https://koa.com/campgrounds/boston/",
+  "summary": "Big-rig-friendly KOA Holiday right off US-44 (open April 1 to October 31) with pull-through 50-amp full-hookup sites up to 80 feet, KOA Patio and Paw Pen options, pool and splash pad, and easy highway access bridging Boston, Plymouth, and the South Shore without Cape Cod Canal traffic or Boston low bridges.",
+  "scorecard": {
+    "maxRigLength": "Up to 80 ft (pull-through 50A FHU sites; some back-ins capped at 45 ft)",
+    "toadFriendliness": "High (easy US-44 entrance off I-495; pull-through guests can stay coupled)",
+    "treeClearance": "Open to moderate (open grass/gravel pull-through lanes; shaded back-in and tent loops)",
+    "bestBigRigLoops": "Pull-through 50/30A full-hookup & KOA Patio sites",
+    "bestSmallRigLoops": "Back-in 30/20A water/electric sites and shaded tent area"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "Take I-495 to US-44 East for 3 miles (or 14 miles west of MA-3) directly to the entrance at 438 Plymouth Street (US-44). Stay on I-495 and US-44 to bypass secondary South Shore roads and downtown Boston low-bridge and tunnel restrictions."
+  },
+  "toadStrategy": {
+    "text": "Stay coupled straight off US-44 to the check-in office area. Pull-through 50-amp guests can remain hitched through their site; back-in guests can unhook in the wide entry lane near the office before backing into their loop."
+  },
+  "content": {
+    "overview": "Family-oriented KOA Holiday offering quick highway reach to Boston, Plymouth, and Rhode Island day trips. Amenities include an outdoor pool and splash pad, Jumping Pillow, KampK9 dog park, camp store, on-site propane, Wi-Fi, pedal carts, and deluxe or camping cabins.",
+    "loopC": "Pull-through 50/30-amp full-hookup sites (including concrete KOA Patio and fenced KOA Paw Pen options) provide the longest, most open pads up to 80 feet for Class A motorhomes and large fifth wheels.",
+    "loopsAB": "Back-in 30-amp full-hookup sites (capped at 45 feet) and shaded 30/20-amp water/electric back-in sites sit closer to the central amenities and wooded tent area, making them a better fit for shorter trailers and pop-ups."
+  }
+},
+{
+  "id": "salisbury-beach-state-reservation",
+  "name": "Salisbury Beach State Reservation",
+  "ownertype": "State Park",
+  "addedDate": "2026-12-28",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "MA",
+  "city": "Salisbury",
+  "featured": true,
+  "lat": 42.8272,
+  "lng": -70.8178,
+  "image": "/images/salisbury-beach-state-reservation.jpg",
+  "mapImage": "/images/salisbury-beach-state-reservation-map.jpg",
+  "address": "State Reservation Road, Salisbury, MA 01952",
+  "gps": "42.8272° N, 70.8178° W",
+  "phone": "+1 (978) 462-4481",
+  "website": "https://www.mass.gov/locations/salisbury-beach-state-reservation",
+  "summary": "Coastal barrier-beach state reservation at the mouth of the Merrimack River offering 484 water-and-electric campsites (20/30/50 amp, no sewer) with easy I-95 access and boardwalk beach access. Open, wind-swept grid loops give wide overhead clearance, though paved pads top out around 35 to 40 feet.",
+  "scorecard": {
+    "maxRigLength": "Up to 35-40 ft (check exact pad length per site on ReserveAmerica before booking)",
+    "toadFriendliness": "Moderate (flat paved grid streets make unhooking easy, but narrow loops get tight on busy beach weekends)",
+    "treeClearance": "Wide open (coastal barrier beach with minimal to zero tree canopy)",
+    "bestBigRigLoops": "RV/trailer electric sites along central grid streets (A-H and W-Z) with 30/50-amp pedestals",
+    "bestSmallRigLoops": "Standard tent/pop-up and non-electric pockets along the western river side"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "From I-95, take Exit 88A to Newburyport and the intersection with Route 110 East. Follow Route 110 East into Salisbury to Route 1A North, then continue roughly 2 miles north to the park entrance on the right. Reservations are required through ReserveAmerica; no walk-in camping is permitted."
+  },
+  "toadStrategy": {
+    "text": "Pull past the contact station into the camping registration staging area off State Reservation Road to check in. Unhook towed vehicles at registration or in the paved day-use parking lots (P1 through P3) before navigating into the tighter numbered loop streets."
+  },
+  "content": {
+    "overview": "Managed by Massachusetts DCR across 3.8 miles of Atlantic shoreline where the Merrimack River meets the ocean. All RV sites offer water and 20/30/50-amp electric with a dump station near the entrance (no sewer hookups; water and dump shut off mid-October for the season). Alcohol is prohibited throughout the reservation, firewood must be purchased at the park, and dogs are not allowed on the beach from April 1 through September 15.",
+    "loopC": "Grid streets A through H sit closest to the main entrance, bathhouses, camp store, and boardwalks leading to the Atlantic beach. Sites are positioned close together with virtually no shade, ideal for campers prioritizing quick ocean access and 30/50-amp pedestals.",
+    "loopsAB": "Loops W, X, Y, and Z curve toward the northern edge and the Merrimack River side, near the two boat ramps and river views. These streets feel slightly quieter and sit closer to the self-guided nature trail, though still exposed to coastal wind."
+  }
+},
+{
+  "id": "wompatuck-state-park",
+  "name": "Wompatuck State Park",
+  "ownertype": "State Park",
+  "addedDate": "2026-12-28",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "MA",
+  "city": "Hingham",
+  "featured": true,
+  "lat": 42.2022,
+  "lng": -70.8478,
+  "image": "/images/wompatuck-state-park.jpg",
+  "mapImage": "/images/wompatuck-state-park-map.jpg",
+  "address": "204 Union Street, Hingham, MA 02043",
+  "gps": "42.2022° N, 70.8478° W",
+  "phone": "+1 (617) 895-8245",
+  "website": "https://www.mass.gov/locations/wompatuck-state-park",
+  "summary": "Wooded 3,526-acre South Shore state park just 35 minutes from downtown Boston with 260 spacious campsites, roughly half upgraded to 20/30/50-amp electric. Offers paved bike trails, Mt. Blue Spring water, and an easy drive to Nantasket Junction commuter rail into Boston.",
+  "scorecard": {
+    "maxRigLength": "Up to 35 ft (back-in sites; confirm exact driveway length on ReserveAmerica)",
+    "toadFriendliness": "Good (paved Union Street entry and contact-station staging area, with space to unhook before wooded loops)",
+    "treeClearance": "Moderate to tight (mature hardwood forest canopy gives heavy shade; watch overhanging branches on side loops)",
+    "bestBigRigLoops": "Electric loops (C, E, F, K, L, and M) featuring upgraded 20/30/50-amp pedestals",
+    "bestSmallRigLoops": "Non-electric wooded loops (N, O, P, Q, R, T, and Y) for dry camping and smaller setups"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "From Route 3 (northbound or southbound), take Exit 14 to Route 228 North. Follow Route 228 North about 5 miles to Free Street on the right, then continue 1 mile to the park entrance on the right. The camping area sits 1.5 miles inside the park on the right. Reservations are required via ReserveAmerica; no walk-in camping is allowed."
+  },
+  "toadStrategy": {
+    "text": "Check in at the contact station 1.5 miles inside the park entrance, or pull into the Visitor Center parking lot along Union Street to unhook your towed vehicle before maneuvering onto shaded back-in loops."
+  },
+  "content": {
+    "overview": "Set across 3,526 acres of former WWII and Korean War ammunition depot forest, Wompatuck runs 260 sites from early May through Columbus Day weekend. Roughly 125 to 130 sites offer upgraded 20/30/50-amp electric hookups; there are no on-site water or sewer hookups, though fresh water spigots are spread through the loops and a dump station is included. Alcohol is prohibited, firewood must be purchased on site, and quiet hours run 10:00 PM to 7:00 AM (no generators during quiet hours except medical devices).",
+    "loopC": "Electric loops C, E, F, K, L, and M hold the upgraded 20/30/50-amp pedestals and handle most RV and trailer setups. Sites are shaded and relatively private, with bathhouses and hot showers close by.",
+    "loopsAB": "Non-electric loops (N, O, P, Q, R, T, and Y) offer wooded dry-camping sites closer to the park's 12 miles of paved bike paths and 40 miles of forest trails. Convenient for smaller rigs and van campers heading to the MBTA commuter rail in Hingham or Cohasset."
+  }
+},
+  {
   "id": "normandy-farms-campground",
   "name": "Normandy Farms Family Camping Resort",
   "ownertype": "Private Campground",
