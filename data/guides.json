@@ -1,5 +1,56 @@
 [
       {
+  "id": "greater-boston-eastern-ma-camping",
+  "slug": "greater-boston-eastern-ma",
+  "eyebrow": "Regional RV Travel Guide • Greater Boston & Eastern MA",
+  "title": "Greater Boston & Eastern MA RV Navigation & Camping Guide",
+  "subtitle": "Complete Big Rig Navigation, Parkways, Tunnels & Campground Guide",
+  "lead": "Bypass Boston's notorious low bridges and tunnel propane bans using verified outer-belt RV corridors connecting eight Eastern Massachusetts campgrounds.",
+  "region": "Greater Boston & Eastern MA",
+  "state": "MA",
+  "lat": 42.3601,
+  "lng": -71.0589,
+  "image": "/images/greater-boston-eastern-ma-guide.jpg",
+  "summary": "Expert RV camping guide for Greater Boston and Eastern Massachusetts. Verified clearances around Storrow and Memorial Drive, tunnel propane restrictions, outer-belt I-495/I-95 routing, and reviews of eight basecamp parks.",
+  "featuredCampgroundIds": [
+    "normandy-farms-campground",
+    "spacious-skies-minute-man",
+    "boston-cape-cod-koa",
+    "wompatuck-state-park",
+    "salisbury-beach-state-reservation",
+    "berrys-grove-campground",
+    "circle-cg-campground",
+    "sandy-pond-campground"
+  ],
+  "introHtml": "<h2>🌲 Why Greater Boston &amp; Eastern MA is a Strategic RV Basecamp</h2><p>Eastern Massachusetts lets you pair historic Freedom Trail sightseeing, North Shore beaches, and South Shore forest trails with easy day-trip rail access into downtown Boston. By staging outside the urban core along I-495, I-95, or Route 3, you skip downtown parking headaches and low-bridge traps while keeping commuter rail stations 10 to 25 minutes from camp.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>Standard automotive GPS apps routinely pull RVs onto Charles River parkways or through downtown tunnels. For Class A motorhomes, fifth wheels, and high-profile trailers, treat I-495 as your primary outer ring and I-95/Route 128 as your inner beltway.</p><h3>Key Highway Approaches</h3><ul><li><strong>North &amp; West (Littleton, Tyngsborough, Salisbury):</strong> Use I-495 to access Spacious Skies Minute Man (via Route 2A) and Berry's Grove, or take I-95 Exit 88A and Route 110 East to Route 1A North for Salisbury Beach State Reservation.</li><li><strong>South &amp; MetroWest (Foxborough, Bellingham):</strong> Stay on I-95 or I-495 into Foxborough for Normandy Farms and Bellingham for Circle CG without crossing downtown Boston.</li><li><strong>South Shore &amp; Gateway to the Cape (Hingham, Middleborough, Plymouth):</strong> Route 3 South (Exit 14 to Route 228) reaches Wompatuck State Park, while I-495 South keeps big rigs moving smoothly to Boston / Cape Cod KOA Holiday and Sandy Pond Campground.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Never trust consumer GPS inside Boston. Storrow Drive, Soldiers Field Road, and Memorial Drive have fixed masonry overpasses marked down to 9 ft 6 in to 10 ft 0 in, and all Boston Harbor and Central Artery tunnels restrict propane cylinders. Always program an RV-specific GPS with your exact height and propane status.</blockquote>",
+  "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Private resorts like Normandy Farms, Spacious Skies Minute Man, and Boston / Cape Cod KOA offer robust 30/50-amp full hookups. State parks vary: Salisbury Beach offers water and 20/30/50-amp electric (no sewer), while Wompatuck State Park offers upgraded 20/30/50-amp electric with no on-site water or sewer hookups.</li><li><strong>Water Pressure &amp; Filtration:</strong> Coastal parks near Salisbury and Plymouth can run higher mineral or salty coastal air exposure on brass fittings; always use a pressure regulator and inline filter, and fill freshwater tanks before reaching Wompatuck's electric loops.</li><li><strong>Cellular Coverage:</strong> LTE and 5G coverage is strong across the I-495 and Route 3 corridors. Wooded pockets inside Wompatuck State Park and northern loops can dip slightly under heavy summer tree canopy.</li></ul>",
+  "qa": [
+    {
+      "q": "Can an RV or fifth wheel drive on Storrow Drive or Memorial Drive in Boston?",
+      "a": "No. Storrow Drive, Soldiers Field Road, and Memorial Drive strictly prohibit RVs, buses, and trucks due to low masonry overpasses (several under 10 feet). Getting stuck on these bridges is locally known as Storrowing. Always stay on I-95 (Route 128), I-495, or the Massachusetts Turnpike (I-90) when transiting past Boston."
+    },
+    {
+      "q": "Are propane tanks allowed in Boston tunnels on I-90 and I-93?",
+      "a": "Massachusetts strictly prohibits vehicles carrying propane (beyond limited small-container exceptions) from using the Big Dig Central Artery tunnels (I-93 O'Neill Tunnel), the Ted Williams Tunnel (I-90), the Sumner Tunnel, and the Callahan Tunnel. Bypass downtown completely via I-95/Route 128 or I-495."
+    },
+    {
+      "q": "Which campgrounds in Eastern Massachusetts offer the easiest big-rig access?",
+      "a": "Normandy Farms Family Camping Resort (Foxborough), Spacious Skies Minute Man (Littleton), and Boston / Cape Cod KOA Holiday (Middleborough) sit just minutes off major interstate corridors with generous maneuvering room and 30/50-amp full hookups. State parks like Salisbury Beach and Wompatuck offer electric hookups but cap practical pad lengths closer to 35 to 40 feet."
+    },
+    {
+      "q": "What is the best way to visit downtown Boston from an RV basecamp?",
+      "a": "Park your rig outside the city and use the MBTA Commuter Rail. Campers at Wompatuck State Park can drive about 10 minutes to Nantasket Junction, while campers near Foxborough, Littleton, or Middleborough can drive their towed vehicle to nearby park-and-ride stations serving South Station or North Station."
+    }
+  ],
+  "recommendedGearKeys": [
+    "garmin-rv-890",
+    "heavy-duty-surge-protector"
+  ],
+  "gearNote": "Essential RV-specific GPS routing around Boston parkways and campsite surge protection.",
+  "updatePrompt": "Encountered a new low-hanging branch, detoured exit, or updated site layout in the Greater Boston or Eastern MA area?",
+  "publishedDate": "2026-12-28"
+},
+      {
     "id": "central-pa-susquehanna-valley-camping",
     "slug": "central-pa-susquehanna-valley",
     "eyebrow": "Regional RV Travel Guide • Central Pennsylvania",
