@@ -899,6 +899,8 @@
     "image": "/images/adirondacks-lake-george-guide.jpg",
     "summary": "Expert RV camping guide for Lake George and the Southern Adirondacks. Verified I-87 Northway exit routing to bypass downtown Village congestion, low-clearance warnings, and 7 rig-friendly campground reviews.",
     "featuredCampgroundIds": [
+      "camp-whiteface-mountain",
+      "lake-placid-whiteface-koa",
       "lake-george-rv-park",
       "moose-hillock-camping-resort-ny",
       "lake-george-camping-village",
@@ -1241,6 +1243,9 @@
     "summary": "Verified clearance data, GSP routing guidance, and rig-fit scorecards for coastal Cape May, Ocean City, and Pinelands RV resorts.",
     "description": "Verified clearance data, GSP routing guidance, and rig-fit scorecards for coastal Cape May, Ocean City, and Pinelands RV resorts.",
     "featuredCampgroundIds": [
+      "pomona-rv-park",
+      "seashore-campsites-rv-resort",
+      "pleasant-valley-family-campground",
       "beachcomber-camping-resort",
       "pine-haven-camping-resort",
       "big-timber-lake-rv-camping-resort",
