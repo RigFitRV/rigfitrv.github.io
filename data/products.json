@@ -7,6 +7,34 @@
     "_note2": "Campground Overview Section: electrical, water, leveling, connectivity",
     "_note3": "Toad Unhook Section: towing"
   },
+  "ems-surge-protector-50a": {
+    "category": "electrical",
+    "title": "50-Amp EMS Surge Protector",
+    "productName": "Progressive Industries EMS-PT50X Portable RV Surge Protector",
+    "description": "Shields RV electronics from voltage fluctuations and power surges",
+    "affiliateUrl": "https://link.amazon/B0bcKweJF"
+  },
+"camco-tastepure-water-filter": {
+    "category": "water",
+    "title": "Inline Sediment & Carbon Water Filter",
+    "productName": "Camco Tastepure RV Water Filter",
+    "description": "Access to Pure, Great-Tasting Water: Enjoy clean water anywhere!",
+    "affiliateUrl": "https://link.amazon/B076qdo27"
+  },
+"heated-rv-water-hose": {
+    "category": "water",
+    "title": "Heated Drinking Water Hose",
+    "productName": "Camco 25-Ft Heated Water Hose for RV",
+    "description": "Strong & Reliable Heated RV Water Hose",
+    "affiliateUrl": "https://link.amazon/B09Ma2EO2"
+  },
+"dogbone-adapter-30a-to-50a": {
+    "category": "electrical",
+    "title": "30A Male to 50A Female Dogbone Adapter",
+    "productName": "Kohree 30 Amp to 50 Amp RV Adapter",
+    "description": "30AMP male to 50AMP female adapter for you to convert the power at a campground to fit for your 50A RV",
+    "affiliateUrl": "https://link.amazon/B0a04iuLD"
+  },
     "rv-blowout-plug-regulator": {
     "category": "water",
     "title": "Plumbing Air-Purge Hardware",
