@@ -796,23 +796,29 @@ permalink: "g/{{ guide.slug }}/"
       {% endif %}
 
       {% if guide.recommendedGearKeys and guide.recommendedGearKeys.length > 0 %}
-      <div class="recommended-gear-grid">
-        {% for key in guide.recommendedGearKeys %}
-          {% set item = products[key] %}
-          {% if item %}
-          <div class="guide-gear-card">
-            <div>
-              <span class="guide-gear-badge">{{ item.title or "Recommended Regional Gear" }}</span>
-              <h4>{{ item.productName or item.title }}</h4>
-              <p>{{ guide.gearNote or "Essential GPS navigation and campsite utility protection." }}</p>
-            </div>
-            <a href="{{ item.affiliateUrl }}" target="_blank" rel="noopener sponsored" class="guide-gear-btn">Check Price on Amazon &#8599;</a>
-          </div>
-          {% endif %}
-        {% endfor %}
+<section class="guide-gear-section">
+  <h2>Recommended Gear for This Route</h2>
+  {% if guide.gearNote %}
+  <p class="guide-gear-intro">{{ guide.gearNote }}</p>
+  {% endif %}
+  <div class="recommended-gear-grid">
+    {% for key in guide.recommendedGearKeys %}
+      {% set item = products[key] %}
+      {% if item %}
+      <div class="guide-gear-card">
+        <div>
+          <span class="guide-gear-badge">{{ item.title or "Recommended Regional Gear" }}</span>
+          <h4>{{ item.productName or item.title }}</h4>
+          <p>{{ item.description or guide.gearNote or "Essential RV routing and campsite protection gear." }}</p>
+        </div>
+        <a href="{{ item.affiliateUrl }}" target="_blank" rel="noopener sponsored" class="guide-gear-btn">Check Price on Amazon &#8599;</a>
       </div>
-      <p class="affiliate-note"><em>Disclosure: As an Amazon Associate, RigFitRV earns from qualifying purchases at no extra cost to you.</em></p>
       {% endif %}
+    {% endfor %}
+  </div>
+  <p class="affiliate-note"><em>Disclosure: As an Amazon Associate, RigFitRV earns from qualifying purchases at no extra cost to you.</em></p>
+</section>
+{% endif %}
 
       {% set sameStateGuides = [] %}
       {% set otherRegionalGuides = [] %}
