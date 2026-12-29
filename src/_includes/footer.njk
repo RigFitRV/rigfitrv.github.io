@@ -56,6 +56,35 @@
     line-height: 1.45;
     color: #94a3b8;
   }
+  .footer-social {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 0.7rem;
+  }
+  .footer-social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 7px;
+    background: #0f172a;
+    border: 1px solid #334155;
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+  }
+  .footer-social a:hover {
+    color: #ffffff;
+    border-color: #64748b;
+    background: #334155;
+  }
+  .footer-social svg {
+    width: 17px;
+    height: 17px;
+    display: block;
+  }
   .footer-nav-groups {
     display: flex;
     flex-wrap: wrap;
@@ -145,6 +174,25 @@
         <div>
           <a href="/" class="footer-brand-title">RigFitRV</a>
           <p class="footer-brand-desc">Real-world campground data, highway clearance routing, and big-rig site logistics built for RVers, by RVers.</p>
+          <div class="footer-social" aria-label="RigFitRV social media links">
+            <a href="https://www.instagram.com/rigfitrv/" target="_blank" rel="noopener noreferrer" aria-label="RigFitRV on Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://www.pinterest.com/rigfitrv/" target="_blank" rel="noopener noreferrer" aria-label="RigFitRV on Pinterest" title="Pinterest">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.18-5 1.18-5s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.27.64 1.27 1.41 0 .86-.55 2.15-.83 3.34-.24 1 .5 1.81 1.48 1.81 1.78 0 3.15-1.88 3.15-4.59 0-2.4-1.72-4.08-4.18-4.08-2.85 0-4.52 2.14-4.52 4.35 0 .86.33 1.78.75 2.28.08.1.09.19.07.29-.08.31-.24 1-.28 1.14-.04.18-.14.22-.33.13-1.24-.58-2.01-2.39-2.01-3.85 0-3.13 2.28-6.01 6.57-6.01 3.45 0 6.13 2.46 6.13 5.74 0 3.43-2.16 6.19-5.16 6.19-1.01 0-1.95-.52-2.28-1.14l-.62 2.36c-.22.86-.83 1.94-1.24 2.6.93.29 1.92.44 2.95.44 5.52 0 10-4.48 10-10S17.52 2 12 2z"></path>
+              </svg>
+            </a>
+            <a href="https://www.youtube.com/@RigFitRV" target="_blank" rel="noopener noreferrer" aria-label="RigFitRV on YouTube" title="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"></path>
+              </svg>
+            </a>
+          </div>
         </div>
       </div>
 
