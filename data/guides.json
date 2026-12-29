@@ -1,106 +1,114 @@
+
+guides.json
+
+100%
 [
+  {
+    "id": "eastern-ct-mystic-quiet-corner-camping",
+    "slug": "eastern-ct-mystic-quiet-corner",
+    "eyebrow": "Regional RV Travel Guide • Eastern Connecticut",
+    "title": "Eastern CT: Mystic Shoreline & Quiet Corner RV Guide",
+    "subtitle": "Big-Rig Navigation, Parkway Bans, Low Bridges & Campground Hub",
+    "lead": "Navigate Connecticut's low-bridge parkways cleanly using I-95, I-395, and CT-2 corridors connecting five Eastern CT shoreline and Quiet Corner campgrounds.",
+    "region": "Eastern CT",
+    "state": "CT",
+    "lat": 41.482,
+    "lng": -72.025,
+    "image": "/images/eastern-ct-mystic-quiet-corner-guide.jpeg",
+    "summary": "Expert RV camping guide for Eastern Connecticut, covering Mystic, East Lyme, Salem, Sterling, and Oneco. Verified Merritt and Wilbur Cross Parkway bans, low-bridge detours, I-95 and I-395 approaches, and site-fit notes.",
+    "featuredCampgroundIds": [
+      "sun-outdoors-mystic",
+      "aces-high-rv-park",
+      "salem-farms-campground",
+      "gibson-hill-campground",
+      "river-bend-campground"
+    ],
+    "introHtml": "<h2>🌲 Why Eastern CT is a Prime Coastal &amp; Quiet Corner RV Basecamp</h2><p>Eastern Connecticut pairs Mystic shoreline harbors and historic seaside villages with quiet wooded inland campgrounds tucked along the Rhode Island border. By routing strictly on interstate spines instead of scenic cut-throughs, you can comfortably reach five diverse parks without battling narrow downtown streets or low stone overpasses.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>Connecticut has some of the highest low-bridge density in New England, and passenger-only parkways catch unsuspecting RVers every season. Treat <strong>I-95</strong> as your non-negotiable shoreline spine and <strong>I-395</strong> as your inland connector into the Quiet Corner.</p><h3>Key Highway Approaches</h3><ul><li><strong>Mystic &amp; East Lyme Shoreline (Sun Outdoors Mystic, Aces High RV Park):</strong> Stay on I-95 through coastal Connecticut and avoid the Merritt Parkway (CT-15) and Wilbur Cross Parkway completely. Exit directly onto signed primary state routes for short final approaches.</li><li><strong>Inland Transition (Salem Farms Campground):</strong> Use I-395 and CT-2 or CT-82 to transition toward Salem without threading secondary coastal backroads.</li><li><strong>Quiet Corner (Gibson Hill Campground, River Bend Campground):</strong> Stay on I-395 North toward Sterling and Oneco, transitioning onto CT-14A (via Exit 88) rather than relying on tight rural connectors near the Rhode Island line.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Never trust consumer GPS to shortcut across Connecticut from New York or Massachusetts. Always lock your RV GPS profile to exclude CT-15 (Merritt &amp; Wilbur Cross Parkways) and verify height clearances before leaving I-95 or I-395.</blockquote>",
+    "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Resort-style coastal parks like Sun Outdoors Mystic offer robust 30/50-amp hookups, while wooded inland Quiet Corner campgrounds can see tighter summer AC loads on older loops. Always plug in through a surge protector.</li><li><strong>Water Pressure &amp; Filtration:</strong> Coastal shoreline parks can have mineral-heavy well or municipal water; run a pressure regulator and inline sediment filter on every fill.</li><li><strong>Cellular Coverage:</strong> LTE and 5G signals are strong along the I-95 and I-395 corridors. Deeper wooded sites near Sterling and Oneco may dip slightly under heavy summer tree canopy.</li></ul>",
+    "qa": [
       {
-  "id": "eastern-ct-mystic-quiet-corner-camping",
-  "slug": "eastern-ct-mystic-quiet-corner",
-  "eyebrow": "Regional RV Travel Guide • Eastern Connecticut",
-  "title": "Eastern CT: Mystic Shoreline & Quiet Corner RV Guide",
-  "subtitle": "Big-Rig Navigation, Parkway Bans, Low Bridges & Campground Hub",
-  "lead": "Navigate Connecticut's low-bridge parkways cleanly using I-95, I-395, and CT-2 corridors connecting five Eastern CT shoreline and Quiet Corner campgrounds.",
-  "region": "Eastern CT",
-  "state": "CT",
-  "lat": 41.4820,
-  "lng": -72.0250,
-  "image": "/images/eastern-ct-mystic-quiet-corner-guide.jpeg",
-  "summary": "Expert RV camping guide for Eastern Connecticut, covering Mystic, East Lyme, Salem, Sterling, and Oneco. Verified Merritt and Wilbur Cross Parkway bans, low-bridge detours, I-95 and I-395 approaches, and site-fit notes.",
-  "featuredCampgroundIds": [
-    "sun-outdoors-mystic",
-    "aces-high-rv-park",
-    "salem-farms-campground",
-    "gibson-hill-campground",
-    "river-bend-campground"
-  ],
-  "introHtml": "<h2>🌲 Why Eastern CT is a Prime Coastal &amp; Quiet Corner RV Basecamp</h2><p>Eastern Connecticut pairs Mystic shoreline harbors and historic seaside villages with quiet wooded inland campgrounds tucked along the Rhode Island border. By routing strictly on interstate spines instead of scenic cut-throughs, you can comfortably reach five diverse parks without battling narrow downtown streets or low stone overpasses.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>Connecticut has some of the highest low-bridge density in New England, and passenger-only parkways catch unsuspecting RVers every season. Treat <strong>I-95</strong> as your non-negotiable shoreline spine and <strong>I-395</strong> as your inland connector into the Quiet Corner.</p><h3>Key Highway Approaches</h3><ul><li><strong>Mystic &amp; East Lyme Shoreline (Sun Outdoors Mystic, Aces High RV Park):</strong> Stay on I-95 through coastal Connecticut and avoid the Merritt Parkway (CT-15) and Wilbur Cross Parkway completely. Exit directly onto signed primary state routes for short final approaches.</li><li><strong>Inland Transition (Salem Farms Campground):</strong> Use I-395 and CT-2 or CT-82 to transition toward Salem without threading secondary coastal backroads.</li><li><strong>Quiet Corner (Gibson Hill Campground, River Bend Campground):</strong> Stay on I-395 North toward Sterling and Oneco, transitioning onto CT-14A (via Exit 88) rather than relying on tight rural connectors near the Rhode Island line.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Never trust consumer GPS to shortcut across Connecticut from New York or Massachusetts. Always lock your RV GPS profile to exclude CT-15 (Merritt &amp; Wilbur Cross Parkways) and verify height clearances before leaving I-95 or I-395.</blockquote>",
-  "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Resort-style coastal parks like Sun Outdoors Mystic offer robust 30/50-amp hookups, while wooded inland Quiet Corner campgrounds can see tighter summer AC loads on older loops. Always plug in through a surge protector.</li><li><strong>Water Pressure &amp; Filtration:</strong> Coastal shoreline parks can have mineral-heavy well or municipal water; run a pressure regulator and inline sediment filter on every fill.</li><li><strong>Cellular Coverage:</strong> LTE and 5G signals are strong along the I-95 and I-395 corridors. Deeper wooded sites near Sterling and Oneco may dip slightly under heavy summer tree canopy.</li></ul>",
-  "qa": [
-    {
-      "q": "Can an RV, motorhome, or fifth wheel drive on the Merritt Parkway or Wilbur Cross Parkway (CT-15)?",
-      "a": "No. Connecticut strictly prohibits all RVs, motorhomes, campers, trailers, and commercial vehicles on the Merritt Parkway and Wilbur Cross Parkway (CT-15) due to historic low stone arch bridges and narrow lanes. Use I-95 along the coast or I-84 inland instead."
-    },
-    {
-      "q": "Which highways offer the safest big-rig access to Mystic and Eastern CT campgrounds?",
-      "a": "Stay on I-95 for shoreline destinations in East Lyme and Old Mystic (Aces High RV Park and Sun Outdoors Mystic). For Salem, Sterling, and Oneco campgrounds, use I-395 paired with signed primary state routes like CT-2, CT-82, or CT-14A rather than local backroads."
-    },
-    {
-      "q": "How should RVers handle low bridges when traveling across Connecticut?",
-      "a": "Connecticut has an unusually high concentration of older bridges under 13 ft 6 in on secondary roads and parkways. Program an RV-specific GPS with your exact rig height, stick to interstate transitions until the final signed turn, and scout satellite view for tight historic town squares."
-    },
-    {
-      "q": "Is it better to unhook a towed vehicle before visiting downtown Mystic?",
-      "a": "Yes. Historic downtown Mystic and the Mystic River bascule bridge area feature tight lanes, heavy pedestrian traffic, and limited RV parking. Stage your rig at Sun Outdoors Mystic or Aces High RV Park and use your towed vehicle for day trips along the shoreline."
-    }
-  ],
-  "recommendedGearKeys": [
-    "garmin-rv-890",
-    "heavy-duty-surge-protector"
-  ],
-  "gearNote": "Essential RV GPS routing around Connecticut's low-bridge parkways and campsite surge protection.",
-  "updatePrompt": "Encountered a new low-hanging branch, detoured exit, or updated site layout in Eastern Connecticut?",
-  "publishedDate": "2026-12-29"
-},
+        "q": "Can an RV, motorhome, or fifth wheel drive on the Merritt Parkway or Wilbur Cross Parkway (CT-15)?",
+        "a": "No. Connecticut strictly prohibits all RVs, motorhomes, campers, trailers, and commercial vehicles on the Merritt Parkway and Wilbur Cross Parkway (CT-15) due to historic low stone arch bridges and narrow lanes. Use I-95 along the coast or I-84 inland instead."
+      },
       {
-  "id": "greater-boston-eastern-ma-camping",
-  "slug": "greater-boston-eastern-ma",
-  "eyebrow": "Regional RV Travel Guide • Greater Boston & Eastern MA",
-  "title": "Greater Boston & Eastern MA RV Navigation & Camping Guide",
-  "subtitle": "Complete Big Rig Navigation, Parkways, Tunnels & Campground Guide",
-  "lead": "Bypass Boston's notorious low bridges and tunnel propane bans using verified outer-belt RV corridors connecting eight Eastern Massachusetts campgrounds.",
-  "region": "Greater Boston & Eastern MA",
-  "state": "MA",
-  "lat": 42.3601,
-  "lng": -71.0589,
-  "image": "/images/greater-boston-eastern-ma-guide.jpeg",
+        "q": "Which highways offer the safest big-rig access to Mystic and Eastern CT campgrounds?",
+        "a": "Stay on I-95 for shoreline destinations in East Lyme and Old Mystic (Aces High RV Park and Sun Outdoors Mystic). For Salem, Sterling, and Oneco campgrounds, use I-395 paired with signed primary state routes like CT-2, CT-82, or CT-14A rather than local backroads."
+      },
+      {
+        "q": "How should RVers handle low bridges when traveling across Connecticut?",
+        "a": "Connecticut has an unusually high concentration of older bridges under 13 ft 6 in on secondary roads and parkways. Program an RV-specific GPS with your exact rig height, stick to interstate transitions until the final signed turn, and scout satellite view for tight historic town squares."
+      },
+      {
+        "q": "Is it better to unhook a towed vehicle before visiting downtown Mystic?",
+        "a": "Yes. Historic downtown Mystic and the Mystic River bascule bridge area feature tight lanes, heavy pedestrian traffic, and limited RV parking. Stage your rig at Sun Outdoors Mystic or Aces High RV Park and use your towed vehicle for day trips along the shoreline."
+      }
+    ],
+    "recommendedGearKeys": [
+      "garmin-rv-890",
+      "heavy-duty-surge-protector",
+      "camco-tastepure-water-filter",
+      "weboost-drive-reach-rv"
+    ],
+    "gearNote": "RV GPS routing around CT-15 parkways, surge protection for wooded Quiet Corner loops, inline filtration for coastal water, and canopy signal boosting.",
+    "updatePrompt": "Encountered a new low-hanging branch, detoured exit, or updated site layout in Eastern Connecticut?",
+    "publishedDate": "2026-12-29"
+  },
+  {
+    "id": "greater-boston-eastern-ma-camping",
+    "slug": "greater-boston-eastern-ma",
+    "eyebrow": "Regional RV Travel Guide • Greater Boston & Eastern MA",
+    "title": "Greater Boston & Eastern MA RV Navigation & Camping Guide",
+    "subtitle": "Complete Big Rig Navigation, Parkways, Tunnels & Campground Guide",
+    "lead": "Bypass Boston's notorious low bridges and tunnel propane bans using verified outer-belt RV corridors connecting eight Eastern Massachusetts campgrounds.",
+    "region": "Greater Boston & Eastern MA",
+    "state": "MA",
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "image": "/images/greater-boston-eastern-ma-guide.jpeg",
     "rfguide": "/images/greater-boston-eastern-ma-infographic.jpeg",
-  "ptlink": "https://pin.it/1q3ISnj8J",
-  "summary": "Expert RV camping guide for Greater Boston and Eastern Massachusetts. Verified clearances around Storrow and Memorial Drive, tunnel propane restrictions, outer-belt I-495/I-95 routing, and reviews of eight basecamp parks.",
-  "featuredCampgroundIds": [
-    "normandy-farms-campground",
-    "spacious-skies-minute-man",
-    "boston-cape-cod-koa",
-    "wompatuck-state-park",
-    "salisbury-beach-state-reservation",
-    "berrys-grove-campground",
-    "circle-cg-campground",
-    "sandy-pond-campground"
-  ],
-  "introHtml": "<h2>🌲 Why Greater Boston &amp; Eastern MA is a Strategic RV Basecamp</h2><p>Eastern Massachusetts lets you pair historic Freedom Trail sightseeing, North Shore beaches, and South Shore forest trails with easy day-trip rail access into downtown Boston. By staging outside the urban core along I-495, I-95, or Route 3, you skip downtown parking headaches and low-bridge traps while keeping commuter rail stations 10 to 25 minutes from camp.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>Standard automotive GPS apps routinely pull RVs onto Charles River parkways or through downtown tunnels. For Class A motorhomes, fifth wheels, and high-profile trailers, treat I-495 as your primary outer ring and I-95/Route 128 as your inner beltway.</p><h3>Key Highway Approaches</h3><ul><li><strong>North &amp; West (Littleton, Tyngsborough, Salisbury):</strong> Use I-495 to access Spacious Skies Minute Man (via Route 2A) and Berry's Grove, or take I-95 Exit 88A and Route 110 East to Route 1A North for Salisbury Beach State Reservation.</li><li><strong>South &amp; MetroWest (Foxborough, Bellingham):</strong> Stay on I-95 or I-495 into Foxborough for Normandy Farms and Bellingham for Circle CG without crossing downtown Boston.</li><li><strong>South Shore &amp; Gateway to the Cape (Hingham, Middleborough, Plymouth):</strong> Route 3 South (Exit 14 to Route 228) reaches Wompatuck State Park, while I-495 South keeps big rigs moving smoothly to Boston / Cape Cod KOA Holiday and Sandy Pond Campground.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Never trust consumer GPS inside Boston. Storrow Drive, Soldiers Field Road, and Memorial Drive have fixed masonry overpasses marked down to 9 ft 6 in to 10 ft 0 in, and all Boston Harbor and Central Artery tunnels restrict propane cylinders. Always program an RV-specific GPS with your exact height and propane status.</blockquote>",
-  "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Private resorts like Normandy Farms, Spacious Skies Minute Man, and Boston / Cape Cod KOA offer robust 30/50-amp full hookups. State parks vary: Salisbury Beach offers water and 20/30/50-amp electric (no sewer), while Wompatuck State Park offers upgraded 20/30/50-amp electric with no on-site water or sewer hookups.</li><li><strong>Water Pressure &amp; Filtration:</strong> Coastal parks near Salisbury and Plymouth can run higher mineral or salty coastal air exposure on brass fittings; always use a pressure regulator and inline filter, and fill freshwater tanks before reaching Wompatuck's electric loops.</li><li><strong>Cellular Coverage:</strong> LTE and 5G coverage is strong across the I-495 and Route 3 corridors. Wooded pockets inside Wompatuck State Park and northern loops can dip slightly under heavy summer tree canopy.</li></ul>",
-  "qa": [
-    {
-      "q": "Can an RV or fifth wheel drive on Storrow Drive or Memorial Drive in Boston?",
-      "a": "No. Storrow Drive, Soldiers Field Road, and Memorial Drive strictly prohibit RVs, buses, and trucks due to low masonry overpasses (several under 10 feet). Getting stuck on these bridges is locally known as Storrowing. Always stay on I-95 (Route 128), I-495, or the Massachusetts Turnpike (I-90) when transiting past Boston."
-    },
-    {
-      "q": "Are propane tanks allowed in Boston tunnels on I-90 and I-93?",
-      "a": "Massachusetts strictly prohibits vehicles carrying propane (beyond limited small-container exceptions) from using the Big Dig Central Artery tunnels (I-93 O'Neill Tunnel), the Ted Williams Tunnel (I-90), the Sumner Tunnel, and the Callahan Tunnel. Bypass downtown completely via I-95/Route 128 or I-495."
-    },
-    {
-      "q": "Which campgrounds in Eastern Massachusetts offer the easiest big-rig access?",
-      "a": "Normandy Farms Family Camping Resort (Foxborough), Spacious Skies Minute Man (Littleton), and Boston / Cape Cod KOA Holiday (Middleborough) sit just minutes off major interstate corridors with generous maneuvering room and 30/50-amp full hookups. State parks like Salisbury Beach and Wompatuck offer electric hookups but cap practical pad lengths closer to 35 to 40 feet."
-    },
-    {
-      "q": "What is the best way to visit downtown Boston from an RV basecamp?",
-      "a": "Park your rig outside the city and use the MBTA Commuter Rail. Campers at Wompatuck State Park can drive about 10 minutes to Nantasket Junction, while campers near Foxborough, Littleton, or Middleborough can drive their towed vehicle to nearby park-and-ride stations serving South Station or North Station."
-    }
-  ],
-  "recommendedGearKeys": [
-    "garmin-rv-890",
-    "heavy-duty-surge-protector"
-  ],
-  "gearNote": "Essential RV-specific GPS routing around Boston parkways and campsite surge protection.",
-  "updatePrompt": "Encountered a new low-hanging branch, detoured exit, or updated site layout in the Greater Boston or Eastern MA area?",
-  "publishedDate": "2026-12-28"
-},
+    "ptlink": "https://pin.it/1q3ISnj8J",
+    "summary": "Expert RV camping guide for Greater Boston and Eastern Massachusetts. Verified clearances around Storrow and Memorial Drive, tunnel propane restrictions, outer-belt I-495/I-95 routing, and reviews of eight basecamp parks.",
+    "featuredCampgroundIds": [
+      "normandy-farms-campground",
+      "spacious-skies-minute-man",
+      "boston-cape-cod-koa",
+      "wompatuck-state-park",
+      "salisbury-beach-state-reservation",
+      "berrys-grove-campground",
+      "circle-cg-campground",
+      "sandy-pond-campground"
+    ],
+    "introHtml": "<h2>🌲 Why Greater Boston &amp; Eastern MA is a Strategic RV Basecamp</h2><p>Eastern Massachusetts lets you pair historic Freedom Trail sightseeing, North Shore beaches, and South Shore forest trails with easy day-trip rail access into downtown Boston. By staging outside the urban core along I-495, I-95, or Route 3, you skip downtown parking headaches and low-bridge traps while keeping commuter rail stations 10 to 25 minutes from camp.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>Standard automotive GPS apps routinely pull RVs onto Charles River parkways or through downtown tunnels. For Class A motorhomes, fifth wheels, and high-profile trailers, treat I-495 as your primary outer ring and I-95/Route 128 as your inner beltway.</p><h3>Key Highway Approaches</h3><ul><li><strong>North &amp; West (Littleton, Tyngsborough, Salisbury):</strong> Use I-495 to access Spacious Skies Minute Man (via Route 2A) and Berry's Grove, or take I-95 Exit 88A and Route 110 East to Route 1A North for Salisbury Beach State Reservation.</li><li><strong>South &amp; MetroWest (Foxborough, Bellingham):</strong> Stay on I-95 or I-495 into Foxborough for Normandy Farms and Bellingham for Circle CG without crossing downtown Boston.</li><li><strong>South Shore &amp; Gateway to the Cape (Hingham, Middleborough, Plymouth):</strong> Route 3 South (Exit 14 to Route 228) reaches Wompatuck State Park, while I-495 South keeps big rigs moving smoothly to Boston / Cape Cod KOA Holiday and Sandy Pond Campground.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Never trust consumer GPS inside Boston. Storrow Drive, Soldiers Field Road, and Memorial Drive have fixed masonry overpasses marked down to 9 ft 6 in to 10 ft 0 in, and all Boston Harbor and Central Artery tunnels restrict propane cylinders. Always program an RV-specific GPS with your exact height and propane status.</blockquote>",
+    "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Private resorts like Normandy Farms, Spacious Skies Minute Man, and Boston / Cape Cod KOA offer robust 30/50-amp full hookups. State parks vary: Salisbury Beach offers water and 20/30/50-amp electric (no sewer), while Wompatuck State Park offers upgraded 20/30/50-amp electric with no on-site water or sewer hookups.</li><li><strong>Water Pressure &amp; Filtration:</strong> Coastal parks near Salisbury and Plymouth can run higher mineral or salty coastal air exposure on brass fittings; always use a pressure regulator and inline filter, and fill freshwater tanks before reaching Wompatuck's electric loops.</li><li><strong>Cellular Coverage:</strong> LTE and 5G coverage is strong across the I-495 and Route 3 corridors. Wooded pockets inside Wompatuck State Park and northern loops can dip slightly under heavy summer tree canopy.</li></ul>",
+    "qa": [
       {
+        "q": "Can an RV or fifth wheel drive on Storrow Drive or Memorial Drive in Boston?",
+        "a": "No. Storrow Drive, Soldiers Field Road, and Memorial Drive strictly prohibit RVs, buses, and trucks due to low masonry overpasses (several under 10 feet). Getting stuck on these bridges is locally known as Storrowing. Always stay on I-95 (Route 128), I-495, or the Massachusetts Turnpike (I-90) when transiting past Boston."
+      },
+      {
+        "q": "Are propane tanks allowed in Boston tunnels on I-90 and I-93?",
+        "a": "Massachusetts strictly prohibits vehicles carrying propane (beyond limited small-container exceptions) from using the Big Dig Central Artery tunnels (I-93 O'Neill Tunnel), the Ted Williams Tunnel (I-90), the Sumner Tunnel, and the Callahan Tunnel. Bypass downtown completely via I-95/Route 128 or I-495."
+      },
+      {
+        "q": "Which campgrounds in Eastern Massachusetts offer the easiest big-rig access?",
+        "a": "Normandy Farms Family Camping Resort (Foxborough), Spacious Skies Minute Man (Littleton), and Boston / Cape Cod KOA Holiday (Middleborough) sit just minutes off major interstate corridors with generous maneuvering room and 30/50-amp full hookups. State parks like Salisbury Beach and Wompatuck offer electric hookups but cap practical pad lengths closer to 35 to 40 feet."
+      },
+      {
+        "q": "What is the best way to visit downtown Boston from an RV basecamp?",
+        "a": "Park your rig outside the city and use the MBTA Commuter Rail. Campers at Wompatuck State Park can drive about 10 minutes to Nantasket Junction, while campers near Foxborough, Littleton, or Middleborough can drive their towed vehicle to nearby park-and-ride stations serving South Station or North Station."
+      }
+    ],
+    "recommendedGearKeys": [
+      "garmin-rv-890",
+      "rv-dash-cam-backup-camera",
+      "ems-surge-protector-50a",
+      "brass-water-pressure-regulator"
+    ],
+    "gearNote": "Essential RV-specific GPS routing around Boston parkways and campsite surge protection.",
+    "updatePrompt": "Encountered a new low-hanging branch, detoured exit, or updated site layout in the Greater Boston or Eastern MA area?",
+    "publishedDate": "2026-12-28"
+  },
+  {
     "id": "central-pa-susquehanna-valley-camping",
     "slug": "central-pa-susquehanna-valley",
     "eyebrow": "Regional RV Travel Guide • Central Pennsylvania",
@@ -141,13 +149,15 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "rvibrake3-auxiliary-brake",
+      "dogbone-adapter-30a-to-50a",
+      "weboost-drive-reach-rv"
     ],
     "gearNote": "Dedicated RV GPS helps route cleanly around active CSVT work zones and PA-487 grades, while surge protection guards older valley pedestals.",
     "updatePrompt": "Encountered a new CSVT detour, grade warning, or site layout change in Central PA or the Susquehanna Valley?",
     "publishedDate": "2026-12-22"
   },
-    {
+  {
     "id": "ny-state-parkways-rv-avoid-guide",
     "slug": "ny-state-parkways-rv-avoid",
     "eyebrow": "Technical RV Routing Guide • New York",
@@ -156,20 +166,20 @@
     "lead": "Know which New York State, NYC, and Long Island parkways drop under 9 feet, why car GPS units route big rigs onto them, and which interstates to use instead.",
     "region": "New York",
     "state": "NY",
-    "lat": 41.5390,
+    "lat": 41.539,
     "lng": -73.7715,
     "image": "/images/ny-state-parkways-rv-avoid-guide.jpeg",
     "rfguide": "/images/ny-state-parkways-rv-guide.jpg",
     "ptlink": "https://pin.it/3Btdb2u0n",
     "summary": "Verified New York State and NYC parkway restrictions for motorhomes, travel trailers, and fifth wheels, including documented low bridge clearances, prohibited parkways, and safe interstate alternate routes.",
     "featuredCampgroundIds": [
-  "camp-gateway-floyd-bennett-field",
-  "brookside-campgrounds",
-  "phoenicia-black-bear-campground",
-  "kittatinny-campsites",
-  "jellystone-park-gardiner",
-  "spacious-skies-woodland-hills"
-                            ],
+      "camp-gateway-floyd-bennett-field",
+      "brookside-campgrounds",
+      "phoenicia-black-bear-campground",
+      "kittatinny-campsites",
+      "jellystone-park-gardiner",
+      "spacious-skies-woodland-hills"
+    ],
     "introHtml": "<h2>🛣️ Why New York Parkways Trap Big Rigs</h2><p>New York's downstate, Long Island, and Hudson Valley parkway network was built in the early 20th century for passenger cars, not modern motorhomes or fifth wheels. Many overhead stone-arch bridges carry posted warnings as low as 6'11&quot; and documented clearances under 9 feet, leaving zero margin for Class A, Class C, Super C, or tall travel trailers.</p><p>Standard car navigation apps routinely push drivers onto parkways to shave minutes off a trip. Treat the entire downstate, Westchester, and Long Island parkway network as off-limits for big rigs.</p><hr><h2>🚧 Parkways & Documented Low Clearances</h2><ul><li><strong>Southern State Parkway (Long Island):</strong> Fletcher Ave at 8'2&quot;, Cross Island Pkwy junction at 8'4&quot;, Franklin Ave at 8'8&quot;, and Eagle Ave at 8'11&quot;.</li><li><strong>Northern State Parkway (Long Island):</strong> NY-25B at 8'9&quot;, NY-107 and I.U. Willets Rd at 9'3&quot;.</li><li><strong>Saw Mill River Parkway (Westchester):</strong> Route 984 at 8'11&quot;.</li><li><strong>Bronx River Parkway (Bronx & Westchester):</strong> Park Ave Viaduct at 9'8&quot;, Tuckahoe Rd at 9'10&quot;.</li><li><strong>NYC Parkway System (No Trucks / Commercial Rigs):</strong> Belt Parkway, Cross Island Parkway, Grand Central Parkway (most sections), Henry Hudson Parkway (north of 59th St), Hutchinson River Parkway, Jackie Robinson Parkway, Mosholu Parkway, Pelham Parkway, Ocean Parkway, FDR Drive, and Korean War Veterans Parkway.</li><li><strong>Hudson Valley & Westchester:</strong> Avoid Taconic State Parkway, Cross County Parkway, Bear Mountain Parkway, Long Mountain Parkway, and Lake Welch Parkway.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Run a dedicated RV GPS set to your exact loaded height, length, and weight before crossing into New York City, Westchester, or Long Island. Add 6 to 12 inches of safety buffer above your highest AC shroud, vent lid, or Starlink mount.</blockquote>",
     "utilityHtml": "<h2>🚨 Safe Alternates & Emergency Protocol</h2><ul><li><strong>North–South through Hudson Valley & NYC Metro:</strong> Stay on I-87 (NY State Thruway), I-95, or I-684 for commercial-grade bridge clearances and full shoulders.</li><li><strong>Westchester & Lower Hudson Crossings:</strong> Use I-287 (Mario Cuomo Bridge) or I-84 instead of Cross County or Bear Mountain Parkways.</li><li><strong>Long Island Access:</strong> Use I-495 (Long Island Expressway) exclusively and verify local surface street clearances past your exit.</li><li><strong>If You Enter a Parkway by Mistake:</strong> Never try to clear an upcoming low bridge or back down an entrance ramp. Pull safely onto the shoulder, turn on your hazard lights, set warning triangles if safe, and call 911 for police escort off the parkway.</li></ul>",
     "qa": [
@@ -192,6 +202,7 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
+      "rv-dash-cam-backup-camera",
       "rv-tpms-system",
       "rvibrake3-auxiliary-brake"
     ],
@@ -200,51 +211,52 @@
     "publishedDate": "2026-12-22"
   },
   {
-  "id": "garden-state-parkway-rv-rules-guide",
-  "slug": "garden-state-parkway-rv-rules",
-  "eyebrow": "Technical RV Routing Guide • New Jersey",
-  "title": "Garden State Parkway RV Rules & Interchange 105 Guide",
-  "subtitle": "Weight Cutoffs, Non-Commercial Motorhome Rules, Towing Laws & E-ZPass Tolls",
-  "lead": "Know where heavy trucks stop at Interchange 105, how older NJ Parkway signs differ from current rules, and when to bypass onto the New Jersey Turnpike (I-95).",
-  "region": "New Jersey",
-  "state": "NJ",
-  "lat": 40.2149,
-  "lng": -74.0844,
-  "image": "/images/garden-state-parkway-rv-rules-guide.jpeg",
-  "rfguide": "/images/garden-state-parkway-rv-rules-rfguide.jpeg",
-  "ptlink": "https://pin.it/G6yuW0ZxW",
-  "summary": "Verified New Jersey Turnpike Authority rules for driving RVs, motorhomes, travel trailers, and flat-towed vehicles on the Garden State Parkway, including the Interchange 105 cutoff, N.J.A.C. 19:9-1.9 towing requirements, and toll peak hours.",
-  "featuredCampgroundIds": [
-    "liberty-harbor-rv-park",
-  "indian-rock-rv-resort",
-  "bakers-acres-campground",
-  "sea-pirate-campground"
-  ],
-  "introHtml": "<h2>🛣️ The Interchange 105 Cutoff Explained</h2><p>The Garden State Parkway (GSP) is one of the most misunderstood corridors on the East Coast for RV travelers. Under official New Jersey Turnpike Authority (NJTA) regulations, heavy trucks registered at 10,000 lbs or more, with 6 tires, or with 3 or more axles are prohibited north of Interchange 105 (Route 36 South / Tinton Falls). South of Interchange 105, heavier commercial traffic is permitted.</p><p>You may still spot older roadside warning signs referencing 3.5 tons (7,000 lbs). Those legacy signs predate NJTA's current published 10,000-lb commercial truck threshold, so check your RV's registration class before heading north of Exit 105.</p><hr><h2>🚐 Non-Commercial RVs, Motorhomes & Turnpikes</h2><p>Non-commercial passenger vehicles and standard motorhomes are generally permitted on the Parkway, provided they are capable of maintaining at least 35 mph on level grades and are free of overhanging or unsecured loads. Still, bigger Class A motorhomes and tall fifth wheels should treat the northern GSP carefully.</p><h3>When to Use the NJ Turnpike (I-95) Instead</h3><ul><li><strong>North of Interchange 105 in a Big Rig:</strong> If your rig is heavy, dual-rear-wheel, or 3+ axles, or you simply want wider shoulders and straightforward commercial-grade bridge clearances, run the New Jersey Turnpike (I-95) north of Exit 105.</li><li><strong>Towing a Trailer or Toad in High Winds:</strong> NJTA restricts trailers and recreational towed setups during high-wind events or severe winter weather advisories. Monitor NJDOT alerts before merging onto coastal bridges.</li><li><strong>Rear-Overhang & Height Checks:</strong> Under N.J.A.C. 19:9-1.9, loads may not extend more than 4 feet past the rear of the vehicle or trailer, or more than 12 inches laterally / 24 inches vertically on passenger vehicle setups.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Run your dedicated RV GPS set to your exact height, weight, and axle count before leaving South Jersey. Standard car navigation apps routinely push drivers past Interchange 105 into tighter northern lanes and toll approaches.</blockquote>",
-  "utilityHtml": "<h2>💳 Towing Rules, Tolls & Peak-Hour Timing</h2><ul><li><strong>One-Vehicle Towing Limit (N.J.A.C. 19:9-1.9):</strong> Only one vehicle may be towed behind a motorhome or passenger vehicle. Double-towing (such as a fifth wheel plus a boat or utility trailer) is prohibited.</li><li><strong>Mandatory Safety Hardware:</strong> Towed vehicles must use a proper hitch bar paired with safety chains strong enough to hold if disconnected, plus synchronized brakes, brake lights, and turn signals controlled by the driver. (Trailers at 3,000 lbs gross weight or less may operate without brakes only if towed by a vehicle weighing at least 2.5x the trailer's gross weight.)</li><li><strong>E-ZPass Peak Hours & Discounts:</strong> NJTA defines peak hours as 7:00 AM–9:00 AM and 4:30 PM–6:30 PM Monday through Friday, plus all day Saturday and Sunday. Check your axle count on your E-ZPass statement after passing through toll barriers.</li><li><strong>Stay Right & Zero Backing:</strong> Keep right except to pass, and never attempt U-turns or backing on ramps or shoulders.</li></ul>",
-  "qa": [
-    {
-      "q": "Can I drive a Class A motorhome or fifth wheel north of Interchange 105 on the Garden State Parkway?",
-      "a": "NJTA prohibits heavy trucks registered at 10,000 lbs or more, with 6 tires, or with 3 or more axles north of Interchange 105. Non-commercial passenger vehicles and standard motorhomes are generally permitted, though tall Class A rigs and fifth wheels should strongly consider taking the NJ Turnpike (I-95) north of Exit 105 for wider lanes and commercial bridge clearances."
-    },
-    {
-      "q": "Are double-towed trailers or flat-towed vehicles allowed on the Garden State Parkway?",
-      "a": "Flat-towing a single vehicle or pulling one trailer is permitted under N.J.A.C. 19:9-1.9 as long as you use a hitch bar with safety chains and synchronized brake lights, turn signals, and brakes. Towing more than one vehicle (triple/double towing) is prohibited."
-    },
-    {
-      "q": "When are Garden State Parkway E-ZPass peak hours for RVs?",
-      "a": "Peak hours run 7:00 AM to 9:00 AM and 4:30 PM to 6:30 PM Monday through Friday (based on entry time), and all day Saturday and Sunday. Trailer owners with a Class 1 E-ZPass tag may qualify for NJTA's published trailer discount."
-    }
-  ],
-  "recommendedGearKeys": [
-    "garmin-rv-890",
-    "rv-tpms-system",
-    "rvibrake3-auxiliary-brake"
-  ],
-  "gearNote": "Set your RV GPS dimensions before merging onto the Parkway, and verify synchronized braking and tire pressure before long coastal runs.",
-  "updatePrompt": "Spotted updated clearance signage or toll-barrier changes along the Garden State Parkway?",
-  "publishedDate": "2026-12-18"
-},
+    "id": "garden-state-parkway-rv-rules-guide",
+    "slug": "garden-state-parkway-rv-rules",
+    "eyebrow": "Technical RV Routing Guide • New Jersey",
+    "title": "Garden State Parkway RV Rules & Interchange 105 Guide",
+    "subtitle": "Weight Cutoffs, Non-Commercial Motorhome Rules, Towing Laws & E-ZPass Tolls",
+    "lead": "Know where heavy trucks stop at Interchange 105, how older NJ Parkway signs differ from current rules, and when to bypass onto the New Jersey Turnpike (I-95).",
+    "region": "New Jersey",
+    "state": "NJ",
+    "lat": 40.2149,
+    "lng": -74.0844,
+    "image": "/images/garden-state-parkway-rv-rules-guide.jpeg",
+    "rfguide": "/images/garden-state-parkway-rv-rules-rfguide.jpeg",
+    "ptlink": "https://pin.it/G6yuW0ZxW",
+    "summary": "Verified New Jersey Turnpike Authority rules for driving RVs, motorhomes, travel trailers, and flat-towed vehicles on the Garden State Parkway, including the Interchange 105 cutoff, N.J.A.C. 19:9-1.9 towing requirements, and toll peak hours.",
+    "featuredCampgroundIds": [
+      "liberty-harbor-rv-park",
+      "indian-rock-rv-resort",
+      "bakers-acres-campground",
+      "sea-pirate-campground"
+    ],
+    "introHtml": "<h2>🛣️ The Interchange 105 Cutoff Explained</h2><p>The Garden State Parkway (GSP) is one of the most misunderstood corridors on the East Coast for RV travelers. Under official New Jersey Turnpike Authority (NJTA) regulations, heavy trucks registered at 10,000 lbs or more, with 6 tires, or with 3 or more axles are prohibited north of Interchange 105 (Route 36 South / Tinton Falls). South of Interchange 105, heavier commercial traffic is permitted.</p><p>You may still spot older roadside warning signs referencing 3.5 tons (7,000 lbs). Those legacy signs predate NJTA's current published 10,000-lb commercial truck threshold, so check your RV's registration class before heading north of Exit 105.</p><hr><h2>🚐 Non-Commercial RVs, Motorhomes & Turnpikes</h2><p>Non-commercial passenger vehicles and standard motorhomes are generally permitted on the Parkway, provided they are capable of maintaining at least 35 mph on level grades and are free of overhanging or unsecured loads. Still, bigger Class A motorhomes and tall fifth wheels should treat the northern GSP carefully.</p><h3>When to Use the NJ Turnpike (I-95) Instead</h3><ul><li><strong>North of Interchange 105 in a Big Rig:</strong> If your rig is heavy, dual-rear-wheel, or 3+ axles, or you simply want wider shoulders and straightforward commercial-grade bridge clearances, run the New Jersey Turnpike (I-95) north of Exit 105.</li><li><strong>Towing a Trailer or Toad in High Winds:</strong> NJTA restricts trailers and recreational towed setups during high-wind events or severe winter weather advisories. Monitor NJDOT alerts before merging onto coastal bridges.</li><li><strong>Rear-Overhang & Height Checks:</strong> Under N.J.A.C. 19:9-1.9, loads may not extend more than 4 feet past the rear of the vehicle or trailer, or more than 12 inches laterally / 24 inches vertically on passenger vehicle setups.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Run your dedicated RV GPS set to your exact height, weight, and axle count before leaving South Jersey. Standard car navigation apps routinely push drivers past Interchange 105 into tighter northern lanes and toll approaches.</blockquote>",
+    "utilityHtml": "<h2>💳 Towing Rules, Tolls & Peak-Hour Timing</h2><ul><li><strong>One-Vehicle Towing Limit (N.J.A.C. 19:9-1.9):</strong> Only one vehicle may be towed behind a motorhome or passenger vehicle. Double-towing (such as a fifth wheel plus a boat or utility trailer) is prohibited.</li><li><strong>Mandatory Safety Hardware:</strong> Towed vehicles must use a proper hitch bar paired with safety chains strong enough to hold if disconnected, plus synchronized brakes, brake lights, and turn signals controlled by the driver. (Trailers at 3,000 lbs gross weight or less may operate without brakes only if towed by a vehicle weighing at least 2.5x the trailer's gross weight.)</li><li><strong>E-ZPass Peak Hours & Discounts:</strong> NJTA defines peak hours as 7:00 AM–9:00 AM and 4:30 PM–6:30 PM Monday through Friday, plus all day Saturday and Sunday. Check your axle count on your E-ZPass statement after passing through toll barriers.</li><li><strong>Stay Right & Zero Backing:</strong> Keep right except to pass, and never attempt U-turns or backing on ramps or shoulders.</li></ul>",
+    "qa": [
+      {
+        "q": "Can I drive a Class A motorhome or fifth wheel north of Interchange 105 on the Garden State Parkway?",
+        "a": "NJTA prohibits heavy trucks registered at 10,000 lbs or more, with 6 tires, or with 3 or more axles north of Interchange 105. Non-commercial passenger vehicles and standard motorhomes are generally permitted, though tall Class A rigs and fifth wheels should strongly consider taking the NJ Turnpike (I-95) north of Exit 105 for wider lanes and commercial bridge clearances."
+      },
+      {
+        "q": "Are double-towed trailers or flat-towed vehicles allowed on the Garden State Parkway?",
+        "a": "Flat-towing a single vehicle or pulling one trailer is permitted under N.J.A.C. 19:9-1.9 as long as you use a hitch bar with safety chains and synchronized brake lights, turn signals, and brakes. Towing more than one vehicle (triple/double towing) is prohibited."
+      },
+      {
+        "q": "When are Garden State Parkway E-ZPass peak hours for RVs?",
+        "a": "Peak hours run 7:00 AM to 9:00 AM and 4:30 PM to 6:30 PM Monday through Friday (based on entry time), and all day Saturday and Sunday. Trailer owners with a Class 1 E-ZPass tag may qualify for NJTA's published trailer discount."
+      }
+    ],
+    "recommendedGearKeys": [
+      "garmin-rv-890",
+      "rv-tpms-system",
+      "rvibrake3-auxiliary-brake",
+      "wireless-tow-lights"
+    ],
+    "gearNote": "Set your RV GPS dimensions before merging onto the Parkway, and verify synchronized braking and tire pressure before long coastal runs.",
+    "updatePrompt": "Spotted updated clearance signage or toll-barrier changes along the Garden State Parkway?",
+    "publishedDate": "2026-12-18"
+  },
   {
     "id": "rv-toad-flat-towing-technical-guide",
     "slug": "rv-toad-flat-towing-technical-guide",
@@ -328,13 +340,14 @@
     "recommendedGearKeys": [
       "rv-blowout-plug-regulator",
       "camco-water-heater-bypass-kit",
+      "heated-rv-water-hose",
       "heavy-duty-surge-protector"
     ],
-    "gearNote": "Essential air-purge adapters, bypass hardware, and electrical protection for winter storage.",
+    "gearNote": "Air-purge adapters, water heater bypass siphon hardware, heated-hose freeze protection, and storage surge defense.",
     "updatePrompt": "Have a tip for winterizing tankless water heaters, residential fridges, or four-season underbellies?",
     "publishedDate": "2026-12-16"
   },
-          {
+  {
     "id": "williamsburg-va-camping",
     "slug": "williamsburg-va",
     "eyebrow": "Regional RV Travel Guide • Williamsburg & Historic Triangle, VA",
@@ -377,7 +390,9 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "ems-surge-protector-50a",
+      "brass-water-pressure-regulator",
+      "camco-tastepure-water-filter"
     ],
     "gearNote": "Essential bridge-tunnel routing GPS and 50-amp coastal campsite electrical protection.",
     "updatePrompt": "Encountered a new low-hanging branch, I-64 construction detour, or updated site layout in the Williamsburg, Norge, or Lanexa area?",
@@ -477,41 +492,40 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector",
       "peplink-br1-mini-5g",
+      "ems-surge-protector-50a",
       "brass-water-pressure-regulator"
     ],
     "gearNote": "Essential RV-specific routing, border-corridor connectivity, and campsite utility protection.",
     "updatePrompt": "Encountered a new low-hanging branch, Niagara Scenic Parkway detour, or updated site layout in the Niagara Falls & Niagara Frontier area?",
     "publishedDate": "2026-12-10"
   },
-
   {
-  "id": "rv-internet-starlink-setup",
-  "slug": "rv-internet-starlink-setup",
-  "eyebrow": "Technical Pillar Guide • RV Systems & Infrastructure",
-  "title": "RV Internet, Starlink & Rural Cell Connectivity Guide",
-  "subtitle": "Technical Guide to Satellite Tree-Canopy Clearance, Dual-WAN Failover, Cell Boosters & 12V DC Power",
-  "lead": "A technical blueprint for reliable off-grid RV internet: clearing northern-sky tree obstructions, bonding Starlink with cellular failover, boosting weak rural towers, and running 12V DC power without inverter losses.",
-  "region": "Technical Pillars",
-  "state": "US",
-  "image": "/images/rv_internet_starlink_setup.jpg",
-  "summary": "Technical guide to RV Starlink mounting, dual-WAN cellular failover routers, 50 dB rural cell boosters, and 12V DC power budgeting.",
-  "description": "Technical guide to RV Starlink mounting, dual-WAN cellular failover routers, 50 dB rural cell boosters, and 12V DC power budgeting.",
-  "featuredCampgroundIds": [],
-  "introHtml": "<h2>🛰️ Starlink Hardware & 12V Power Budgeting: Mini vs. Standard Gen 3</h2><p>In wooded state parks and boondocking sites without shore power, choosing the wrong Starlink dish or running an AC inverter continuously can deplete a 100Ah lithium house bank overnight. Starlink Mini accepts native 12V–48V DC input directly, whereas Standard Gen 3 requires 120V AC or a dedicated 12V-to-57V PoE step-up converter.</p><div class=\"guide-table-wrap\"><table class=\"guide-tech-table\"><thead><tr><th>Hardware Model</th><th>Active Power Draw</th><th>Native Power Input</th><th>Best RV Deployment Profile</th></tr></thead><tbody><tr><td><strong>Starlink Mini</strong></td><td>25 – 40 W (18 – 22 W idle)</td><td>12V – 48V DC Barrel / USB-C PD</td><td>Boondocking, solar-only rigs, frequent camp moves</td></tr><tr><td><strong>Starlink Standard Gen 3</strong></td><td>75 – 100 W (Up to 150 W snow melt)</td><td>100 – 240V AC (or 57V DC PoE step-up)</td><td>Shore-power resorts, full-time remote work, multi-device families</td></tr><tr><td><strong>Inverter Overhead Penalty</strong></td><td>+10 – 15 W continuous idle draw</td><td>12V DC to 120V AC conversion</td><td>Eliminated by wiring direct 12V DC step-up supplies</td></tr></tbody></table></div><h3>Clearing Campground Tree Canopies</h3><p>Phased-array satellite dishes require an unobstructed 110-degree northern-sky field of view (in the Northern Hemisphere). Ground-level tripods fail quickly in densely forested Northeast and Pacific Northwest loops because surrounding pines and roof A/C shrouds block low-elevation satellite passes. Deploying a <strong>telescoping rear-ladder aluminum pole mount</strong> elevates the dish 8 to 12 feet above the roofline without requiring you to climb onto the roof membrane at every stop.</p><blockquote><strong>Pro Connectivity Tip:</strong> Before unhooking your tow vehicle or setting stabilizer jacks at a wooded site, run the Starlink app's sky-obstruction scan from the exact spot where your rear ladder or roof mount will sit. Moving forward or backward by 10 feet often clears a critical northern-sky gap.</blockquote><hr><h2>📡 Dual-WAN Failover vs. Rural Cell Boosters</h2><p>Even with an elevated mast, heavy old-growth tree canopies in state parks can cause 5-to-15-second satellite dropouts that disconnect Zoom calls or VPN sessions. Pairing Starlink with cellular data eliminates single-point connectivity failure.</p><ul><li><strong>Dual-WAN Routers (Peplink):</strong> Enterprise mobile routers accept Starlink via Ethernet WAN (with the Starlink router in Bypass Mode) alongside dual cellular SIM cards. When tree cover interrupts Starlink packets, SpeedFusion hot failover shifts traffic to cellular in milliseconds without dropping active calls.</li><li><strong>50 dB Cell Signal Boosters (weBoost):</strong> FCC-maximum +50 dB mobile boosters amplify weak, distant tower signals inside the RV cabin using an exterior omnidirectional mast antenna—ideal when you have 1 bar of outside LTE/5G signal and need reliable voice calls or phone hotspot data.</li><li><strong>MIMO Roof Antennas vs. Boosters:</strong> A signal booster amplifies single-channel signal strength for phones inside the coach, while a 2x2 or 4x4 MIMO roof antenna wired directly to a cellular router maximizes data throughput when moderate tower signal is already present.</li></ul><hr><h2>🔋 Eliminating Inverter Draw on 12V House Banks</h2><p>Running a standard 1000W–2000W pure sine wave inverter 24/7 just to power a Starlink AC brick wastes 25 to 45 amp-hours per day in inverter idle overhead alone.</p><ul><li><strong>Direct 12V DC Conversion:</strong> Wire a fused 12V-to-48V/57V DC step-up power supply directly to your RV's 12V distribution panel with a dedicated toggle switch.</li><li><strong>Overnight Sleep Scheduling:</strong> Use the Starlink app's built-in sleep schedule between midnight and 6:00 AM during dry-camping trips to cut 24-hour battery consumption by roughly 25%.</li></ul>",
-  "utilityHtml": "<h2>🛠️ Essential RV Internet, Mounting & Signal Gear</h2><p>Build a redundant, off-grid RV internet stack capable of clearing campground tree canopies and holding signal in rural dead zones:</p>",
-  "recommendedGearKeys": [
-    "starlink-rv-ladder-mount",
-    "peplink-br1-mini-5g",
-    "weboost-drive-reach-rv",
-    "starlink-12v-dc-power-kit"
-  ],
-  "gearNote": "Complete off-grid connectivity stack: elevated ladder mounting, dual-WAN failover routing, 50 dB rural cell boosting, and direct 12V DC power.",
-  "updatePrompt": "Have you tested a new Starlink roof/ladder mount or dual-carrier cellular setup in heavily wooded campgrounds?",
-  "publishedDate": "2026-12-09"
-},
-    {
+    "id": "rv-internet-starlink-setup",
+    "slug": "rv-internet-starlink-setup",
+    "eyebrow": "Technical Pillar Guide • RV Systems & Infrastructure",
+    "title": "RV Internet, Starlink & Rural Cell Connectivity Guide",
+    "subtitle": "Technical Guide to Satellite Tree-Canopy Clearance, Dual-WAN Failover, Cell Boosters & 12V DC Power",
+    "lead": "A technical blueprint for reliable off-grid RV internet: clearing northern-sky tree obstructions, bonding Starlink with cellular failover, boosting weak rural towers, and running 12V DC power without inverter losses.",
+    "region": "Technical Pillars",
+    "state": "US",
+    "image": "/images/rv_internet_starlink_setup.jpg",
+    "summary": "Technical guide to RV Starlink mounting, dual-WAN cellular failover routers, 50 dB rural cell boosters, and 12V DC power budgeting.",
+    "description": "Technical guide to RV Starlink mounting, dual-WAN cellular failover routers, 50 dB rural cell boosters, and 12V DC power budgeting.",
+    "featuredCampgroundIds": [],
+    "introHtml": "<h2>🛰️ Starlink Hardware & 12V Power Budgeting: Mini vs. Standard Gen 3</h2><p>In wooded state parks and boondocking sites without shore power, choosing the wrong Starlink dish or running an AC inverter continuously can deplete a 100Ah lithium house bank overnight. Starlink Mini accepts native 12V–48V DC input directly, whereas Standard Gen 3 requires 120V AC or a dedicated 12V-to-57V PoE step-up converter.</p><div class=\"guide-table-wrap\"><table class=\"guide-tech-table\"><thead><tr><th>Hardware Model</th><th>Active Power Draw</th><th>Native Power Input</th><th>Best RV Deployment Profile</th></tr></thead><tbody><tr><td><strong>Starlink Mini</strong></td><td>25 – 40 W (18 – 22 W idle)</td><td>12V – 48V DC Barrel / USB-C PD</td><td>Boondocking, solar-only rigs, frequent camp moves</td></tr><tr><td><strong>Starlink Standard Gen 3</strong></td><td>75 – 100 W (Up to 150 W snow melt)</td><td>100 – 240V AC (or 57V DC PoE step-up)</td><td>Shore-power resorts, full-time remote work, multi-device families</td></tr><tr><td><strong>Inverter Overhead Penalty</strong></td><td>+10 – 15 W continuous idle draw</td><td>12V DC to 120V AC conversion</td><td>Eliminated by wiring direct 12V DC step-up supplies</td></tr></tbody></table></div><h3>Clearing Campground Tree Canopies</h3><p>Phased-array satellite dishes require an unobstructed 110-degree northern-sky field of view (in the Northern Hemisphere). Ground-level tripods fail quickly in densely forested Northeast and Pacific Northwest loops because surrounding pines and roof A/C shrouds block low-elevation satellite passes. Deploying a <strong>telescoping rear-ladder aluminum pole mount</strong> elevates the dish 8 to 12 feet above the roofline without requiring you to climb onto the roof membrane at every stop.</p><blockquote><strong>Pro Connectivity Tip:</strong> Before unhooking your tow vehicle or setting stabilizer jacks at a wooded site, run the Starlink app's sky-obstruction scan from the exact spot where your rear ladder or roof mount will sit. Moving forward or backward by 10 feet often clears a critical northern-sky gap.</blockquote><hr><h2>📡 Dual-WAN Failover vs. Rural Cell Boosters</h2><p>Even with an elevated mast, heavy old-growth tree canopies in state parks can cause 5-to-15-second satellite dropouts that disconnect Zoom calls or VPN sessions. Pairing Starlink with cellular data eliminates single-point connectivity failure.</p><ul><li><strong>Dual-WAN Routers (Peplink):</strong> Enterprise mobile routers accept Starlink via Ethernet WAN (with the Starlink router in Bypass Mode) alongside dual cellular SIM cards. When tree cover interrupts Starlink packets, SpeedFusion hot failover shifts traffic to cellular in milliseconds without dropping active calls.</li><li><strong>50 dB Cell Signal Boosters (weBoost):</strong> FCC-maximum +50 dB mobile boosters amplify weak, distant tower signals inside the RV cabin using an exterior omnidirectional mast antenna—ideal when you have 1 bar of outside LTE/5G signal and need reliable voice calls or phone hotspot data.</li><li><strong>MIMO Roof Antennas vs. Boosters:</strong> A signal booster amplifies single-channel signal strength for phones inside the coach, while a 2x2 or 4x4 MIMO roof antenna wired directly to a cellular router maximizes data throughput when moderate tower signal is already present.</li></ul><hr><h2>🔋 Eliminating Inverter Draw on 12V House Banks</h2><p>Running a standard 1000W–2000W pure sine wave inverter 24/7 just to power a Starlink AC brick wastes 25 to 45 amp-hours per day in inverter idle overhead alone.</p><ul><li><strong>Direct 12V DC Conversion:</strong> Wire a fused 12V-to-48V/57V DC step-up power supply directly to your RV's 12V distribution panel with a dedicated toggle switch.</li><li><strong>Overnight Sleep Scheduling:</strong> Use the Starlink app's built-in sleep schedule between midnight and 6:00 AM during dry-camping trips to cut 24-hour battery consumption by roughly 25%.</li></ul>",
+    "utilityHtml": "<h2>🛠️ Essential RV Internet, Mounting & Signal Gear</h2><p>Build a redundant, off-grid RV internet stack capable of clearing campground tree canopies and holding signal in rural dead zones:</p>",
+    "recommendedGearKeys": [
+      "starlink-rv-ladder-mount",
+      "peplink-br1-mini-5g",
+      "weboost-drive-reach-rv",
+      "starlink-12v-dc-power-kit"
+    ],
+    "gearNote": "Complete off-grid connectivity stack: elevated ladder mounting, dual-WAN failover routing, 50 dB rural cell boosting, and direct 12V DC power.",
+    "updatePrompt": "Have you tested a new Starlink roof/ladder mount or dual-carrier cellular setup in heavily wooded campgrounds?",
+    "publishedDate": "2026-12-09"
+  },
+  {
     "id": "cape-cod-camping",
     "slug": "cape-cod-rv-camping",
     "eyebrow": "Regional RV Travel Guide • Cape Cod & Islands Gateway",
@@ -552,8 +566,8 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector",
       "rv-dash-cam-backup-camera",
+      "ems-surge-protector-50a",
       "tri-lynx-blocks"
     ],
     "gearNote": "Essential RV GPS routing, 50-amp pedestal protection, and leveling gear for Cape Cod highways and sandy kettle-pond sites.",
@@ -605,10 +619,11 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector",
-      "tri-lynx-blocks"
+      "tri-lynx-blocks",
+      "dogbone-adapter-30a-to-50a",
+      "weboost-drive-reach-rv"
     ],
-    "gearNote": "Essential height-aware GPS routing for peninsula causeways, EMS voltage protection for island feeder lines, and leveling blocks for terraced riverfront pads.",
+    "gearNote": "Height-aware GPS routing for peninsula causeways, leveling blocks for terraced pads, 30A-to-50A adapter flexibility, and shoreline signal boosting.",
     "updatePrompt": "Encountered a new low-hanging branch, Thousand Islands bridge construction, or updated site layouts in the Thousand Islands & Eastern Lake Ontario area?",
     "publishedDate": "2026-12-07"
   },
@@ -653,9 +668,11 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "andersen-levelers",
+      "dogbone-adapter-30a-to-50a",
+      "weboost-drive-reach-rv"
     ],
-    "gearNote": "Essential height-aware GPS routing for Sussex County backroads and EMS voltage protection for 30-amp wooded loops.",
+    "gearNote": "Height-aware GPS routing for Sussex County backroads, rapid leveling, 30A-to-50A pedestal adaptation, and valley cell boosting.",
     "updatePrompt": "Encountered a new low-hanging branch, Route 206 construction detours, or updated site layouts in the Northwest NJ & Skylands area?",
     "publishedDate": "2026-12-07"
   },
@@ -704,10 +721,11 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector",
-      "tri-lynx-blocks"
+      "rvibrake3-auxiliary-brake",
+      "tri-lynx-blocks",
+      "weboost-drive-reach-rv"
     ],
-    "gearNote": "Essential RV-specific mountain routing, surge protection, and leveling gear for Berkshire grades.",
+    "gearNote": "Mountain-grade GPS routing, supplemental toad braking for MA-2 descents, leveling blocks, and forest cellular boosting.",
     "updatePrompt": "Encountered a new low-hanging branch, road construction detour, or updated site layout in The Berkshires?",
     "publishedDate": "2026-11-25"
   },
@@ -755,39 +773,42 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "ems-surge-protector-50a",
+      "brass-water-pressure-regulator",
+      "camco-tastepure-water-filter"
     ],
-    "gearNote": "Essential GPS routing and 30/50-amp pedestal protection for Lake Erie shoreline travel.",
+    "gearNote": "RV GPS routing around Erie rail underpasses, 50-amp summer pedestal protection, pressure regulation, and inline well-water filtration.",
     "updatePrompt": "Encountered a new low-hanging branch, Presque Isle detour, or updated site layout in the Erie & Lake Erie Shoreline area?",
     "publishedDate": "2026-11-23"
   },
   {
-  "id": "mid-atlantic-christmas-camping",
-  "slug": "mid-atlantic-christmas",
-  "eyebrow": "Seasonal RV Travel Guide • Mid-Atlantic Holiday Destinations",
-  "title": "Mid-Atlantic Christmas & Winter RV Camping Guide",
-  "subtitle": "Big-Rig Holiday Resorts, Candylane Shuttles & Winterized Full-Hookup Stays",
-  "lead": "Explore the top Mid-Atlantic RV resorts open through December with direct holiday light show shuttles, on-site Christmas parades, and big-rig winter utility access.",
-  "region": "Mid-Atlantic (PA & MD)",
-  "image": "/images/mid-atlantic-christmas-guide.jpg",
-  "summary": "Verified big-rig RV guide to Mid-Atlantic campgrounds hosting Christmas and winter holiday programming, featuring Hershey Park Camping Resort, Elizabethtown / Hershey KOA Holiday, and Cherry Hill Park.",
-  "featuredCampgroundIds": [
-    "hershey-park-camping-resort",
-    "elizabethtown-hershey-koa",
-    "cherry-hill-park"
-  ],
-  "introHtml": "<h2>🎄 Why the Mid-Atlantic Shines for Christmas RV Camping</h2><p>While most Northeast and Mid-Atlantic campgrounds winterize and close by November, a select group of full-service resorts keep their 50-amp pull-through avenues open through December and New Year&apos;s. From Hersheypark Christmas Candylane to Washington, D.C.&apos;s National Christmas Tree, these three verified big-rig destinations combine winter-ready pads with festive on-site programming and effortless attraction access.</p><h3>Featured Holiday Campgrounds & Christmas Activities</h3><ul><li><strong>Hershey Park Camping Resort (Hummelstown, PA):</strong> Open into January with dedicated <em>Hersheypark Christmas Candylane</em> camping packages (mid-November through early January), complimentary front-gate holiday shuttle service, and December <em>S&apos;More Fun</em> site fire-pit packages.</li><li><strong>Elizabethtown / Hershey KOA Holiday (Elizabethtown, PA):</strong> Hosts a packed December calendar in Lancaster/Lebanon farm country, including the <em>Christmas Golf Cart & Bike Parade with Hot Chocolate Social</em> (December 19), <em>Winter Wonderland Weekend</em> (December 26–27), and <em>New Year&apos;s Eve</em> celebrations.</li><li><strong>Cherry Hill Park (College Park, MD):</strong> Operates year-round with a dedicated <em>Snowbird & Cold-Weather Camping</em> program (December 1 – February 28), offering heated indoor hot tub and sauna facilities, clubhouse fireplace lounge, on-site propane/firewood delivery, and direct transit shuttles into Washington, D.C. for Capitol holiday lights.</li></ul><hr><h2>🚚 Winter Rig Clearance & Holiday Corridor Routing</h2><p>December travel across central Pennsylvania and the I-95 corridor requires sticking to primary multi-lane arteries to avoid unplowed rural township roads and low-hanging winter ice loads on secondary branches.</p><h3>Key Highway Approaches</h3><ul><li><strong>Hershey & Elizabethtown Corridor (US-322 & PA-283):</strong> Use US-322 to Hockersville Road and Sweet Street for wide, commercial-grade access into Hershey Park Camping Resort, or take PA-283 directly to Turnpike Road for unobstructed big-rig entry into Elizabethtown / Hershey KOA Holiday.</li><li><strong>Washington, D.C. Metro Approach (I-495/I-95 Exit 25):</strong> Exit the Capital Beltway onto US-1 South and turn immediately right onto Cherry Hill Road for a wide one-mile suburban approach into Cherry Hill Park without navigating downtown D.C. low bridges.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Winter snow and freezing rain weigh down tree limbs along interior campground loops—stick to the main paved pull-through avenues (such as Cherry Hill&apos;s Yellowstone/Bryce Canyon loops or Hershey&apos;s Main Avenue) for maximum roof and slide-out clearance.</blockquote>",
-  "utilityHtml": "<h2>⚡ Cold-Weather Infrastructure & Winter Utility Insights</h2><ul><li><strong>50-Amp Electric Heating Loads:</strong> Running dual heat pumps or electric space heaters in sub-freezing temperatures pushes 50-amp pedestals near capacity; use a heavy-duty EMS surge protector to guard against winter voltage drops.</li><li><strong>Heated Water Hose & Freeze Protection:</strong> Keep a thermostatically controlled heated fresh-water hose connected and unhook overnight during hard freezes below 25°F to protect park risers and onboard plumbing.</li><li><strong>On-Site Propane & Indoor Amenities:</strong> Cherry Hill Park offers convenient on-site propane and firewood delivery alongside heated bathhouses, while both Hershey-area resorts maintain winterized full-hookup pull-through rows and heated comfort stations.</li></ul>",
-  "recommendedGearKeys": [
-    "garmin-rv-890",
-    "heavy-duty-surge-protector",
-    "rv-dash-cam-backup-camera"
-  ],
-  "gearNote": "Essential winter highway routing, EMS voltage protection for electric heating loads, and tight-loop visibility.",
-  "updatePrompt": "Encountered winter water-riser shutoffs, holiday shuttle schedule changes, or snow-routing detours at Hershey or Cherry Hill Park?",
-  "publishedDate": "2026-11-20"
-},
-    {
+    "id": "mid-atlantic-christmas-camping",
+    "slug": "mid-atlantic-christmas",
+    "eyebrow": "Seasonal RV Travel Guide • Mid-Atlantic Holiday Destinations",
+    "title": "Mid-Atlantic Christmas & Winter RV Camping Guide",
+    "subtitle": "Big-Rig Holiday Resorts, Candylane Shuttles & Winterized Full-Hookup Stays",
+    "lead": "Explore the top Mid-Atlantic RV resorts open through December with direct holiday light show shuttles, on-site Christmas parades, and big-rig winter utility access.",
+    "region": "Mid-Atlantic (PA & MD)",
+    "image": "/images/mid-atlantic-christmas-guide.jpg",
+    "summary": "Verified big-rig RV guide to Mid-Atlantic campgrounds hosting Christmas and winter holiday programming, featuring Hershey Park Camping Resort, Elizabethtown / Hershey KOA Holiday, and Cherry Hill Park.",
+    "featuredCampgroundIds": [
+      "hershey-park-camping-resort",
+      "elizabethtown-hershey-koa",
+      "cherry-hill-park"
+    ],
+    "introHtml": "<h2>🎄 Why the Mid-Atlantic Shines for Christmas RV Camping</h2><p>While most Northeast and Mid-Atlantic campgrounds winterize and close by November, a select group of full-service resorts keep their 50-amp pull-through avenues open through December and New Year&apos;s. From Hersheypark Christmas Candylane to Washington, D.C.&apos;s National Christmas Tree, these three verified big-rig destinations combine winter-ready pads with festive on-site programming and effortless attraction access.</p><h3>Featured Holiday Campgrounds & Christmas Activities</h3><ul><li><strong>Hershey Park Camping Resort (Hummelstown, PA):</strong> Open into January with dedicated <em>Hersheypark Christmas Candylane</em> camping packages (mid-November through early January), complimentary front-gate holiday shuttle service, and December <em>S&apos;More Fun</em> site fire-pit packages.</li><li><strong>Elizabethtown / Hershey KOA Holiday (Elizabethtown, PA):</strong> Hosts a packed December calendar in Lancaster/Lebanon farm country, including the <em>Christmas Golf Cart & Bike Parade with Hot Chocolate Social</em> (December 19), <em>Winter Wonderland Weekend</em> (December 26–27), and <em>New Year&apos;s Eve</em> celebrations.</li><li><strong>Cherry Hill Park (College Park, MD):</strong> Operates year-round with a dedicated <em>Snowbird & Cold-Weather Camping</em> program (December 1 – February 28), offering heated indoor hot tub and sauna facilities, clubhouse fireplace lounge, on-site propane/firewood delivery, and direct transit shuttles into Washington, D.C. for Capitol holiday lights.</li></ul><hr><h2>🚚 Winter Rig Clearance & Holiday Corridor Routing</h2><p>December travel across central Pennsylvania and the I-95 corridor requires sticking to primary multi-lane arteries to avoid unplowed rural township roads and low-hanging winter ice loads on secondary branches.</p><h3>Key Highway Approaches</h3><ul><li><strong>Hershey & Elizabethtown Corridor (US-322 & PA-283):</strong> Use US-322 to Hockersville Road and Sweet Street for wide, commercial-grade access into Hershey Park Camping Resort, or take PA-283 directly to Turnpike Road for unobstructed big-rig entry into Elizabethtown / Hershey KOA Holiday.</li><li><strong>Washington, D.C. Metro Approach (I-495/I-95 Exit 25):</strong> Exit the Capital Beltway onto US-1 South and turn immediately right onto Cherry Hill Road for a wide one-mile suburban approach into Cherry Hill Park without navigating downtown D.C. low bridges.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Winter snow and freezing rain weigh down tree limbs along interior campground loops—stick to the main paved pull-through avenues (such as Cherry Hill&apos;s Yellowstone/Bryce Canyon loops or Hershey&apos;s Main Avenue) for maximum roof and slide-out clearance.</blockquote>",
+    "utilityHtml": "<h2>⚡ Cold-Weather Infrastructure & Winter Utility Insights</h2><ul><li><strong>50-Amp Electric Heating Loads:</strong> Running dual heat pumps or electric space heaters in sub-freezing temperatures pushes 50-amp pedestals near capacity; use a heavy-duty EMS surge protector to guard against winter voltage drops.</li><li><strong>Heated Water Hose & Freeze Protection:</strong> Keep a thermostatically controlled heated fresh-water hose connected and unhook overnight during hard freezes below 25°F to protect park risers and onboard plumbing.</li><li><strong>On-Site Propane & Indoor Amenities:</strong> Cherry Hill Park offers convenient on-site propane and firewood delivery alongside heated bathhouses, while both Hershey-area resorts maintain winterized full-hookup pull-through rows and heated comfort stations.</li></ul>",
+    "recommendedGearKeys": [
+      "garmin-rv-890",
+      "ems-surge-protector-50a",
+      "heated-rv-water-hose",
+      "rv-dash-cam-backup-camera"
+    ],
+    "gearNote": "Winter highway routing, 50-amp EMS protection for electric heating loads, freeze-rated water supply, and tight-loop visibility.",
+    "updatePrompt": "Encountered winter water-riser shutoffs, holiday shuttle schedule changes, or snow-routing detours at Hershey or Cherry Hill Park?",
+    "publishedDate": "2026-11-20"
+  },
+  {
     "id": "pa-wilds-pa-grand-canyon-camping",
     "slug": "pa-wilds-pa-grand-canyon",
     "eyebrow": "Regional RV Travel Guide • PA Wilds & PA Grand Canyon",
@@ -796,7 +817,7 @@
     "lead": "Navigate Pine Creek Gorge (the Pennsylvania Grand Canyon) without getting trapped on steep Tioga State Forest mountain grades or dead-end canyon rim roads.",
     "region": "PA Wilds & PA Grand Canyon",
     "state": "PA",
-    "lat": 41.6980,
+    "lat": 41.698,
     "lng": -77.4516,
     "image": "/images/pa-wilds-pa-grand-canyon-guide.jpg",
     "summary": "Verified big-rig routing and campground guide for Wellsboro, Pine Creek Gorge (PA Grand Canyon), and the eastern PA Wilds. Covers US-6, PA-660, and PA-414 valley approaches, canyon rim rig limits, and 6 audited campgrounds.",
@@ -830,9 +851,11 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
+      "starlink-rv-ladder-mount",
+      "weboost-drive-reach-rv",
       "heavy-duty-surge-protector"
     ],
-    "gearNote": "Essential offline RV-dimension routing for zero-signal canyon corridors and EMS pedestal protection.",
+    "gearNote": "Offline RV routing for zero-signal canyon corridors, remote connectivity gear, and EMS pedestal protection.",
     "updatePrompt": "Encountered a new low-hanging branch, washout detour, or updated site layout in the Wellsboro / PA Grand Canyon area?",
     "publishedDate": "2026-11-20"
   },
@@ -879,7 +902,9 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "rv-dash-cam-backup-camera",
+      "ems-surge-protector-50a",
+      "brass-water-pressure-regulator"
     ],
     "gearNote": "Essential RV-specific routing to avoid restricted battlefield roads and EMS power protection for summer peak loads.",
     "updatePrompt": "Encountered a new low-hanging branch, road construction detour, or updated site layout in the Gettysburg & South-Central PA area?",
@@ -931,9 +956,11 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "heavy-duty-surge-protector",
+      "brass-water-pressure-regulator",
+      "x-chock-wheel-stabilizers"
     ],
-    "gearNote": "Essential GPS navigation and campsite utility protection.",
+    "gearNote": "I-87 bypass routing around Lake George Village, wooded-loop surge protection, variable well PSI regulation, and site stabilization.",
     "updatePrompt": "Encountered a new low-hanging branch, local road detours, or updated site layouts in the Adirondacks & Lake George area?",
     "publishedDate": "2026-11-18"
   },
@@ -980,9 +1007,11 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "rvibrake3-auxiliary-brake",
+      "camco-curved-leveler",
+      "weboost-drive-reach-rv"
     ],
-    "gearNote": "Essential GPS navigation and campsite utility protection.",
+    "gearNote": "Pocono gorge routing, supplemental braking for steep ridge descents, curved leveling, and valley signal boosting.",
     "updatePrompt": "Encountered a new low-hanging branch, local road detours, or updated site layouts in the Jim Thorpe & Pocono Gorge area?",
     "publishedDate": "2026-11-11"
   },
@@ -1027,9 +1056,11 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "heavy-duty-surge-protector",
+      "camco-tastepure-water-filter",
+      "weboost-drive-reach-rv"
     ],
-    "gearNote": "Essential GPS navigation and campsite utility protection.",
+    "gearNote": "Bridge/tunnel bypass routing, coastal pedestal surge protection, inline filtration for shore wells, and saltmarsh cell boosting.",
     "updatePrompt": "Encountered a new low-hanging branch, local road detours, or updated site layouts in the Chesapeake Bay area?",
     "publishedDate": "2026-11-09"
   },
@@ -1075,9 +1106,11 @@
     ],
     "recommendedGearKeys": [
       "rv-tpms-system",
-      "heavy-duty-surge-protector"
+      "ems-surge-protector-50a",
+      "brass-water-pressure-regulator",
+      "tri-lynx-blocks"
     ],
-    "gearNote": "Essential highway safety and campsite utility protection.",
+    "gearNote": "Bridge crosswind monitoring, 50-amp summer EMS protection, coastal pressure regulation, and sandy-site leveling.",
     "updatePrompt": "Encountered a low-hanging branch, local road detours, or updated site layouts along Route 50 or Route 113?",
     "publishedDate": "2026-11-06"
   },
@@ -1097,14 +1130,16 @@
     "introHtml": "<h2>💧 Water Pressure Regulation: Protecting PEX Fittings & Vinyl Hose</h2><p>Campground municipal water pressure varies dramatically across North America. While standard residential plumbing operates at 60–80 PSI, standard RV flexible PEX tubing and plastic crimp fittings are rated for a safe continuous working limit of <strong>40 to 50 PSI</strong>.</p><div class=\"guide-table-wrap\"><table class=\"guide-tech-table\"><thead><tr><th>Component / System</th><th>Safe Operating Range</th><th>Failure / Damage Risk</th></tr></thead><tbody><tr><td><strong>Factory RV PEX & Fittings</strong></td><td>40 – 50 PSI</td><td>Splitting soft lines, popping plastic crimp connectors</td></tr><tr><td><strong>Onboard Tankless Water Heaters</strong></td><td>45 – 55 PSI (Requires min. 0.9 GPM flow)</td><td>Flow-switch chatter or cold-water sandwiching under low pressure</td></tr><tr><td><strong>Unregulated Campground Spigots</strong></td><td>60 – 110+ PSI (Varies by location)</td><td>Catastrophic internal flooding, bursting freshwater drinking hoses</td></tr></tbody></table></div><h3>Adjustable Brass Regulators vs. Fixed Restrictors</h3><p>Cheap fixed-rate brass restrictors narrow the water orifice but do not maintain static pressure regulation. When faucets are closed, static line pressure equalizes with the campground spigot, subjecting your internal lines to full pressure surges. Always deploy an <strong>adjustable brass pressure regulator with an oil-filled pressure gauge</strong> directly at the campground spigot before attaching your hose.</p><blockquote><strong>Pro Plumbing Tip:</strong> Always attach your pressure regulator to the campground spigot <em>first</em>, before connecting your drinking hose. This protects both your drinking hose and internal plumbing from high-pressure spikes.</blockquote><hr><h2>🛡️ Water Filtration & Contaminant Protection</h2><p>Campground water sources range from chlorinated municipal supplies to untreated deep well water containing high mineral concentrations, sediment, and sulfur.</p><ul><li><strong>Stage 1 (Sediment Filtration):</strong> 5-micron inline spun polypropylene filters remove rust particles, sand, and visible debris before water enters your lines.</li><li><strong>Stage 2 (Activated Carbon Block):</strong> Eliminates chlorine taste, odor, heavy metals, and volatile organic compounds (VOCs).</li><li><strong>Dual-Canister Exterior Setups:</strong> Mount external dual-stage canisters on your utility bay bumper or ground frame for high-flow filtration without sacrificing interior water pressure.</li></ul><hr><h2>🚰 City Water Connection vs. Fresh Tank Gravity Fill</h2><p>Understanding when to run off municipal pressure versus your onboard 12V demand pump prevents check-valve failure and internal freshwater tank overflow.</p><ul><li><strong>City Water Inlet:</strong> Feeds interior fixtures directly using external spigot pressure. Contains an internal check valve to prevent city water from back-flowing into your fresh holding tank. If your fresh tank fills on its own while hooked to city water, this internal check valve has failed or seated improperly.</li><li><strong>Fresh Water Tank & 12V Pump:</strong> Fill the holding tank via gravity or city fill selector valve. Turn off the 12V water pump when connected to city pressure to avoid pump cycling and motor wear.</li></ul>",
     "utilityHtml": "<h2>🛠️ Essential Plumbing & Water Protection Gear</h2><p>Protect internal PEX fittings and maintain safe drinking water pressure across municipal and deep-well campground spigots:</p>",
     "recommendedGearKeys": [
-      "water-pressure-regulator",
-      "camco-tastepure-water-filter"
+      "brass-water-pressure-regulator",
+      "camco-tastepure-water-filter",
+      "zero-g-rv-water-hose",
+      "camco-rhino-sewer-hose"
     ],
-    "gearNote": "Protects internal PEX plumbing and delivers clean drinking water at camp.",
+    "gearNote": "Complete campsite water and waste setup: adjustable pressure regulation, inline sediment/carbon filtration, drinking hose, and sewer kit.",
     "updatePrompt": "Have you encountered extreme spigot pressures or regional water quality issues on your trips?",
     "publishedDate": "2026-11-05"
   },
-    {
+  {
     "id": "delaware-water-gap-camping",
     "slug": "delaware-water-gap-camping",
     "eyebrow": "Regional RV Travel Guide • Delaware Water Gap (PA & NJ)",
@@ -1151,9 +1186,11 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "heavy-duty-surge-protector",
+      "camco-tastepure-water-filter",
+      "weboost-drive-reach-rv"
     ],
-    "gearNote": "Essential GPS navigation and campsite utility protection.",
+    "gearNote": "Bridge-ban GPS routing, rural river-corridor surge protection, inline spring-well filtration, and gap signal boosting.",
     "updatePrompt": "Encountered a low branch along Route 209, updated bridge weight limits, or local road detours?",
     "publishedDate": "2026-11-05"
   },
@@ -1173,13 +1210,16 @@
     "introHtml": "<h2>⚡ 30-Amp vs. 50-Amp Shore Power: Understanding the Math</h2><p>The most common misconception in RV power management is that 50-amp service provides only 66% more capacity than 30-amp service. In reality, a 50-amp system supplies more than <strong>three times the total available wattage</strong> of a 30-amp system.</p><div class=\"guide-table-wrap\"><table class=\"guide-tech-table\"><thead><tr><th>Specification</th><th>30-Amp Service (TT-30R)</th><th>50-Amp Service (14-50R)</th></tr></thead><tbody><tr><td><strong>Configuration</strong></td><td>120V Single-Leg (3 prongs)</td><td>120V/240V Dual-Leg (4 prongs)</td></tr><tr><td><strong>Total Current Capacity</strong></td><td>30 Amps total</td><td>50 Amps per leg (100 Amps total)</td></tr><tr><td><strong>Max Available Power</strong></td><td><strong>3,600 Watts</strong> (120V × 30A)</td><td><strong>12,000 Watts</strong> (120V × 50A × 2)</td></tr><tr><td><strong>Typical Load Limit</strong></td><td>1 Air Conditioner + light loads</td><td>2–3 Air Conditioners + full residential appliances</td></tr></tbody></table></div><hr><h2>🔥 Summer Grid Overloads & Voltage Drop Protection</h2><p>During peak summer months, regional campgrounds with high occupancy experience severe voltage drops as dozens of rigs run multiple air conditioners simultaneously. Nominal 120V utility power can plunge below 104V under heavy grid strain.</p><h3>Why Low Voltage Kills RV Equipment</h3><p>When supply voltage drops, electric motors (such as A/C compressors and microwave magnetrons) draw more amperage to maintain rated power output. This increase in current generates excessive heat in motor windings, leading to premature component failure or tripped breakers.</p><ul><li><strong>Safe Operational Range:</strong> 108V AC to 132V AC</li><li><strong>Critical Hazard Threshold:</strong> Sustained drops below 104V AC</li><li><strong>Mitigation Strategy:</strong> Deploy an Energy Management System (EMS) hardwired or portable unit that automatically disconnects power when voltage drops outside safe parameters.</li></ul><blockquote><strong>Pro Electrical Tip:</strong> Always turn off the pedestal circuit breaker <em>before</em> plugging in or unplugging your shore cord. Connecting under load creates an electrical arc that pits and burns the pedestal receptacle and your plug blades over time, increasing contact resistance.</blockquote><hr><h2>🔌 Safe Adapter Usage & Dogbone Protocols</h2><p>Adapting between 50A, 30A, and standard 15A/20A household outlets is common, but requires strict power budgeting to prevent nuisance trips or overheating adapters.</p><ul><li><strong>50A Rig to 30A Pedestal (Dogbone Adapter):</strong> Safely steps down connection physical sizing, but restricts your rig to 3,600 total watts. You must manage loads manually—running 2 rooftop A/C units simultaneously will immediately trip the 30A pedestal breaker.</li><li><strong>30A Rig to 50A Pedestal:</strong> Safe to run. Your rig's main 30A breaker remains the primary protection point, ensuring your internal wiring receives no more than 30 amps.</li><li><strong>15A/20A Household Outlets (Trickle Shore Power):</strong> Suitable only for battery maintenance, residential fridge pre-cooling, and minor 12V system battery charging. Avoid long extension cords with light wire gauge; use heavy-duty 10 AWG or 12 AWG extension cords for runs under 50 feet.</li></ul>",
     "utilityHtml": "<h2>🛠️ Essential Electrical Protection Gear</h2><p>Protecting your onboard electrical investment against open neutrals, reverse polarity, high/low voltage spikes, and physical surge damage requires dedicated monitoring gear:</p>",
     "recommendedGearKeys": [
-      "heavy-duty-surge-protector"
+      "ems-surge-protector-50a",
+      "heavy-duty-surge-protector",
+      "dogbone-adapter-30a-to-50a",
+      "heavy-duty-dogbone-adapter"
     ],
-    "gearNote": "Full EMS protection against open neutral, reverse polarity, and low-voltage grid sags.",
+    "gearNote": "Complete 30A/50A power kit covering full EMS protection and bidirectional dogbone adapters.",
     "updatePrompt": "Have you encountered specific campground power grid issues or pedestal anomalies during your travels?",
     "publishedDate": "2026-11-03"
   },
-    {
+  {
     "id": "hershey-brandywine-pa-camping",
     "slug": "hershey-brandywine-pa-camping",
     "eyebrow": "Regional RV Travel Guide • Hershey & Brandywine PA",
@@ -1222,9 +1262,11 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "ems-surge-protector-50a",
+      "heated-rv-water-hose",
+      "rv-dash-cam-backup-camera"
     ],
-    "gearNote": "Essential GPS navigation and campsite utility protection.",
+    "gearNote": "Height-aware highway routing, 50-amp resort surge protection, cold-weather water hose protection, and tight-loop backing visibility.",
     "updatePrompt": "Encountered a low branch along Route 741, updated staging rules, or local road detours?",
     "publishedDate": "2026-11-03"
   },
@@ -1278,9 +1320,11 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "ems-surge-protector-50a",
+      "brass-water-pressure-regulator",
+      "camco-tastepure-water-filter"
     ],
-    "gearNote": "Essential GPS navigation and campsite utility protection.",
+    "gearNote": "Parkway/Pinelands RV routing, 50-amp summer shore power protection, pressure regulation, and inline coastal water filtration.",
     "updatePrompt": "Encountered a low branch along Route 9, updated staging rules, or local road detours?",
     "publishedDate": "2026-11-02"
   },
@@ -1303,13 +1347,15 @@
     "utilityHtml": "<h2>🛠️ Essential Towing & Routing Safety Gear</h2><p>Equip your cab and utility bay with commercial-grade RV routing and electrical protection gear:</p>",
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "rvibrake3-auxiliary-brake",
+      "rv-tpms-system",
+      "blue-ox-tow-bar"
     ],
-    "gearNote": "Essential GPS navigation and campsite utility protection.",
+    "gearNote": "Core heavy-rig towing kit: clearance-aware GPS, proportional auxiliary braking, tire monitoring, and Class IV tow bar.",
     "updatePrompt": "Have mechanical insights, weight scale tips, or routing warnings to share with fellow towers?",
     "publishedDate": "2026-11-01"
   },
-    {
+  {
     "id": "lancaster-amish-country-camping",
     "slug": "lancaster-amish-country-camping",
     "eyebrow": "Regional RV Travel Guide • Lancaster County & Amish Country",
@@ -1354,9 +1400,11 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "rv-dash-cam-backup-camera",
+      "ems-surge-protector-50a",
+      "brass-water-pressure-regulator"
     ],
-    "gearNote": "Essential GPS navigation and campsite utility protection.",
+    "gearNote": "Covered-bridge bypass routing, buggy-road visibility, 50-amp summer resort protection, and well-water pressure regulation.",
     "updatePrompt": "Encountered a new low-hanging branch, local road detours, or updated site layouts in Lancaster County?",
     "publishedDate": "2026-11-01"
   },
@@ -1370,7 +1418,7 @@
     "region": "Hudson Valley & Catskills",
     "state": "NY",
     "lat": 42.2169,
-    "lng": -73.8690,
+    "lng": -73.869,
     "image": "/images/jellystone_park_gardiner.jpg",
     "summary": "Expert RV camping guide for the Hudson Valley and Catskills region. Verified big-rig clearances, highway routing strategies, and audited campground reviews.",
     "description": "Expert RV camping guide for the Hudson Valley and Catskills region. Verified big-rig clearances, highway routing strategies, and audited campground reviews.",
@@ -1405,9 +1453,11 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "rvibrake3-auxiliary-brake",
+      "dogbone-adapter-30a-to-50a",
+      "weboost-drive-reach-rv"
     ],
-    "gearNote": "Essential GPS navigation and campsite utility protection.",
+    "gearNote": "Parkway-ban GPS routing, mountain-notch braking control, 30A-to-50A pedestal adaptation, and Catskills valley signal boosting.",
     "updatePrompt": "Encountered a new low-hanging branch, local road detours, or updated site layouts in the Hudson Valley or Catskills?",
     "publishedDate": "2026-10-30"
   },
@@ -1456,9 +1506,11 @@
     ],
     "recommendedGearKeys": [
       "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "rvibrake3-auxiliary-brake",
+      "camco-tastepure-water-filter",
+      "weboost-drive-reach-rv"
     ],
-    "gearNote": "Essential GPS navigation and campsite utility protection for Finger Lakes RVing.",
+    "gearNote": "Rail-trestle bypass routing, steep-gorge descent braking, inline lake-well filtration, and gorge cell boosting.",
     "updatePrompt": "Encountered a new low-hanging branch, local road detours, or updated site layouts in the Finger Lakes area?",
     "publishedDate": "2026-10-30"
   },
@@ -1505,11 +1557,14 @@
       }
     ],
     "recommendedGearKeys": [
-      "heavy-duty-surge-protector",
-      "water-pressure-regulator"
+      "brass-water-pressure-regulator",
+      "camco-tastepure-water-filter",
+      "garmin-rv-890",
+      "heavy-duty-surge-protector"
     ],
-    "gearNote": "Essential utility protection and campsite setup for Southeastern CT camping.",
+    "gearNote": "Adjustable pressure regulation and inline filtration for deep Thames Valley wells, Amtrak-underpass GPS routing, and surge protection.",
     "updatePrompt": "Encountered a new low-hanging branch, local road detours, or updated site layouts in the Bozrah area?",
     "publishedDate": "2026-10-28"
   }
 ]
+Displaying guides.json.
