@@ -1510,20 +1510,20 @@
     "updatePrompt": "Encountered a new low-hanging branch, local road detours, or updated site layouts in the Finger Lakes area?",
     "publishedDate": "2026-10-30"
   },
-  {
+    {
     "id": "bozrah-ct-camping",
     "slug": "bozrah-ct-camping",
     "eyebrow": "Regional RV Travel Guide • Southeastern Connecticut",
     "title": "Bozrah CT Camping & Regional RV Navigation Guide",
     "subtitle": "Complete Big Rig Navigation, State Parks & RV Resort Guide for Mystic, Bozrah & Griswold",
-    "lead": "Your ground-truth clearance, big-rig highway routing, and hand-selected campground guide for Bozrah, Preston, Griswold, and the greater Mystic Seaport corridor.",
+    "lead": "Your ground-truth clearance, big-rig highway routing, and campground guide for Bozrah, CT—featuring Odetah Camping Resort, year-round Acorn Acres Campground, and four nearby Preston, Griswold, and Baltic parks near Mystic Seaport.",
     "region": "Southeastern Connecticut",
     "state": "CT",
     "lat": 41.5481,
     "lng": -72.1752,
     "image": "/images/guides/bozrah_ct_cover.jpg",
-    "summary": "Everything you need to know about RVing in Bozrah and Southeastern Connecticut—from navigating narrow rural state routes to hand-selected big-rig resorts and quiet state parks near Mystic Seaport.",
-    "description": "Everything you need to know about RVing in Bozrah and Southeastern Connecticut—from navigating narrow rural state routes to hand-selected big-rig resorts and quiet state parks near Mystic Seaport.",
+    "summary": "Verified Bozrah, CT camping and big-rig RV guide featuring Odetah Camping Resort (seasonal May–Oct, up to 80 ft) and Acorn Acres Campground (year-round, 200+ sites), plus CT-2 Exit 23 and I-395 routing, low-bridge alerts near Mystic, and nearby state parks.",
+    "description": "Verified Bozrah, CT camping and big-rig RV guide featuring Odetah Camping Resort (seasonal May–Oct, up to 80 ft) and Acorn Acres Campground (year-round, 200+ sites), plus CT-2 Exit 23 and I-395 routing, low-bridge alerts near Mystic, and nearby state parks.",
     "featuredCampgroundIds": [
       "strawberry-park-rv-resort",
       "hidden-acres-family-campground",
@@ -1532,12 +1532,16 @@
       "salt-rock-state-campground",
       "odetah-camping-resort"
     ],
-    "introHtml": "<h2>🌲 Why Bozrah & Southeastern CT is an RV Destination</h2><p>Nestled in the rolling hills of the Thames River Valley between Hartford and Providence, <strong>Bozrah, Connecticut</strong> serves as the premier base camp for RVers exploring Southeastern Connecticut. While many travelers head straight to coastal corridors, experienced RV drivers know that Bozrah and neighboring towns like Preston, Griswold, and Baltic offer spacious, heavily wooded resorts with 50-amp full hookups without the severe coastal traffic bottlenecks.</p><p>Positioned just 20 to 30 minutes from major regional attractions—including <em>Mystic Seaport, Mystic Aquarium, Mohegan Sun, and Foxwoods Resort Casino</em>—Bozrah offers a quiet woodland refuge after a day on the sound or at the venues.</p><hr><h2>🚚 Rig Clearance & Heavy Highway Routing Guidance</h2><p>Navigating rural Connecticut in a 40+ foot Class A motorhome or heavy fifth wheel requires tactical route planning. Colonial-era stone bridges, low-clearance coastal Amtrak railroad overpasses (posted as low as <strong>10'3\"–12'0\"</strong> along shoreline cross-streets in Groton, New London, and Niantic), and winding state two-lanes can trap unprepared drivers relying on standard automotive GPS apps.</p><h3>Key Highway Approaches</h3><ul><li><strong>From I-395 (North / South):</strong> I-395 is the primary interstate corridor for accessing Bozrah and Griswold campgrounds. Use Exits 22 (CT-82) and 23 (CT-163) for Bozrah/Lebanon/Preston, or Exit 28 (CT-138) for Griswold—all provide wide turning radii and smooth state-maintained access. Avoid commercial GPS shortcuts onto non-numbered township dirt connector roads.</li><li><strong>From CT-2 (Eastbound from Hartford):</strong> Take Exit 23 onto CT-163 South directly into Bozrah. CT-2 provides generous overhead clearance (14'6\"+), but watch for sudden grade transitions on off-ramps when hauling heavy fifth-wheel loads.</li><li><strong>From I-95 (Coastal Route):</strong> When coming north from Rhode Island or NY, transition directly onto I-395 North at Waterford/Montville. Avoid cutting across inland secondary routes like CT-117, CT-214, or shoreline Amtrak rail underpasses with a large trailer due to tight S-curves, overhanging oak canopies, and low rail trestles.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Always keep your rig to the centerline when negotiating rural secondary roads like Lake Road or Scotland Road. Spring thaw conditions and soft shoulders along the Shetucket and Quinebaug River basins can pull heavy dual-rear-wheel axles toward drainage ditches.</blockquote>",
-    "utilityHtml": "<h2>⚡ Local Infrastructure & Utility Insights</h2><ul><li><strong>Seasonal Power Grid Loads:</strong> During peak July and August summer weekends, regional grid draw can cause slight voltage drops in rural areas. We strongly recommend running a heavy-duty surge protector with auto-disconnect features to protect dual A/C units and residential refrigerators.</li><li><strong>Water Pressure & Filtration:</strong> Many campgrounds in the Thames River watershed draw from deep private wells. Static pressure can spike above 70 PSI early in the morning—use an adjustable water pressure regulator set to 45–50 PSI and a dual-stage inline water filter.</li><li><strong>Cellular Coverage:</strong> Verizon and AT&T deliver solid LTE and 5G coverage along the I-395 and CT-82 corridors, but signal strength drops in deep river valleys near Salt Rock and Hopeville Pond. A cellular signal booster is recommended if working remotely from your rig.</li></ul>",
+    "introHtml": "<h2>🌲 Why Bozrah &amp; Southeastern CT is an RV Destination</h2><p>Nestled in the rolling hills of the Thames River Valley between Hartford and Providence, <strong>Bozrah, Connecticut</strong> serves as the premier base camp for RVers exploring Southeastern Connecticut. While many travelers head straight to coastal corridors, experienced RV drivers know that Bozrah (home to <strong>Odetah Camping Resort</strong> and year-round <strong>Acorn Acres Campground</strong>) and neighboring towns like Preston, Griswold, and Baltic offer spacious, heavily wooded resorts with 50-amp full hookups without severe coastal traffic bottlenecks.</p><p>Positioned just 20 to 30 minutes from <em>Mystic Seaport, Mystic Aquarium, Mohegan Sun, and Foxwoods Resort Casino</em>, Bozrah pairs well with our <a href=\"/g/eastern-ct-mystic-quiet-corner/\">Eastern CT: Mystic Shoreline &amp; Quiet Corner RV Guide</a> for campers comparing inland full-hookup resorts with shoreline parks.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>Navigating rural Connecticut in a 40+ foot Class A motorhome or heavy fifth wheel requires tactical route planning. Colonial-era stone bridges, low-clearance coastal Amtrak railroad overpasses (posted as low as <strong>10'3\"–12'0\"</strong> along shoreline cross-streets in Groton, New London, and Niantic), and winding state two-lanes can trap unprepared drivers relying on standard automotive GPS apps.</p><h3>Key Highway Approaches</h3><ul><li><strong>From I-395 (North / South):</strong> I-395 is the primary interstate corridor for accessing Bozrah and Griswold campgrounds. Use Exits 22 (CT-82) and 23 (CT-163) for Bozrah/Lebanon/Preston, or Exit 28 (CT-138) for Griswold—all provide wide turning radii and smooth state-maintained access. Avoid commercial GPS shortcuts onto non-numbered township dirt connector roads.</li><li><strong>From CT-2 (Eastbound from Hartford):</strong> Take Exit 23 onto CT-163 South directly into Bozrah (Odetah Camping Resort sits just off the ramp). CT-2 provides generous overhead clearance (14'6\"+), but watch for sudden grade transitions on off-ramps when hauling heavy fifth-wheel loads.</li><li><strong>From I-95 (Coastal Route):</strong> When coming north from Rhode Island or NY, transition directly onto I-395 North at Waterford/Montville. Avoid cutting across inland secondary routes like CT-117, CT-214, or shoreline Amtrak rail underpasses with a large trailer due to tight S-curves, overhanging oak canopies, and low rail trestles.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Always keep your rig to the centerline when negotiating rural secondary roads like Lake Road or Scotland Road. Spring thaw conditions and soft shoulders along the Shetucket and Quinebaug River basins can pull heavy dual-rear-wheel axles toward drainage ditches.</blockquote>",
+    "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Seasonal Power Grid Loads:</strong> During peak July and August summer weekends, regional grid draw can cause slight voltage drops in rural areas. We strongly recommend running a heavy-duty surge protector with auto-disconnect features to protect dual A/C units and residential refrigerators.</li><li><strong>Water Pressure &amp; Filtration:</strong> Many campgrounds in the Thames River watershed draw from deep private wells. Static pressure can spike above 70 PSI early in the morning—use an adjustable water pressure regulator set to 45–50 PSI and a dual-stage inline water filter.</li><li><strong>Cellular Coverage:</strong> Verizon and AT&amp;T deliver solid LTE and 5G coverage along the I-395 and CT-82 corridors, but signal strength drops in deep river valleys near Salt Rock and Hopeville Pond. A cellular signal booster is recommended if working remotely from your rig.</li></ul>",
     "qa": [
       {
+        "q": "What are the best RV campgrounds in Bozrah, CT?",
+        "a": "Bozrah itself has two standout private campgrounds: Odetah Camping Resort (38 Bozrah St Ext., right off CT-2 Exit 23) is a seasonal May 1–October 31 resort with over 300 sites accommodating rigs up to 80 feet, and Acorn Acres Campground (135 Lake Rd.) offers 200+ sites on 100 acres with year-round camping options (limited winter/long-term sites by application) and rigs up to about 40 feet. Nearby alternatives include Strawberry Park RV Resort, Hidden Acres, Hopeville Pond State Park, and Salt Rock State Campground."
+      },
+      {
         "q": "Do Hopeville Pond State Park and Salt Rock State Campground accommodate 40- to 45-foot RVs with full hookups?",
-        "a": "Connecticut State Parks enforce tighter size and hookup limits than private Southeastern CT resorts: Hopeville Pond State Park (Griswold) offers water and 20/30/50-amp electric hookups (no sewer) but strictly prohibits RVs and trailers over 35 feet in length, while Salt Rock State Campground (Sprague/Baltic, 56 sites) includes just 13 full-hookup sites and 8 water/electric sites alongside 33 non-electric pads. Big rigs over 35 feet should book 50-amp full-hookup pull-throughs at private resorts like Strawberry Park RV Resort, Hidden Acres, or Acorn Acres."
+        "a": "Connecticut State Parks enforce tighter size and hookup limits than private Southeastern CT resorts: Hopeville Pond State Park (Griswold) offers water and 20/30/50-amp electric hookups (no sewer) but strictly prohibits RVs and trailers over 35 feet in length, while Salt Rock State Campground (Sprague/Baltic, 56 sites) includes just 13 full-hookup sites and 8 water/electric sites alongside 33 non-electric pads. Big rigs over 35 feet should book 50-amp full-hookup pull-throughs at private resorts like Odetah Camping Resort, Strawberry Park RV Resort, Hidden Acres, or Acorn Acres."
       },
       {
         "q": "Are there low railroad bridges or vertical clearance traps near Mystic, Groton, and New London?",
@@ -1549,17 +1553,18 @@
       },
       {
         "q": "Which I-395 and CT-2 exits offer the cleanest big-rig access to Bozrah and Griswold campgrounds?",
-        "a": "Use I-395 Exit 22 (CT-82) or Exit 23 (CT-163) for Bozrah, Lebanon, and Preston resorts; take CT-2 East Exit 23 onto CT-163 South when arriving from Hartford; and use I-395 Exit 28 (CT-138) for Griswold and Pachaug-area campgrounds. All four interchanges clear 14'4\"–14'6\"+ and avoid narrow river-gorge bridges."
+        "a": "Use I-395 Exit 22 (CT-82) or Exit 23 (CT-163) for Bozrah, Lebanon, and Preston resorts; take CT-2 East Exit 23 onto CT-163 South when arriving from Hartford; and use I-395 Exit 28 (CT-138) for Bozrah (including Odetah Camping Resort) and Griswold/Pachaug-area campgrounds. All four interchanges clear 14'4\"–14'6\"+ and avoid narrow river-gorge bridges."
       }
     ],
     "recommendedGearKeys": [
+      "heavy-duty-surge-protector",
       "brass-water-pressure-regulator",
       "camco-tastepure-water-filter",
-      "garmin-rv-890",
-      "heavy-duty-surge-protector"
+      "weboost-drive-reach-rv"
     ],
-    "gearNote": "Adjustable pressure regulation and inline filtration for deep Thames Valley wells, Amtrak-underpass GPS routing, and surge protection.",
+    "gearNote": "Essential power protection, well-water pressure and filtration gear, and rural cell boosting for Southeastern CT camping.",
     "updatePrompt": "Encountered a new low-hanging branch, local road detours, or updated site layouts in the Bozrah area?",
-    "publishedDate": "2026-10-28"
+    "publishedDate": "2026-10-28",
+    "updatedDate": "2026-12-29"
   }
 ]
