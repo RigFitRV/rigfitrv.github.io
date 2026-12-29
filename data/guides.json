@@ -1,5 +1,53 @@
 [
       {
+  "id": "eastern-ct-mystic-quiet-corner-camping",
+  "slug": "eastern-ct-mystic-quiet-corner",
+  "eyebrow": "Regional RV Travel Guide • Eastern Connecticut",
+  "title": "Eastern CT: Mystic Shoreline & Quiet Corner RV Guide",
+  "subtitle": "Big-Rig Navigation, Parkway Bans, Low Bridges & Campground Hub",
+  "lead": "Navigate Connecticut's low-bridge parkways cleanly using I-95, I-395, and CT-2 corridors connecting five Eastern CT shoreline and Quiet Corner campgrounds.",
+  "region": "Eastern CT",
+  "state": "CT",
+  "lat": 41.4820,
+  "lng": -72.0250,
+  "image": "/images/eastern-ct-mystic-quiet-corner-guide.jpg",
+  "summary": "Expert RV camping guide for Eastern Connecticut, covering Mystic, East Lyme, Salem, Sterling, and Oneco. Verified Merritt and Wilbur Cross Parkway bans, low-bridge detours, I-95 and I-395 approaches, and site-fit notes.",
+  "featuredCampgroundIds": [
+    "sun-outdoors-mystic",
+    "aces-high-rv-park",
+    "salem-farms-campground",
+    "gibson-hill-campground",
+    "river-bend-campground"
+  ],
+  "introHtml": "<h2>🌲 Why Eastern CT is a Prime Coastal &amp; Quiet Corner RV Basecamp</h2><p>Eastern Connecticut pairs Mystic shoreline harbors and historic seaside villages with quiet wooded inland campgrounds tucked along the Rhode Island border. By routing strictly on interstate spines instead of scenic cut-throughs, you can comfortably reach five diverse parks without battling narrow downtown streets or low stone overpasses.</p><hr><h2>🚚 Rig Clearance &amp; Heavy Highway Routing Guidance</h2><p>Connecticut has some of the highest low-bridge density in New England, and passenger-only parkways catch unsuspecting RVers every season. Treat <strong>I-95</strong> as your non-negotiable shoreline spine and <strong>I-395</strong> as your inland connector into the Quiet Corner.</p><h3>Key Highway Approaches</h3><ul><li><strong>Mystic &amp; East Lyme Shoreline (Sun Outdoors Mystic, Aces High RV Park):</strong> Stay on I-95 through coastal Connecticut and avoid the Merritt Parkway (CT-15) and Wilbur Cross Parkway completely. Exit directly onto signed primary state routes for short final approaches.</li><li><strong>Inland Transition (Salem Farms Campground):</strong> Use I-395 and CT-2 or CT-82 to transition toward Salem without threading secondary coastal backroads.</li><li><strong>Quiet Corner (Gibson Hill Campground, River Bend Campground):</strong> Stay on I-395 North toward Sterling and Oneco, transitioning onto CT-14A (via Exit 88) rather than relying on tight rural connectors near the Rhode Island line.</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Never trust consumer GPS to shortcut across Connecticut from New York or Massachusetts. Always lock your RV GPS profile to exclude CT-15 (Merritt &amp; Wilbur Cross Parkways) and verify height clearances before leaving I-95 or I-395.</blockquote>",
+  "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Resort-style coastal parks like Sun Outdoors Mystic offer robust 30/50-amp hookups, while wooded inland Quiet Corner campgrounds can see tighter summer AC loads on older loops. Always plug in through a surge protector.</li><li><strong>Water Pressure &amp; Filtration:</strong> Coastal shoreline parks can have mineral-heavy well or municipal water; run a pressure regulator and inline sediment filter on every fill.</li><li><strong>Cellular Coverage:</strong> LTE and 5G signals are strong along the I-95 and I-395 corridors. Deeper wooded sites near Sterling and Oneco may dip slightly under heavy summer tree canopy.</li></ul>",
+  "qa": [
+    {
+      "q": "Can an RV, motorhome, or fifth wheel drive on the Merritt Parkway or Wilbur Cross Parkway (CT-15)?",
+      "a": "No. Connecticut strictly prohibits all RVs, motorhomes, campers, trailers, and commercial vehicles on the Merritt Parkway and Wilbur Cross Parkway (CT-15) due to historic low stone arch bridges and narrow lanes. Use I-95 along the coast or I-84 inland instead."
+    },
+    {
+      "q": "Which highways offer the safest big-rig access to Mystic and Eastern CT campgrounds?",
+      "a": "Stay on I-95 for shoreline destinations in East Lyme and Old Mystic (Aces High RV Park and Sun Outdoors Mystic). For Salem, Sterling, and Oneco campgrounds, use I-395 paired with signed primary state routes like CT-2, CT-82, or CT-14A rather than local backroads."
+    },
+    {
+      "q": "How should RVers handle low bridges when traveling across Connecticut?",
+      "a": "Connecticut has an unusually high concentration of older bridges under 13 ft 6 in on secondary roads and parkways. Program an RV-specific GPS with your exact rig height, stick to interstate transitions until the final signed turn, and scout satellite view for tight historic town squares."
+    },
+    {
+      "q": "Is it better to unhook a towed vehicle before visiting downtown Mystic?",
+      "a": "Yes. Historic downtown Mystic and the Mystic River bascule bridge area feature tight lanes, heavy pedestrian traffic, and limited RV parking. Stage your rig at Sun Outdoors Mystic or Aces High RV Park and use your towed vehicle for day trips along the shoreline."
+    }
+  ],
+  "recommendedGearKeys": [
+    "garmin-rv-890",
+    "heavy-duty-surge-protector"
+  ],
+  "gearNote": "Essential RV GPS routing around Connecticut's low-bridge parkways and campsite surge protection.",
+  "updatePrompt": "Encountered a new low-hanging branch, detoured exit, or updated site layout in Eastern Connecticut?",
+  "publishedDate": "2026-12-29"
+},
+      {
   "id": "greater-boston-eastern-ma-camping",
   "slug": "greater-boston-eastern-ma",
   "eyebrow": "Regional RV Travel Guide • Greater Boston & Eastern MA",
