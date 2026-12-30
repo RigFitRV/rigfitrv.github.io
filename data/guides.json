@@ -1,5 +1,51 @@
 [
   {
+  "id": "virginia-beach-coastal-va-camping",
+  "slug": "virginia-beach-coastal-va-camping",
+  "eyebrow": "Regional RV Travel Guide • Coastal Virginia",
+  "title": "Virginia Beach & Coastal VA RV Navigation & Camping Guide",
+  "subtitle": "Big-Rig Routing, Bridge-Tunnel Propane Rules & Chesapeake Bay Campgrounds",
+  "lead": "Plan a stress-free big-rig arrival to Virginia Beach with ground-truth CBBT and HRBT clearance rules, Shore Drive routing tips, and verified bayfront and oceanfront campground specs.",
+  "region": "Virginia Beach & Coastal VA",
+  "state": "VA",
+  "lat": 36.8618,
+  "lng": -76.0247,
+  "image": "/images/virginia-beach-coastal-va-camping-guide.jpg",
+  "summary": "Complete RV routing and camping guide for Virginia Beach and Coastal Virginia. Covers Chesapeake Bay Bridge-Tunnel 13'6\" height and propane shutoff rules, I-64 HRBT tunnel limits, avoiding congested oceanfront corridors, and verified big-rig loops at First Landing State Park and Holiday Trav-L-Park.",
+  "featuredCampgroundIds": [
+    "first-landing-state-park",
+    "holiday-trav-l-park-virginia-beach"
+  ],
+  "introHtml": "<h2>🌊 Why Virginia Beach Is a Top Coastal RV Destination</h2><p>Virginia Beach pairs wide sandy Chesapeake Bay shorelines and maritime forest trails at First Landing State Park with full-service concrete pull-through resort living minutes from the oceanfront at Holiday Trav-L-Park. Whether you want quiet bayfront state-park camping or 100-foot full-hookup Supersites, both parks keep you close to Cape Henry, Rudee Inlet, and miles of flat biking trails without squeezing into downtown oceanfront parking lots.</p><hr><h2>🚚 Bridge-Tunnel Clearances &amp; Big-Rig Highway Routing</h2><p>Getting to Virginia Beach in a large motorhome or fifth wheel comes down to two things: respecting bridge-tunnel propane rules on the way in, and bypassing summer beachfront traffic along Atlantic and Pacific Avenues on the final approach.</p><h3>Key Highway Approaches</h3><ul><li><strong>To First Landing State Park (Bayfront):</strong> Take I-64 to Exit 282 (Northampton Blvd / US-13 North), go through eight traffic lights, and exit right onto Shore Drive (US-60 East, the last exit before the CBBT). Follow Shore Drive 4.5 miles east and turn left at the stoplight for the contact station and campground.</li><li><strong>To Holiday Trav-L-Park (Oceanfront / Rudee Inlet):</strong> Stay on I-64 to I-264 East, take Exit 22 (Birdneck Road), turn right and drive 3 miles to General Booth Blvd, then turn right 0.2 miles to the entrance. Skip routing down Shore Drive, Atlantic Ave, and Pacific Ave across the Rudee Inlet Bridge in summer congestion.</li><li><strong>Chesapeake Bay Bridge-Tunnel (CBBT / US-13 from the North):</strong> Maximum vehicle height is 13'6\" (laser-measured at gated toll lanes), wind restrictions apply at 40+ mph, and all propane tanks must be shut off at the outside valve before crossing.</li><li><strong>Hampton Roads Bridge-Tunnel (HRBT / I-64):</strong> LP gas tanks must be completely shut off, securely attached, and within Virginia tunnel limits (two 45-lb portable tanks or two permanently mounted tanks up to 200 lb total capacity).</li></ul><blockquote><strong>Pro Clearance Tip:</strong> Pull over before the toll plaza to shut off your outside LP valve and double-check rooftop AC/antenna height—CBBT toll attendants actively inspect RV propane valves before clearing you onto the bridge-tunnel.</blockquote>",
+  "utilityHtml": "<h2>⚡ Local Infrastructure &amp; Utility Insights</h2><ul><li><strong>Power Grid Loads:</strong> Holiday Trav-L-Park offers 50/30/15-amp full hookups on Supersites and Deluxe pull-throughs; First Landing State Park supplies 20/30/50-amp electric and water on EW-30ft and EW-50ft sites with no sewer hookups (central dump station onsite).</li><li><strong>Water Pressure &amp; Filtration:</strong> Coastal municipal water tastes best through an inline carbon/sediment filter, especially during peak summer beach demand.</li><li><strong>Cellular Coverage:</strong> Strong 5G/LTE coverage across Shore Drive, I-264, and General Booth Blvd, with occasional dipping inside densely wooded maritime forest loops at First Landing.</li></ul>",
+  "qa": [
+    {
+      "q": "Can RVs with propane cross the Chesapeake Bay Bridge-Tunnel (CBBT) to Virginia Beach?",
+      "a": "Yes, but all propane tanks must be shut off at the outside valve before crossing, and toll staff actively inspect valves. Maximum vehicle height is 13'6\" (laser-measured at the toll plaza), and wind restrictions apply to high-profile RVs at 40+ mph."
+    },
+    {
+      "q": "What are the RV propane rules for the Hampton Roads Bridge-Tunnel (HRBT) on I-64?",
+      "a": "LP gas cylinders must be completely shut off, securely mounted, and within Virginia tunnel limits: up to two 45-lb portable tanks or two permanently mounted tanks totaling up to 200 lb capacity."
+    },
+    {
+      "q": "Which route is best for big rigs heading to Virginia Beach campgrounds?",
+      "a": "Use I-64 Exit 282 (US-13 N) to Shore Drive (US-60 E) for First Landing State Park, and I-64 to I-264 East Exit 22 (Birdneck Road) to General Booth Blvd for Holiday Trav-L-Park. Avoid running US-60 / Shore Drive down Atlantic and Pacific Avenues during peak season."
+    },
+    {
+      "q": "Do First Landing State Park and Holiday Trav-L-Park accommodate 40-foot+ rigs?",
+      "a": "Yes. First Landing State Park has 36 dedicated EW-50ft sites rated for 32-50 ft RVs (electric and water only, no sewer at sites). Holiday Trav-L-Park's concrete pull-through Supersites measure roughly 100' x 50' with 50-amp full hookups and handle virtually any size rig plus a towed vehicle."
+    }
+  ],
+  "recommendedGearKeys": [
+    "garmin-rv-890",
+    "ems-surge-protector-50a",
+    "camco-tastepure-water-filter"
+  ],
+  "gearNote": "Essential bridge-tunnel routing GPS, 50-amp surge protection, and coastal inline water filtration for Virginia Beach stays.",
+  "updatePrompt": "Encountered a CBBT height/wind advisory, road detour on Shore Drive, or updated loop details at First Landing or Holiday Trav-L-Park?",
+  "publishedDate": "2026-12-30"
+},
+  {
     "id": "eastern-ct-mystic-quiet-corner-camping",
     "slug": "eastern-ct-mystic-quiet-corner",
     "eyebrow": "Regional RV Travel Guide • Eastern Connecticut",
