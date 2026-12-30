@@ -1,5 +1,46 @@
 [
   {
+  "id": "bald-eagle-state-park",
+  "name": "Bald Eagle State Park",
+  "ownertype": "State Park",
+  "addedDate": "2026-12-30",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "PA",
+  "city": "Howard",
+  "featured": true,
+  "lat": 41.0346,
+  "lng": -77.6511,
+  "image": "/images/bald-eagle-state-park.jpg",
+  "mapImage": "/images/bald-eagle-state-park-map.jpg",
+  "mapImage2": "/images/bald-eagle-state-park-map2.jpg",
+  "address": "149 Main Park Road, Howard, PA 16841-3508",
+  "gps": "41.0346° N, 77.6511° W",
+  "phone": "+1 (814) 625-2775",
+  "website": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/bald-eagle-state-park",
+  "summary": "Set along 1,730-acre Foster Joseph Sayers Lake in central PA's Bald Eagle Valley, Bald Eagle State Park offers easy I-80/I-99 access via wide PA-150 and US-220 corridors with zero overhead clearance traps. The modern Russell P. Letterman Campground has open, paved loops with 30/50A and full-hookup options, plus a separate rustic area 4 miles away.",
+  "scorecard": {
+    "maxRigLength": "Pad-dependent (paved modern spurs; Rustic drive-in sites up to 40 ft; verify exact site on PA DCNR map)",
+    "toadFriendliness": "High (wide paved loops, free extra-vehicle roadside parking, spacious beach/marina lots)",
+    "treeClearance": "Open / High Clearance (minimal overhead canopy in modern loops; mostly sun-exposed sites)",
+    "bestBigRigLoops": "Sycamore Loop (pet-friendly, 30/50A and FHU paved spurs) and Oak Loop (non-pet, paved 30/50A mix)",
+    "bestSmallRigLoops": "Rustic Camping Area (34 drive-in sites + 34 walk-to tent sites, no hookups, May-Oct)"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "From I-80 Westbound, take Exit 158 to PA-150 North for ~10 miles directly to the park. From I-80 Eastbound, take Exit 178 to US-220 North, then PA-150 South for ~13 miles. From I-99, take Exit 61 to Port Matilda, follow US-220 ALT, and continue onto PA-150 North. Approaching from Howard on PA-26 crosses a wide, paved bridge with no overhead clearance issues. Set GPS specifically for 149 Main Park Road (Modern Campground) rather than the Rustic area 4 miles away."
+  },
+  "toadStrategy": {
+    "text": "Reserved campers can typically proceed straight to their assigned site. Only one extra vehicle is permitted at a campsite alongside the primary rig; unhook or stage extra vehicles in the free roadside/overflow parking areas or spacious beach and marina lots before backing into a modern spur."
+  },
+  "content": {
+    "overview": "Bald Eagle State Park splits into two separate camping sections: the modern Russell P. Letterman Campground (paved parking spurs, picnic tables, fire rings, warm-shower restrooms, amphitheater, and dump station less than a mile from the 1,200-foot swim beach and marina) and the Rustic Camping Area 4 miles away. Quiet hours run 9:00 PM to 8:00 AM, and alcohol is prohibited in PA State Parks.",
+    "loopC": "Sycamore Loop (modern, pet-friendly) offers over 40 pet-friendly sites plus a dog-friendly yurt and cottage, with paved spurs, 30-amp electric and full-hookup 50-amp sites (such as Site 94), wide open spacing, and minimal overhead branches. Ideal for larger Class A/C rigs and trailers traveling with dogs.",
+    "loopsAB": "Oak Loop (modern, non-pet) sits closest to the marina and beach trail with wide, open, sun-exposed gravel/paved spurs and a 30/50-amp mix. Four miles away, the Rustic Camping Area (1 Rustic Loop, open early May through mid-October) offers 34 drive-in vehicle sites and 34 walk-to tent sites with roadside drinking water and no hookups."
+  }
+},
+  {
   "id": "country-acres-campground",
   "name": "Country Acres Campground",
   "ownertype": "Private Campground",
