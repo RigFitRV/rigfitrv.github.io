@@ -1,5 +1,85 @@
 [
   {
+  "id": "first-landing-state-park",
+  "name": "First Landing State Park",
+  "ownertype": "State Park",
+  "addedDate": "2026-12-30",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "VA",
+  "city": "Virginia Beach",
+  "featured": true,
+  "lat": 36.918,
+  "lng": -76.0515,
+  "image": "/images/first-landing-state-park.jpg",
+  "mapImage": "/images/first-landing-state-park-map.jpg",
+  "address": "2500 Shore Dr., Virginia Beach, VA 23451",
+  "gps": "36.9180° N, 76.0515° W",
+  "phone": "+1 (757) 412-2300",
+  "website": "https://www.dcr.virginia.gov/state-parks/first-landing",
+  "summary": "Virginia's most-visited state park sits directly on the mouth of the Chesapeake Bay with 1.5 miles of bay beach, 20 miles of trails, and 36 dedicated big-rig electric/water sites up to 50 ft. Approach via I-64 and Northampton Blvd (US-13) to Shore Dr (US-60) to avoid tighter Virginia Beach oceanfront traffic, keeping bridge-tunnel propane and 13'6\" height rules in mind.",
+  "scorecard": {
+    "maxRigLength": "Up to 50 ft (36 dedicated EW-50ft RV-only sites rated for 32-50 ft; 27 EW-30ft; 45 EW-20ft)",
+    "toadFriendliness": "Moderate (back-in focus inside wooded loops; max 2 vehicles per site; overflow parking for extra vehicles)",
+    "treeClearance": "Moderate to tight (maritime forest canopy covers interior loops; dune-adjacent spots more open)",
+    "bestBigRigLoops": "Kendall Loop (H), Wingfield Loop (C), Percy Loop (D), and Archer Loop (G) — select EW-50ft sites",
+    "bestSmallRigLoops": "Collier Loop (B) and shorter EW-20ft/EW-30ft sites in Kendall (H) and Wingfield (C)"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "From I-64, take Exit 282 (Northampton Blvd / US-13 North), proceed through eight traffic lights, and exit right onto Shore Drive (US-60 East, the last exit before the Chesapeake Bay Bridge-Tunnel). Continue 4.5 miles east on Shore Drive and turn left at the stoplight for the Chesapeake Bay Center, contact station, and campground (turning right goes to the Trail Center and picnic area). If crossing the CBBT from the north, max height is 13'6\" (laser-measured), wind restrictions apply at 40+ mph, and all propane tanks must be shut off at the outside valve. On the I-64 HRBT, LP tanks must be shut off, securely attached, and within Virginia tunnel limits."
+  },
+  "toadStrategy": {
+    "text": "Stay on Shore Drive (US-60) until turning left at the park stoplight into the Chesapeake Bay Center / contact station side. Weekends draw heavy visitation, so stage straight along the contact station entry approach or Visitor Center overflow lot to unhook your toad before heading into interior loops (Kendall, Wingfield, Percy, or Archer)."
+  },
+  "content": {
+    "overview": "Open seasonally from the first Friday in March through the first Monday in December, First Landing State Park offers electric and water hookups (20/30/50-amp on EW-30ft and EW-50ft sites; 20-amp on EW-20ft sites) with no full-hookup sewer sites and a central dump station onsite. Cabins are closed for renovation through May 2027, though the campground and bayfront yurts operate normally. Expect occasional day or night noise from adjacent military training activity.",
+    "loopC": "Designated EW-50ft sites across Kendall Loop (Loop H, Sites 1-5 and 7-31), Wingfield Loop (Loop C, Sites 137-149 and 151-154), Percy Loop (Loop D, Sites 155-165), and Archer Loop (Loop G, Sites 166-186 and 188-205) are reserved specifically for RVs 32-50 ft with 20/30/50-amp electric and water. Check individual site photos on Virginia DCR's reservation page to verify limb clearance and back-in angles.",
+    "loopsAB": "Read Loop (Loop A, Sites 103-136), Gosnold Loop (Loop F, Sites 32-43), and Gosnold Group Area (Loop E, Sites 44-65) are tent-only with no hookups. Collier Loop (Loop B, Sites 66-99 and 101-102) mixes tent sites with 20-ft electric/water sites and is best suited for small campers, pop-ups, and Class B vans."
+  }
+},
+{
+  "id": "holiday-trav-l-park-virginia-beach",
+  "name": "Holiday Trav-L-Park",
+  "ownertype": "Private Campground",
+  "addedDate": "2026-12-30",
+  "updatedDate": null,
+  "ownerVerified": false,
+  "ownerTip": null,
+  "state": "VA",
+  "city": "Virginia Beach",
+  "featured": true,
+  "lat": 36.8055,
+  "lng": -75.9979,
+  "image": "/images/holiday-trav-l-park-virginia-beach.jpg",
+  "mapImage": "/images/holiday-trav-l-park-virginia-beach-map.jpg",
+  "address": "1075 General Booth Blvd, Virginia Beach, VA 23451",
+  "gps": "36.8055° N, 75.9979° W",
+  "phone": "+1 (866) 849-8860",
+  "website": "https://www.campingvb.com/",
+  "summary": "A large, full-service family RV resort 1.5 miles south of Rudee Inlet featuring 100'-long concrete pull-through Supersites that handle any size RV alongside wooded back-in and pull-through loops. Best reached via I-264 East and Birdneck Road (Exit 22) to bypass congested beachfront corridors along Shore Drive and Atlantic/Pacific Avenues.",
+  "scorecard": {
+    "maxRigLength": "Any size RV on Supersites (100' x 50' pull-throughs); 40-60 ft Deluxe; up to 45 ft standard; 34 ft max Cable back-ins",
+    "toadFriendliness": "High (full-length concrete pull-throughs; max 2 vehicles per site; extra vehicles $5/night in overflow lot)",
+    "treeClearance": "Good on Supersites & Deluxe (open concrete pads); moderate dappled shade in interior forest loops",
+    "bestBigRigLoops": "Supersites (100' x 50' concrete pull-through, 50A FHU) and Deluxe W/E/S pull-throughs (40'-60' x 35'-50')",
+    "bestSmallRigLoops": "W/E/S with Cable back-ins (34' max) and shaded Water/Electric sites in the forested interior"
+  },
+  "approach": {
+    "title": "Highway Approach & Routing Guidance",
+    "text": "Take I-64 to I-264 East, exit at Exit 22 (Birdneck Road), turn right onto Birdneck Road, and follow it 3 miles to General Booth Blvd. Turn right onto General Booth Blvd; the park entrance is 0.2 miles on the right. Avoid routing big rigs down US-60 / Shore Dr to Atlantic Ave and Pacific Ave across Rudee Inlet Bridge due to 15 miles of heavy summer congestion. Approaching from the north via the CBBT enforces a 13'6\" max height, 40+ mph wind limits, and mandatory outside propane shutoff; on the I-64 HRBT, LP tanks must be completely shut off and within Virginia tunnel limits."
+  },
+  "toadStrategy": {
+    "text": "Register at the main office before proceeding to your site. On 100' Supersites and longer Deluxe pull-throughs, you can generally pull straight in before unhooking. If assigned a back-in site (34'-45' max) or arriving with extra vehicles, use the overflow parking lot by the guard shack to unhook and stage extra vehicles ($5/night additional vehicle fee beyond 1 included vehicle; max 2 vehicles on a site)."
+  },
+  "content": {
+    "overview": "Set partly inside an old-growth maritime forest with paved resort pads up front, Holiday Trav-L-Park offers year-round resort amenities (pool, pavilion, playground, comfort stations, camp store, courts, and cabins) minutes from the Virginia Beach Oceanfront. Specific site requests are not guaranteed on stays under 5 nights.",
+    "loopC": "Supersites feature 100' x 50' concrete pull-through pads with 50/30/15-amp electric, water, sewer, cable, patio, and fire bowl, built for Class A diesels, large fifth wheels, and towed setups (no tents on grass). Deluxe W/E/S pull-throughs (40'-60' x 35'-50') are the next best big-rig fit with concrete pads and patios.",
+    "loopsAB": "Standard W/E/S pull-throughs and Water/Electric sites vary in length (select pads up to 45') under partial shade. W/E/S with Cable sites are back-in only with a 34-ft maximum length, best suited for shorter travel trailers, Class Cs, and campervans."
+  }
+},
+  {
   "id": "ed-allens-campground",
   "name": "Ed Allen's Campground & Cottages",
   "ownertype": "Private Campground",
