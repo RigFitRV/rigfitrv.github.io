@@ -11,6 +11,8 @@
   "lat": 36.8618,
   "lng": -76.0247,
   "image": "/images/virginia-beach-coastal-va-camping-guide.jpg",
+  "rfguide": "/images/virginia-beach-coastal-va-camping-rfguide.jpeg",
+  "ptlink": "https://pin.it/350ryyNqo",
   "summary": "Complete RV routing and camping guide for Virginia Beach and Coastal Virginia. Covers Chesapeake Bay Bridge-Tunnel 13'6\" height and propane shutoff rules, I-64 HRBT tunnel limits, avoiding congested oceanfront corridors, and verified big-rig loops at First Landing State Park and Holiday Trav-L-Park.",
   "featuredCampgroundIds": [
     "first-landing-state-park",
