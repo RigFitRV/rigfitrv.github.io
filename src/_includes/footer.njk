@@ -232,3 +232,284 @@
     });
   }
 </script>
+
+<!-- Stage 6: PWA Install Banner & Standalone Bottom Tab Bar -->
+<style>
+  .pwa-install-banner {
+    display: none;
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    bottom: 14px;
+    max-width: 460px;
+    margin: 0 auto;
+    background: #0B2545;
+    color: #ffffff;
+    border: 1px solid rgba(212, 163, 115, 0.45);
+    border-radius: 12px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+    padding: 10px 12px;
+    align-items: center;
+    gap: 10px;
+    z-index: 9998;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  .pwa-install-banner.pwa-visible {
+    display: flex;
+  }
+  .pwa-install-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    object-fit: cover;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+  }
+  .pwa-install-text {
+    flex: 1;
+    min-width: 0;
+    line-height: 1.25;
+  }
+  .pwa-install-title {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 2px 0;
+  }
+  .pwa-install-sub {
+    font-size: 0.78rem;
+    color: #e2e8f0;
+    margin: 0;
+  }
+  .pwa-install-btn {
+    background: #D4A373;
+    color: #0B2545;
+    border: none;
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .pwa-install-btn:hover {
+    background: #e0b489;
+  }
+  .pwa-install-close {
+    background: transparent;
+    border: none;
+    color: #cbd5e1;
+    font-size: 1.25rem;
+    line-height: 1;
+    padding: 4px 6px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .pwa-install-close:hover {
+    color: #ffffff;
+  }
+
+  /* Standalone-only bottom tab bar */
+  .pwa-tab-bar {
+    display: none;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #0B2545;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.2);
+    padding: 6px 4px calc(6px + env(safe-area-inset-bottom, 0px)) 4px;
+    z-index: 9997;
+    justify-content: space-around;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  .pwa-tab-bar a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    flex: 1;
+    text-decoration: none;
+    color: #cbd5e1;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 4px 2px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .pwa-tab-bar a svg {
+    width: 22px;
+    height: 22px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .pwa-tab-bar a.pwa-tab-active {
+    color: #D4A373;
+  }
+
+  @media (display-mode: standalone) {
+    .pwa-install-banner {
+      display: none !important;
+    }
+    .pwa-tab-bar {
+      display: flex;
+    }
+    body {
+      padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+    }
+  }
+  html.pwa-standalone .pwa-install-banner {
+    display: none !important;
+  }
+  html.pwa-standalone .pwa-tab-bar {
+    display: flex;
+  }
+  html.pwa-standalone body {
+    padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+  }
+</style>
+<div class="pwa-install-banner" id="pwaInstallBanner" role="dialog" aria-label="Install RigFitRV App">
+  <img src="/images/icons/icon-192.png" alt="RigFitRV" class="pwa-install-icon" width="40" height="40">
+  <div class="pwa-install-text">
+    <p class="pwa-install-title" id="pwaInstallTitle">Install RigFitRV</p>
+    <p class="pwa-install-sub" id="pwaInstallSub">Offline campground maps &amp; quick access</p>
+  </div>
+  <button type="button" class="pwa-install-btn" id="pwaInstallBtn" style="display:none;">Install App</button>
+  <button type="button" class="pwa-install-close" id="pwaInstallClose" aria-label="Dismiss install banner">&times;</button>
+</div>
+
+<nav class="pwa-tab-bar" id="pwaTabBar" aria-label="App Navigation">
+  <a href="/" data-tab="map">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon><line x1="9" y1="3" x2="9" y2="18"></line><line x1="15" y1="6" x2="15" y2="21"></line></svg>
+    <span>Map</span>
+  </a>
+  <a href="/guides/" data-tab="guides">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+    <span>Guides</span>
+  </a>
+  <a href="/search/" data-tab="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+    <span>Search</span>
+  </a>
+  <a href="/submit/" data-tab="submit">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="16"></line><line x1="8" y1="12" x2="16" y2="12"></line></svg>
+    <span>Submit</span>
+  </a>
+</nav>
+<script>
+(function() {
+  var DISMISS_KEY = 'rigfitrv_pwa_dismiss_until';
+  var DISMISS_MS = 30 * 24 * 60 * 60 * 1000;
+  var isStandalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+
+  // Highlight active tab in standalone bottom bar
+  function setActiveTab() {
+    var path = window.location.pathname || '/';
+    var active = 'map';
+    if (path.indexOf('/guides') === 0 || path.indexOf('/g/') === 0) {
+      active = 'guides';
+    } else if (path.indexOf('/search') === 0) {
+      active = 'search';
+    } else if (path.indexOf('/submit') === 0) {
+      active = 'submit';
+    } else if (path === '/' || path === '/index.html') {
+      active = 'map';
+    } else {
+      active = '';
+    }
+    var links = document.querySelectorAll('#pwaTabBar a[data-tab]');
+    for (var i = 0; i < links.length; i++) {
+      if (links[i].getAttribute('data-tab') === active) {
+        links[i].classList.add('pwa-tab-active');
+        links[i].setAttribute('aria-current', 'page');
+      }
+    }
+  }
+
+  if (isStandalone) {
+    document.documentElement.classList.add('pwa-standalone');
+    setActiveTab();
+    if (typeof gtag === 'function') {
+      gtag('event', 'pwa_standalone_view', { page_path: window.location.pathname });
+    }
+    return;
+  }
+
+  // Check 30-day dismissal flag
+  function isDismissed() {
+    try {
+      var until = parseInt(localStorage.getItem(DISMISS_KEY) || '0', 10);
+      return until > Date.now();
+    } catch (e) {
+      return false;
+    }
+  }
+
+  if (isDismissed()) return;
+
+  var banner = document.getElementById('pwaInstallBanner');
+  var titleEl = document.getElementById('pwaInstallTitle');
+  var subEl = document.getElementById('pwaInstallSub');
+  var installBtn = document.getElementById('pwaInstallBtn');
+  var closeBtn = document.getElementById('pwaInstallClose');
+  if (!banner || !closeBtn) return;
+
+  function dismissBanner() {
+    banner.classList.remove('pwa-visible');
+    try {
+      localStorage.setItem(DISMISS_KEY, String(Date.now() + DISMISS_MS));
+    } catch (e) {}
+  }
+
+  closeBtn.addEventListener('click', dismissBanner);
+
+  // Android / Chromium beforeinstallprompt
+  var deferredPrompt = null;
+  window.addEventListener('beforeinstallprompt', function(e) {
+    e.preventDefault();
+    if (isDismissed()) return;
+    deferredPrompt = e;
+    if (titleEl) titleEl.textContent = 'Install RigFitRV';
+    if (subEl) subEl.textContent = 'Offline campground maps & quick access';
+    if (installBtn) installBtn.style.display = 'inline-block';
+    banner.classList.add('pwa-visible');
+  });
+
+  if (installBtn) {
+    installBtn.addEventListener('click', function() {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt();
+      deferredPrompt.userChoice.then(function() {
+        deferredPrompt = null;
+        banner.classList.remove('pwa-visible');
+      }).catch(function() {
+        banner.classList.remove('pwa-visible');
+      });
+    });
+  }
+
+  window.addEventListener('appinstalled', function() {
+    banner.classList.remove('pwa-visible');
+    deferredPrompt = null;
+  });
+
+  // iPhone / iPad Safari hint (non-standalone, exclude Chrome/Firefox/Edge on iOS)
+  var ua = window.navigator.userAgent || '';
+  var isIOS = /iPad|iPhone|iPod/.test(ua) || (window.navigator.platform === 'MacIntel' && window.navigator.maxTouchPoints > 1);
+  var isOtherIOSBrowser = /CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
+  var isSafari = /Safari/.test(ua) && !isOtherIOSBrowser;
+
+  if (isIOS && isSafari) {
+    if (titleEl) titleEl.textContent = 'Install RigFitRV';
+    if (subEl) subEl.innerHTML = 'Tap <strong>Share</strong> then <strong>Add to Home Screen</strong> to install RigFitRV.';
+    if (installBtn) installBtn.style.display = 'none';
+    banner.classList.add('pwa-visible');
+  }
+})();
+</script>
