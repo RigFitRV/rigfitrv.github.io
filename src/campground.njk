@@ -795,6 +795,15 @@ permalink: "c/{{ camp.id }}/index.html"
   </style>
 
   {% include "pwa-head.njk" %}
+
+    <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TV8S962CRT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TV8S962CRT');
+  </script>
   
 </head>
 <body data-campground-id="{{ camp.id }}">
