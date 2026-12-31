@@ -3,7 +3,7 @@
     background-color: #1e293b;
     color: #ffffff;
     border-bottom: 2px solid #334155;
-    padding: 0.85rem 1.25rem;
+    padding: 0.8rem 1.25rem;
     position: relative;
     z-index: 1000;
   }
@@ -18,6 +18,9 @@
     justify-content: space-between;
     gap: 1.5rem;
   }
+  .site-header .header-top-row {
+    display: contents;
+  }
   .site-header .logo {
     color: #ffffff;
     font-size: 1.45rem;
@@ -26,6 +29,52 @@
     letter-spacing: -0.02em;
     white-space: nowrap;
     flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .site-header .header-logo-icon {
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+  .site-header .mobile-controls {
+    display: none;
+    align-items: center;
+    gap: 0.35rem;
+    flex-shrink: 0;
+  }
+  .site-header .mobile-icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    background: transparent;
+    color: #f1f5f9;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  .site-header .mobile-icon-btn:hover,
+  .site-header .mobile-icon-btn[aria-expanded="true"] {
+    background: #334155;
+    color: #60a5fa;
+  }
+  .site-header .mobile-icon-btn svg {
+    width: 19px;
+    height: 19px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
   }
   .site-header .nav-links {
     display: flex;
@@ -133,66 +182,109 @@
     background: #1d4ed8;
   }
 
-  /* Tablet & Mobile Responsive Layout (Leaves Desktop > 860px Unchanged) */
-  @media (max-width: 860px) {
+  /* Compact Single-Row Mobile Web Header (<= 768px, non-standalone) */
+  @media (max-width: 768px) {
     .site-header {
-      padding: 0.85rem 1rem;
+      padding: 0.55rem 0.9rem;
     }
     .site-header .header-container {
       flex-direction: column;
       align-items: stretch;
+      gap: 0;
+    }
+    .site-header .header-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
       gap: 0.75rem;
+      min-height: 40px;
     }
     .site-header .logo {
-      font-size: 1.4rem;
+      font-size: 1.25rem;
+      gap: 0.45rem;
+    }
+    .site-header .header-logo-icon {
+      width: 28px;
+      height: 28px;
+    }
+    .site-header .mobile-controls {
+      display: inline-flex;
     }
     .site-header .nav-links {
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 0.65rem 0.75rem;
+      display: none;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.15rem;
       width: 100%;
+      padding-top: 0.65rem;
+      margin-top: 0.55rem;
+      border-top: 1px solid #334155;
+    }
+    .site-header.menu-open .nav-links,
+    .site-header.search-open .nav-links {
+      display: flex;
+    }
+    .site-header .nav-links > a,
+    .site-header .nav-links > .dropdown {
+      display: none;
+    }
+    .site-header.menu-open .nav-links > a,
+    .site-header.menu-open .nav-links > .dropdown {
+      display: block;
     }
     .site-header .nav-links > a,
     .site-header .dropdown-toggle {
-      font-size: 0.88rem;
-    }
-    /* Move Search Bar to Full-Width Bottom Row on Mobile */
-    .site-header .header-search-form {
-      order: 10;
+      font-size: 0.95rem;
+      padding: 0.55rem 0.25rem;
       width: 100%;
-      margin-top: 0.15rem;
+      justify-content: space-between;
+    }
+    .site-header .dropdown-menu {
+      position: static;
+      margin-top: 0.2rem;
+      margin-bottom: 0.35rem;
+      min-width: 0;
+      box-shadow: none;
+      transform: none;
+      border-color: #334155;
+      background: #0f172a;
+    }
+    .site-header .dropdown-menu::before {
+      display: none;
+    }
+    .site-header .dropdown-menu a {
+      color: #e2e8f0;
+      padding: 0.5rem 0.85rem;
+    }
+    .site-header .dropdown-menu a:hover {
+      background: #1e293b;
+      color: #60a5fa;
+    }
+    .site-header .header-search-form {
+      display: none;
+      width: 100%;
+      padding-bottom: 0.2rem;
+    }
+    .site-header.search-open .header-search-form {
+      display: flex;
     }
     .site-header .header-search-form input {
       flex: 1;
       width: 100%;
       min-width: 0;
-      font-size: 0.9rem;
-      padding: 0.52rem 0.75rem;
+      font-size: 0.92rem;
+      padding: 0.55rem 0.75rem;
     }
     .site-header .header-search-form button {
-      padding: 0.52rem 1rem;
+      padding: 0.55rem 1rem;
       flex-shrink: 0;
     }
-    .site-header .dropdown-menu {
-      left: 50%;
-      transform: translateX(-50%);
-    }
   }
 
-  /* Standalone PWA Icon (hidden in regular browsers) */
-  .site-header .header-logo-icon {
-    display: none;
-    width: 28px;
-    height: 28px;
-    border-radius: 50%;
-    object-fit: cover;
-    flex-shrink: 0;
-  }
-
-  /* Standalone PWA Compact Single-Row Header (desktop & mobile web unchanged) */
+  /* Standalone PWA Compact Single-Row Header */
   @media (display-mode: standalone) {
     .site-header {
-      padding: 0.6rem 1rem;
+      padding: 0.55rem 1rem;
     }
     .site-header .header-container {
       flex-direction: row !important;
@@ -200,37 +292,62 @@
       justify-content: space-between !important;
       gap: 0.75rem !important;
     }
+    .site-header .header-top-row {
+      display: contents !important;
+    }
+    .site-header .mobile-controls {
+      display: none !important;
+    }
     .site-header .logo {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      font-size: 1.25rem;
+      font-size: 1.25rem !important;
+      gap: 0.45rem !important;
     }
     .site-header .header-logo-icon {
-      display: inline-block;
+      width: 28px !important;
+      height: 28px !important;
     }
     .site-header .nav-links {
+      display: flex !important;
+      flex-direction: row !important;
       width: auto !important;
       flex-wrap: nowrap !important;
       justify-content: flex-end !important;
       gap: 0 !important;
+      padding-top: 0 !important;
+      margin-top: 0 !important;
+      border-top: none !important;
     }
     .site-header .nav-links > a,
     .site-header .header-search-form {
       display: none !important;
     }
+    .site-header .nav-links > .dropdown {
+      display: block !important;
+    }
     .site-header .dropdown-toggle {
-      font-size: 0.88rem;
-      padding: 0.25rem 0;
+      font-size: 0.88rem !important;
+      padding: 0.25rem 0 !important;
+      width: auto !important;
     }
     .site-header .dropdown-menu {
+      position: absolute !important;
       left: auto !important;
       right: 0 !important;
       transform: none !important;
+      background: #ffffff !important;
+      border-color: #cbd5e1 !important;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.18) !important;
+      min-width: 185px !important;
+    }
+    .site-header .dropdown-menu::before {
+      display: block !important;
+    }
+    .site-header .dropdown-menu a {
+      color: #1e293b !important;
     }
   }
   html.pwa-standalone .site-header {
-    padding: 0.6rem 1rem;
+    padding: 0.55rem 1rem;
   }
   html.pwa-standalone .site-header .header-container {
     flex-direction: row !important;
@@ -238,42 +355,81 @@
     justify-content: space-between !important;
     gap: 0.75rem !important;
   }
+  html.pwa-standalone .site-header .header-top-row {
+    display: contents !important;
+  }
+  html.pwa-standalone .site-header .mobile-controls {
+    display: none !important;
+  }
   html.pwa-standalone .site-header .logo {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    font-size: 1.25rem;
+    font-size: 1.25rem !important;
+    gap: 0.45rem !important;
   }
   html.pwa-standalone .site-header .header-logo-icon {
-    display: inline-block;
+    width: 28px !important;
+    height: 28px !important;
   }
   html.pwa-standalone .site-header .nav-links {
+    display: flex !important;
+    flex-direction: row !important;
     width: auto !important;
     flex-wrap: nowrap !important;
     justify-content: flex-end !important;
     gap: 0 !important;
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+    border-top: none !important;
   }
   html.pwa-standalone .site-header .nav-links > a,
   html.pwa-standalone .site-header .header-search-form {
     display: none !important;
   }
+  html.pwa-standalone .site-header .nav-links > .dropdown {
+    display: block !important;
+  }
   html.pwa-standalone .site-header .dropdown-toggle {
-    font-size: 0.88rem;
-    padding: 0.25rem 0;
+    font-size: 0.88rem !important;
+    padding: 0.25rem 0 !important;
+    width: auto !important;
   }
   html.pwa-standalone .site-header .dropdown-menu {
+    position: absolute !important;
     left: auto !important;
     right: 0 !important;
     transform: none !important;
+    background: #ffffff !important;
+    border-color: #cbd5e1 !important;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.18) !important;
+    min-width: 185px !important;
+  }
+  html.pwa-standalone .site-header .dropdown-menu::before {
+    display: block !important;
+  }
+  html.pwa-standalone .site-header .dropdown-menu a {
+    color: #1e293b !important;
   }
 </style>
 
-<header class="site-header">
+<header class="site-header" id="siteHeader">
   <div class="container header-container">
-    <a href="/" class="logo"><img src="/images/icons/icon-192.png" alt="" width="28" height="28" class="header-logo-icon">RigFitRV</a>
-    <nav class="nav-links">
+    <div class="header-top-row">
+      <a href="/" class="logo">
+        <img src="/images/icons/icon-192.png" alt="RigFitRV" width="32" height="32" class="header-logo-icon">
+        <span>RigFitRV</span>
+      </a>
+      <div class="mobile-controls">
+        <button type="button" class="mobile-icon-btn" id="mobileSearchToggle" aria-label="Toggle search" aria-expanded="false" aria-controls="headerSearchForm">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7.5"></circle><line x1="20.5" y1="20.5" x2="16.4" y2="16.4"></line></svg>
+        </button>
+        <button type="button" class="mobile-icon-btn" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="headerNavLinks">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6.5" x2="21" y2="6.5"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="17.5" x2="21" y2="17.5"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav-links" id="headerNavLinks">
       <a href="/">Home</a>
-      
+
       <!-- Browse By State Dropdown -->
       <div class="dropdown" id="stateDropdown">
         <a href="#" class="dropdown-toggle" id="stateDropdownToggle" aria-expanded="false">Browse By State <span class="arrow">▾</span></a>
@@ -291,8 +447,8 @@
       <a href="/guides/">Travel Guides</a>
 
       <!-- Search Form -->
-      <form action="/search/" method="GET" class="header-search-form">
-        <input type="text" name="q" placeholder="Search cities, rigs..." aria-label="Search campgrounds">
+      <form action="/search/" method="GET" class="header-search-form" id="headerSearchForm">
+        <input type="text" name="q" id="headerSearchInput" placeholder="Search cities, rigs..." aria-label="Search campgrounds">
         <button type="submit">Search</button>
       </form>
     </nav>
@@ -301,21 +457,71 @@
 
 <script>
   (function() {
-    const dropdown = document.getElementById('stateDropdown');
-    const toggle = document.getElementById('stateDropdownToggle');
-    if (!dropdown || !toggle) return;
+    var header = document.getElementById('siteHeader');
+    var dropdown = document.getElementById('stateDropdown');
+    var toggle = document.getElementById('stateDropdownToggle');
+    var searchBtn = document.getElementById('mobileSearchToggle');
+    var menuBtn = document.getElementById('mobileMenuToggle');
+    var searchInput = document.getElementById('headerSearchInput');
 
-    toggle.addEventListener('click', function(e) {
-      e.preventDefault();
-      e.stopPropagation();
-      const isOpen = dropdown.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-    });
+    function closeMobilePanels() {
+      if (!header) return;
+      header.classList.remove('menu-open', 'search-open');
+      if (searchBtn) searchBtn.setAttribute('aria-expanded', 'false');
+      if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    if (searchBtn && header) {
+      searchBtn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        var willOpen = !header.classList.contains('search-open');
+        closeMobilePanels();
+        if (willOpen) {
+          header.classList.add('search-open');
+          searchBtn.setAttribute('aria-expanded', 'true');
+          if (searchInput) {
+            setTimeout(function() { searchInput.focus(); }, 20);
+          }
+        }
+      });
+    }
+
+    if (menuBtn && header) {
+      menuBtn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        var willOpen = !header.classList.contains('menu-open');
+        closeMobilePanels();
+        if (willOpen) {
+          header.classList.add('menu-open');
+          menuBtn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    }
+
+    if (dropdown && toggle) {
+      toggle.addEventListener('click', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var isOpen = dropdown.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+    }
 
     document.addEventListener('click', function(e) {
-      if (!dropdown.contains(e.target)) {
+      if (dropdown && !dropdown.contains(e.target)) {
         dropdown.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
+        if (toggle) toggle.setAttribute('aria-expanded', 'false');
+      }
+      if (header && !header.contains(e.target)) {
+        closeMobilePanels();
+      }
+    });
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeMobilePanels();
+        if (dropdown) dropdown.classList.remove('open');
+        if (toggle) toggle.setAttribute('aria-expanded', 'false');
       }
     });
   })();
