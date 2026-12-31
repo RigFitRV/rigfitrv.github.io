@@ -1,0 +1,372 @@
+---
+permalink: /saved/index.html
+eleventyExcludeFromCollections: true
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saved Parks - RigFitRV</title>
+  <meta name="description" content="Your saved RigFitRV campgrounds for quick access on the road—stored locally in your browser so it works offline.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="stylesheet" href="/style.css">
+
+  <!-- Custom Favicons -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+
+  {% include "pwa-head.njk" %}
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TV8S962CRT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TV8S962CRT');
+  </script>
+
+  <style>
+    .rf-saved-wrap {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+      box-sizing: border-box;
+    }
+    .rf-saved-header {
+      background: #0B2545;
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 1.75rem 1.75rem 1.5rem 1.75rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 4px solid #D4A373;
+    }
+    .rf-saved-header h1 {
+      margin: 0 0 0.4rem 0;
+      color: #ffffff;
+      font-size: 1.85rem;
+      font-weight: 800;
+      border: none;
+      padding: 0;
+    }
+    .rf-saved-header p {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 0.96rem;
+      line-height: 1.5;
+    }
+    .rf-saved-count {
+      display: inline-block;
+      margin-top: 0.75rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(212, 163, 115, 0.2);
+      border: 1px solid rgba(212, 163, 115, 0.55);
+      color: #f8fafc;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+    .rf-saved-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 1rem;
+    }
+    .rf-saved-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 1.15rem 1.15rem 1rem 1.15rem;
+      box-shadow: 0 4px 14px rgba(11, 37, 69, 0.06);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+    .rf-saved-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .rf-saved-card-title {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .rf-saved-card-title a {
+      color: #0B2545;
+      text-decoration: none;
+    }
+    .rf-saved-card-title a:hover {
+      color: #2563eb;
+      text-decoration: underline;
+    }
+    .rf-state-pill {
+      flex-shrink: 0;
+      display: inline-block;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      background: #eff6ff;
+      color: #1e3a8a;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+    .rf-saved-meta {
+      font-size: 0.8rem;
+      color: #64748b;
+      margin: 0.35rem 0 0 0;
+    }
+    .rf-saved-card-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-top: 0.65rem;
+      border-top: 1px solid #f1f5f9;
+    }
+    .rf-open-btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.42rem 0.85rem;
+      border-radius: 7px;
+      background: #0B2545;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+    .rf-open-btn:hover {
+      background: #13345f;
+    }
+    .rf-remove-btn {
+      background: transparent;
+      border: 1px solid #cbd5e1;
+      color: #475569;
+      border-radius: 7px;
+      padding: 0.4rem 0.75rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .rf-remove-btn:hover {
+      border-color: #ef4444;
+      color: #b91c1c;
+      background: #fef2f2;
+    }
+    .rf-saved-empty {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-top: 4px solid #D4A373;
+      border-radius: 14px;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(11, 37, 69, 0.06);
+    }
+    .rf-saved-empty h2 {
+      margin: 0 0 0.55rem 0;
+      color: #0B2545;
+      font-size: 1.4rem;
+      border: none;
+      padding: 0;
+    }
+    .rf-saved-empty p {
+      margin: 0 auto 1.5rem auto;
+      max-width: 460px;
+      color: #475569;
+      line-height: 1.55;
+    }
+    .rf-saved-empty-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+    .rf-empty-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.72rem 1.3rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      text-decoration: none;
+    }
+    .rf-empty-btn-navy {
+      background: #0B2545;
+      color: #ffffff;
+    }
+    .rf-empty-btn-gold {
+      background: #D4A373;
+      color: #0B2545;
+    }
+    @media (max-width: 600px) {
+      .rf-saved-wrap {
+        margin: 1.25rem auto;
+        padding: 0 0.85rem;
+      }
+      .rf-saved-header {
+        padding: 1.35rem 1.25rem;
+      }
+      .rf-saved-header h1 {
+        font-size: 1.5rem;
+      }
+      .rf-saved-empty-actions {
+        flex-direction: column;
+      }
+      .rf-empty-btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  {% include "header.njk" %}
+
+  <main class="rf-saved-wrap">
+    <section class="rf-saved-header">
+      <h1>&#9733; Saved Parks</h1>
+      <p>Your bookmarked campgrounds stay stored right on this device for quick trip planning&mdash;even when you&rsquo;re offline.</p>
+      <span class="rf-saved-count" id="rfSavedCount">0 saved</span>
+    </section>
+
+    <div id="rfSavedList" class="rf-saved-grid" aria-live="polite"></div>
+
+    <div id="rfSavedEmpty" class="rf-saved-empty" style="display:none;">
+      <h2>No saved campgrounds yet</h2>
+      <p>Tap <strong>&#9734; Save Campground</strong> on any RigFitRV park guide to keep your shortlist handy right here.</p>
+      <div class="rf-saved-empty-actions">
+        <a href="/" class="rf-empty-btn rf-empty-btn-navy">Explore the Map</a>
+        <a href="/guides/" class="rf-empty-btn rf-empty-btn-gold">Browse Travel Guides</a>
+      </div>
+    </div>
+  </main>
+
+  {% include "footer.njk" %}
+
+  <script>
+    (function() {
+      var KEY = 'rigfitrv_saved_campgrounds';
+      var listEl = document.getElementById('rfSavedList');
+      var emptyEl = document.getElementById('rfSavedEmpty');
+      var countEl = document.getElementById('rfSavedCount');
+      var isStandalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+
+      function loadSaved() {
+        try {
+          var raw = localStorage.getItem(KEY);
+          var parsed = raw ? JSON.parse(raw) : [];
+          return Array.isArray(parsed) ? parsed : [];
+        } catch (e) {
+          return [];
+        }
+      }
+
+      function writeSaved(items) {
+        try {
+          localStorage.setItem(KEY, JSON.stringify(items));
+        } catch (e) {}
+      }
+
+      function esc(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function normalizeUrl(item) {
+        if (item && item.url) {
+          return item.url.endsWith('/') ? item.url : item.url + '/';
+        }
+        return item && item.slug ? '/c/' + item.slug + '/' : '/';
+      }
+
+      function formatDate(iso) {
+        if (!iso) return '';
+        try {
+          var d = new Date(iso);
+          if (isNaN(d.getTime())) return '';
+          return 'Saved ' + d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+        } catch (e) {
+          return '';
+        }
+      }
+
+      function render() {
+        var items = loadSaved();
+        if (countEl) {
+          countEl.textContent = items.length === 1 ? '1 saved park' : items.length + ' saved parks';
+        }
+        if (!items.length) {
+          if (listEl) listEl.innerHTML = '';
+          if (emptyEl) emptyEl.style.display = 'block';
+          return;
+        }
+        if (emptyEl) emptyEl.style.display = 'none';
+        if (!listEl) return;
+
+        var html = '';
+        for (var i = 0; i < items.length; i++) {
+          var item = items[i];
+          var href = normalizeUrl(item);
+          var dateText = formatDate(item.savedAt);
+          html += '<article class="rf-saved-card">';
+          html +=   '<div>';
+          html +=     '<div class="rf-saved-card-top">';
+          html +=       '<h2 class="rf-saved-card-title"><a href="' + esc(href) + '">' + esc(item.name || item.slug) + '</a></h2>';
+          if (item.state) {
+            html +=     '<span class="rf-state-pill">' + esc(item.state) + '</span>';
+          }
+          html +=     '</div>';
+          if (dateText) {
+            html +=   '<p class="rf-saved-meta">' + esc(dateText) + '</p>';
+          }
+          html +=   '</div>';
+          html +=   '<div class="rf-saved-card-actions">';
+          html +=     '<a href="' + esc(href) + '" class="rf-open-btn">View Guide</a>';
+          html +=     '<button type="button" class="rf-remove-btn" data-slug="' + esc(item.slug) + '" data-name="' + esc(item.name) + '" data-state="' + esc(item.state) + '">Remove</button>';
+          html +=   '</div>';
+          html += '</article>';
+        }
+        listEl.innerHTML = html;
+
+        var removeBtns = listEl.querySelectorAll('.rf-remove-btn');
+        for (var j = 0; j < removeBtns.length; j++) {
+          removeBtns[j].addEventListener('click', function() {
+            var slug = this.getAttribute('data-slug') || '';
+            var name = this.getAttribute('data-name') || '';
+            var state = this.getAttribute('data-state') || '';
+            var updated = loadSaved().filter(function(it) { return !it || it.slug !== slug; });
+            writeSaved(updated);
+            if (typeof gtag === 'function') {
+              gtag('event', 'unsave_campground', {
+                campground_slug: slug,
+                campground_name: name,
+                state: state,
+                app_mode: isStandalone ? 'pwa' : 'web'
+              });
+            }
+            render();
+          });
+        }
+      }
+
+      render();
+      if (typeof gtag === 'function') {
+        gtag('event', 'view_saved_list', {
+          saved_count: loadSaved().length,
+          app_mode: isStandalone ? 'pwa' : 'web'
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

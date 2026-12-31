@@ -747,6 +747,51 @@ permalink: "c/{{ camp.id }}/index.html"
         gap: 1rem;
       }
     }
+  
+    /* Save / Favorite Campground Toggle Button */
+    .rf-save-bar {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin: 0.35rem 0 1.15rem 0;
+    }
+    .rf-save-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.5rem 0.95rem;
+      border-radius: 8px;
+      border: 2px solid #0B2545;
+      background: #ffffff;
+      color: #0B2545;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .rf-save-btn:hover {
+      background: #f1f5f9;
+    }
+    .rf-save-btn.is-saved {
+      background: #0B2545;
+      border-color: #0B2545;
+      color: #D4A373;
+    }
+    .rf-save-btn.is-saved:hover {
+      background: #13345f;
+      border-color: #13345f;
+    }
+    .rf-saved-link {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #2563eb;
+      text-decoration: none;
+    }
+    .rf-saved-link:hover {
+      text-decoration: underline;
+    }
   </style>
 
   {% include "pwa-head.njk" %}
@@ -768,6 +813,20 @@ permalink: "c/{{ camp.id }}/index.html"
       </nav>
 
       <h1>{{ camp.name }} RV Guide: Rig Clearance, Loop Fit &amp; Toad Maneuverability</h1>
+
+      <div class="rf-save-bar">
+        <button
+          type="button"
+          class="rf-save-btn"
+          id="rfSaveToggle"
+          aria-pressed="false"
+          data-slug="{{ camp.id }}"
+          data-name="{{ camp.name | escape }}"
+          data-state="{{ camp.state }}"
+          data-url="/c/{{ camp.id }}/"
+        >&#9734; Save Campground</button>
+        <a href="/saved/" class="rf-saved-link" id="rfViewSavedLink" style="display:none;">View Saved Parks &rsaquo;</a>
+      </div>
 
       {% if camp.ownerVerified %}
       <div class="owner-verified-banner">
@@ -1454,6 +1513,83 @@ permalink: "c/{{ camp.id }}/index.html"
       } else {
         bindThumbnails();
       }
+    })();
+  </script>
+
+  <script>
+    (function() {
+      var KEY = 'rigfitrv_saved_campgrounds';
+      var btn = document.getElementById('rfSaveToggle');
+      var link = document.getElementById('rfViewSavedLink');
+      if (!btn) return;
+
+      var slug = btn.getAttribute('data-slug') || '';
+      var name = btn.getAttribute('data-name') || '';
+      var state = btn.getAttribute('data-state') || '';
+      var url = btn.getAttribute('data-url') || window.location.pathname;
+      var isStandalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+
+      function loadSaved() {
+        try {
+          var raw = localStorage.getItem(KEY);
+          var parsed = raw ? JSON.parse(raw) : [];
+          return Array.isArray(parsed) ? parsed : [];
+        } catch (e) {
+          return [];
+        }
+      }
+
+      function writeSaved(list) {
+        try {
+          localStorage.setItem(KEY, JSON.stringify(list));
+        } catch (e) {}
+      }
+
+      function render(isSaved) {
+        btn.classList.toggle('is-saved', isSaved);
+        btn.setAttribute('aria-pressed', isSaved ? 'true' : 'false');
+        btn.innerHTML = isSaved ? '&#9733; Saved' : '&#9734; Save Campground';
+        if (link) link.style.display = isSaved ? 'inline' : 'none';
+      }
+
+      var initial = loadSaved();
+      render(initial.some(function(item) { return item && item.slug === slug; }));
+
+      btn.addEventListener('click', function() {
+        var list = loadSaved();
+        var exists = list.some(function(item) { return item && item.slug === slug; });
+        if (exists) {
+          list = list.filter(function(item) { return !item || item.slug !== slug; });
+          writeSaved(list);
+          render(false);
+          if (typeof gtag === 'function') {
+            gtag('event', 'unsave_campground', {
+              campground_slug: slug,
+              campground_name: name,
+              state: state,
+              app_mode: isStandalone ? 'pwa' : 'web'
+            });
+          }
+        } else {
+          list.unshift({
+            slug: slug,
+            name: name,
+            state: state,
+            url: url,
+            savedAt: new Date().toISOString()
+          });
+          writeSaved(list);
+          render(true);
+          if (typeof gtag === 'function') {
+            gtag('event', 'save_campground', {
+              campground_slug: slug,
+              campground_name: name,
+              state: state,
+              app_mode: isStandalone ? 'pwa' : 'web'
+            });
+          }
+        }
+      });
     })();
   </script>
 </body>
