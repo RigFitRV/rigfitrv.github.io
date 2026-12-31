@@ -1,25 +1,34 @@
-// RigFitRV Service Worker
+// RigFitRV Service Worker (v2)
 // Strategy:
-// - Pre-cache core app shell only
+// - Pre-cache core app shell + /offline.html + /images/404-lost-rv.jpg safely (individual catches)
 // - Strictly bypass all cross-origin requests (analytics, ads, affiliate links, CDNs)
-// - Network-first for HTML navigations and .json data files (fresh when online, cache fallback offline)
+// - Network-first for HTML navigations and .json data files (fresh online, cache or /offline.html offline)
 // - Cache-first (with network populate) for same-origin static assets (images, CSS, JS, SVG, fonts)
 
-const CACHE_NAME = 'rigfitrv-v1';
+const CACHE_NAME = 'rigfitrv-v2';
 
 const PRECACHE_URLS = [
   '/',
+  '/offline.html',
+  '/saved/',
   '/manifest.webmanifest',
   '/images/icons/icon-192.png',
   '/images/icons/icon-512.png',
-  '/images/icons/apple-touch-icon.png'
+  '/images/icons/apple-touch-icon.png',
+  '/images/404-lost-rv.jpg'
 ];
 
-// Install: pre-cache core shell
+// Install: safely cache each core asset individually so one failure never aborts install
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(PRECACHE_URLS))
+      .then((cache) =>
+        Promise.allSettled(
+          PRECACHE_URLS.map((url) =>
+            cache.add(url).catch(() => null)
+          )
+        )
+      )
       .then(() => self.skipWaiting())
   );
 });
@@ -71,7 +80,12 @@ self.addEventListener('fetch', (event) => {
         .catch(() =>
           caches.match(request).then((cachedResponse) => {
             if (cachedResponse) return cachedResponse;
-            if (isHtmlRequest) return caches.match('/');
+            if (isHtmlRequest) {
+              return caches.match('/offline.html').then((offlinePage) => {
+                if (offlinePage) return offlinePage;
+                return caches.match('/');
+              });
+            }
             return Response.error();
           })
         )
