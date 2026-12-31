@@ -924,13 +924,13 @@ permalink: "c/{{ camp.id }}/index.html"
         <div class="camp-maps-grid camp-maps-grid-{{ mapCount }}">
           {% if hasMap1 %}
           <figure class="camp-figure">
-            <img class="camp-map-img" src="{{ map1Url }}" alt="{{ camp.name }} official campground layout map{% if hasMap2 %} page 1{% endif %} in {{ camp.city }}, {{ camp.state }}" loading="lazy" onerror="this.closest('figure').style.display='none'">
+            <img class="camp-map-img rf-map-thumb" data-lightbox-map src="{{ map1Url }}" alt="{{ camp.name }} official campground layout map{% if hasMap2 %} page 1{% endif %} in {{ camp.city }}, {{ camp.state }}" loading="lazy" onerror="this.closest('figure').style.display='none'">
             <figcaption class="camp-figcaption">{{ camp.name }} Official Campground Map{% if hasMap2 %} (Page 1){% endif %}</figcaption>
           </figure>
           {% endif %}
           {% if hasMap2 %}
           <figure class="camp-figure">
-            <img class="camp-map-img" src="{{ map2Url }}" alt="{{ camp.name }} official campground layout map page 2 in {{ camp.city }}, {{ camp.state }}" loading="lazy" onerror="this.closest('figure').style.display='none'">
+            <img class="camp-map-img rf-map-thumb" data-lightbox-map src="{{ map2Url }}" alt="{{ camp.name }} official campground layout map page 2 in {{ camp.city }}, {{ camp.state }}" loading="lazy" onerror="this.closest('figure').style.display='none'">
             <figcaption class="camp-figcaption">{{ camp.name }} Official Campground Map (Page 2)</figcaption>
           </figure>
           {% endif %}
@@ -1061,5 +1061,397 @@ permalink: "c/{{ camp.id }}/index.html"
   </div>
 
   {% include "footer.njk" %}
+
+  <!-- RigFitRV Zero-Dependency Map Gallery Lightbox -->
+  <style>
+    .rf-map-thumb {
+      cursor: zoom-in;
+      transition: outline-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .rf-map-thumb:hover,
+    .rf-map-thumb:focus-visible {
+      outline: 2px solid #D4A373;
+      outline-offset: -2px;
+      box-shadow: 0 4px 16px rgba(11, 37, 69, 0.18);
+    }
+
+    .rf-lb-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      display: none;
+      flex-direction: column;
+      background: rgba(11, 37, 69, 0.96);
+      color: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .rf-lb-overlay.is-open {
+      display: flex;
+    }
+
+    .rf-lb-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      background: #0B2545;
+      border-bottom: 1px solid rgba(212, 163, 115, 0.35);
+      flex-shrink: 0;
+    }
+    .rf-lb-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .rf-lb-counter {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #D4A373;
+      white-space: nowrap;
+      letter-spacing: 0.02em;
+    }
+    .rf-lb-caption {
+      font-size: 0.9rem;
+      color: #e2e8f0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .rf-lb-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .rf-lb-raw-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 6px;
+      border: 1px solid #D4A373;
+      color: #D4A373;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .rf-lb-raw-link:hover,
+    .rf-lb-raw-link:focus-visible {
+      background: #D4A373;
+      color: #0B2545;
+      outline: none;
+    }
+    .rf-lb-close {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 6px;
+      border: 1px solid rgba(212, 163, 115, 0.55);
+      background: transparent;
+      color: #f8fafc;
+      font-size: 1.4rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .rf-lb-close:hover,
+    .rf-lb-close:focus-visible {
+      background: #D4A373;
+      color: #0B2545;
+      border-color: #D4A373;
+      outline: none;
+    }
+
+    .rf-lb-stage {
+      position: relative;
+      flex: 1 1 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: auto;
+      padding: 16px 64px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .rf-lb-stage.is-zoomed {
+      align-items: flex-start;
+      justify-content: flex-start;
+      padding: 16px;
+    }
+    .rf-lb-img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 4px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+      cursor: zoom-in;
+      user-select: none;
+      -webkit-user-drag: none;
+      background: #ffffff;
+    }
+    .rf-lb-stage.is-zoomed .rf-lb-img {
+      max-width: none;
+      max-height: none;
+      width: 200%;
+      cursor: zoom-out;
+    }
+
+    .rf-lb-nav {
+      position: fixed;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 100000;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 1px solid #D4A373;
+      background: rgba(11, 37, 69, 0.88);
+      color: #D4A373;
+      font-size: 1.5rem;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .rf-lb-nav:hover,
+    .rf-lb-nav:focus-visible {
+      background: #D4A373;
+      color: #0B2545;
+      outline: none;
+    }
+    .rf-lb-prev { left: 12px; }
+    .rf-lb-next { right: 12px; }
+
+    .rf-lb-hint {
+      text-align: center;
+      padding: 8px 16px;
+      font-size: 0.78rem;
+      color: rgba(226, 232, 240, 0.78);
+      background: #0B2545;
+      border-top: 1px solid rgba(212, 163, 115, 0.2);
+      flex-shrink: 0;
+    }
+
+    .rf-lb-hidden {
+      display: none !important;
+    }
+
+    @media (max-width: 640px) {
+      .rf-lb-stage {
+        padding: 12px 10px;
+      }
+      .rf-lb-caption {
+        display: none;
+      }
+      .rf-lb-nav {
+        width: 40px;
+        height: 40px;
+        font-size: 1.3rem;
+      }
+      .rf-lb-prev { left: 6px; }
+      .rf-lb-next { right: 6px; }
+      .rf-lb-stage.is-zoomed .rf-lb-img {
+        width: 240%;
+      }
+    }
+  </style>
+
+  <div id="rfMapLightbox" class="rf-lb-overlay" role="dialog" aria-modal="true" aria-label="Campground map gallery viewer" hidden>
+    <div class="rf-lb-topbar">
+      <div class="rf-lb-meta">
+        <span id="rfLbCounter" class="rf-lb-counter"></span>
+        <span id="rfLbCaption" class="rf-lb-caption"></span>
+      </div>
+      <div class="rf-lb-actions">
+        <a id="rfLbRawLink" class="rf-lb-raw-link" href="#" target="_blank" rel="noopener noreferrer">Open raw image</a>
+        <button id="rfLbClose" class="rf-lb-close" type="button" aria-label="Close gallery">&times;</button>
+      </div>
+    </div>
+    <button id="rfLbPrev" class="rf-lb-nav rf-lb-prev" type="button" aria-label="Previous map">&#8249;</button>
+    <div id="rfLbStage" class="rf-lb-stage">
+      <img id="rfLbImg" class="rf-lb-img" src="" alt="">
+    </div>
+    <button id="rfLbNext" class="rf-lb-nav rf-lb-next" type="button" aria-label="Next map">&#8250;</button>
+    <div id="rfLbHint" class="rf-lb-hint">Tap image to zoom &middot; Swipe or use arrow keys to switch &middot; Esc to close</div>
+  </div>
+
+  <script>
+    (function () {
+      var overlay = document.getElementById('rfMapLightbox');
+      if (!overlay) return;
+
+      var stage = document.getElementById('rfLbStage');
+      var imgEl = document.getElementById('rfLbImg');
+      var counterEl = document.getElementById('rfLbCounter');
+      var captionEl = document.getElementById('rfLbCaption');
+      var rawLink = document.getElementById('rfLbRawLink');
+      var closeBtn = document.getElementById('rfLbClose');
+      var prevBtn = document.getElementById('rfLbPrev');
+      var nextBtn = document.getElementById('rfLbNext');
+
+      var items = [];
+      var currentIndex = 0;
+      var lastFocused = null;
+      var touchStartX = 0;
+      var touchStartY = 0;
+      var isSwiping = false;
+
+      function getVisibleItems() {
+        var nodes = Array.prototype.slice.call(document.querySelectorAll('img[data-lightbox-map]'));
+        return nodes.filter(function (el) {
+          var fig = el.closest('figure');
+          if (fig && fig.style && fig.style.display === 'none') return false;
+          return el.complete ? el.naturalWidth > 0 : Boolean(el.getAttribute('src'));
+        });
+      }
+
+      function setZoom(zoomed) {
+        if (zoomed) {
+          stage.classList.add('is-zoomed');
+        } else {
+          stage.classList.remove('is-zoomed');
+          stage.scrollTop = 0;
+          stage.scrollLeft = 0;
+        }
+      }
+
+      function render() {
+        if (!items.length) return;
+        var active = items[currentIndex];
+        var src = active.currentSrc || active.getAttribute('src') || '';
+        var alt = active.getAttribute('alt') || 'Campground layout map';
+        var fig = active.closest('figure');
+        var figcaption = fig ? fig.querySelector('figcaption') : null;
+        var caption = figcaption ? figcaption.textContent.trim() : alt;
+
+        setZoom(false);
+        imgEl.src = src;
+        imgEl.alt = alt;
+        rawLink.href = src;
+        captionEl.textContent = caption;
+
+        var multi = items.length > 1;
+        counterEl.textContent = (currentIndex + 1) + ' / ' + items.length;
+        counterEl.classList.toggle('rf-lb-hidden', !multi);
+        prevBtn.classList.toggle('rf-lb-hidden', !multi);
+        nextBtn.classList.toggle('rf-lb-hidden', !multi);
+      }
+
+      function openAt(targetEl) {
+        items = getVisibleItems();
+        if (!items.length) return;
+        var idx = items.indexOf(targetEl);
+        currentIndex = idx >= 0 ? idx : 0;
+        lastFocused = document.activeElement;
+        render();
+        overlay.hidden = false;
+        overlay.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+        closeBtn.focus();
+      }
+
+      function close() {
+        overlay.classList.remove('is-open');
+        overlay.hidden = true;
+        setZoom(false);
+        document.body.style.overflow = '';
+        if (lastFocused && typeof lastFocused.focus === 'function') {
+          lastFocused.focus();
+        }
+      }
+
+      function step(delta) {
+        if (items.length < 2) return;
+        currentIndex = (currentIndex + delta + items.length) % items.length;
+        render();
+      }
+
+      function bindThumbnails() {
+        var thumbs = document.querySelectorAll('img[data-lightbox-map]');
+        thumbs.forEach(function (thumb) {
+          if (!thumb.hasAttribute('tabindex')) thumb.setAttribute('tabindex', '0');
+          if (!thumb.hasAttribute('role')) thumb.setAttribute('role', 'button');
+          if (!thumb.hasAttribute('aria-label')) {
+            thumb.setAttribute('aria-label', (thumb.getAttribute('alt') || 'Campground map') + ' — click to enlarge');
+          }
+          thumb.addEventListener('click', function () {
+            openAt(thumb);
+          });
+          thumb.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              openAt(thumb);
+            }
+          });
+        });
+      }
+
+      closeBtn.addEventListener('click', close);
+      prevBtn.addEventListener('click', function () { step(-1); });
+      nextBtn.addEventListener('click', function () { step(1); });
+
+      imgEl.addEventListener('click', function (e) {
+        e.stopPropagation();
+        setZoom(!stage.classList.contains('is-zoomed'));
+      });
+
+      stage.addEventListener('click', function (e) {
+        if (e.target === stage && !stage.classList.contains('is-zoomed')) {
+          close();
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (!overlay.classList.contains('is-open')) return;
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          close();
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          step(-1);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          step(1);
+        }
+      });
+
+      stage.addEventListener('touchstart', function (e) {
+        if (stage.classList.contains('is-zoomed') || e.touches.length !== 1) {
+          isSwiping = false;
+          return;
+        }
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+        isSwiping = true;
+      }, { passive: true });
+
+      stage.addEventListener('touchend', function (e) {
+        if (!isSwiping || stage.classList.contains('is-zoomed')) return;
+        isSwiping = false;
+        var touch = e.changedTouches[0];
+        var dx = touch.clientX - touchStartX;
+        var dy = touch.clientY - touchStartY;
+        if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+          if (dx < 0) step(1);
+          else step(-1);
+        }
+      }, { passive: true });
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', bindThumbnails);
+      } else {
+        bindThumbnails();
+      }
+    })();
+  </script>
 </body>
 </html>
