@@ -1,15 +1,17 @@
-// RigFitRV Service Worker (v2)
+// RigFitRV Service Worker (v3)
 // Strategy:
-// - Pre-cache core app shell + /offline.html + /images/404-lost-rv.jpg safely (individual catches)
+// - Pre-cache canonical 200 OK URLs (no 301 /offline.html redirect!) as clean non-redirected responses
 // - Strictly bypass all cross-origin requests (analytics, ads, affiliate links, CDNs)
-// - Network-first for HTML navigations and .json data files (fresh online, cache or /offline.html offline)
+// - Network-first for HTML navigations and .json files
+// - ignoreSearch: true for HTML fallback so /?source=pwa always matches cached /
+// - Guaranteed non-undefined, non-redirected fallback response for navigations (no ERR_FAILED)
 // - Cache-first (with network populate) for same-origin static assets (images, CSS, JS, SVG, fonts)
 
-const CACHE_NAME = 'rigfitrv-v2';
+const CACHE_NAME = 'rigfitrv-v3';
 
 const PRECACHE_URLS = [
   '/',
-  '/offline.html',
+  '/offline/',
   '/saved/',
   '/manifest.webmanifest',
   '/images/icons/icon-192.png',
@@ -18,14 +20,43 @@ const PRECACHE_URLS = [
   '/images/404-lost-rv.jpg'
 ];
 
-// Install: safely cache each core asset individually so one failure never aborts install
+// Strip the Response.redirected flag so Chrome never rejects navigation respondWith() with ERR_FAILED
+function cleanResponse(response) {
+  if (!response || !response.redirected) {
+    return Promise.resolve(response);
+  }
+  const bodyPromise = 'body' in response ? response.clone().arrayBuffer() : Promise.resolve(null);
+  return bodyPromise.then((body) => {
+    const headers = new Headers(response.headers);
+    return new Response(body, {
+      status: response.status,
+      statusText: response.statusText,
+      headers: headers
+    });
+  });
+}
+
+function builtInOfflineResponse() {
+  const html = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Offline - RigFitRV</title><style>body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#f8fafc;color:#0B2545;margin:0;padding:2rem 1rem;text-align:center}.card{max-width:480px;margin:2rem auto;background:#fff;border-radius:14px;padding:2rem 1.5rem;border-top:4px solid #D4A373;box-shadow:0 6px 20px rgba(11,37,69,.08)}a,button{display:inline-block;margin:.4rem;padding:.7rem 1.2rem;border-radius:8px;font-weight:700;text-decoration:none;border:0;cursor:pointer;background:#0B2545;color:#fff}.gold{background:#D4A373;color:#0B2545}</style></head><body><div class="card"><h1>You\u2019re off the grid right now.</h1><p>No cell signal detected. Reconnect and try again, or view your saved parks.</p><a href="/">Back to Map</a><a href="/saved/" class="gold">Saved Parks</a><button onclick="window.location.reload()">Try Again</button></div></body></html>';
+  return new Response(html, {
+    status: 200,
+    headers: { 'Content-Type': 'text/html; charset=utf-8' }
+  });
+}
+
+// Install: safely precache each canonical URL as a clean non-redirected response
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then((cache) =>
         Promise.allSettled(
           PRECACHE_URLS.map((url) =>
-            cache.add(url).catch(() => null)
+            fetch(url, { redirect: 'follow' })
+              .then((res) => {
+                if (!res || !res.ok) return null;
+                return cleanResponse(res).then((clean) => cache.put(url, clean));
+              })
+              .catch(() => null)
           )
         )
       )
@@ -33,7 +64,7 @@ self.addEventListener('install', (event) => {
   );
 });
 
-// Activate: clean up old rigfitrv-* caches and claim clients
+// Activate: clean up old rigfitrv-* caches and claim clients immediately
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
@@ -72,22 +103,26 @@ self.addEventListener('fetch', (event) => {
       fetch(request)
         .then((response) => {
           if (response && response.status === 200 && response.type === 'basic') {
-            const responseClone = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(request, responseClone));
+            cleanResponse(response.clone()).then((clean) => {
+              caches.open(CACHE_NAME).then((cache) => cache.put(request, clean)).catch(() => {});
+            }).catch(() => {});
           }
           return response;
         })
         .catch(() =>
-          caches.match(request).then((cachedResponse) => {
-            if (cachedResponse) return cachedResponse;
-            if (isHtmlRequest) {
-              return caches.match('/offline.html').then((offlinePage) => {
-                if (offlinePage) return offlinePage;
-                return caches.match('/');
+          caches.match(request, { ignoreSearch: isHtmlRequest })
+            .then((cached) => {
+              if (cached) return cleanResponse(cached);
+              if (!isHtmlRequest) return Response.error();
+              return caches.match('/offline/').then((offlinePage) => {
+                if (offlinePage) return cleanResponse(offlinePage);
+                return caches.match('/').then((homePage) => {
+                  if (homePage) return cleanResponse(homePage);
+                  return builtInOfflineResponse();
+                });
               });
-            }
-            return Response.error();
-          })
+            })
+            .catch(() => (isHtmlRequest ? builtInOfflineResponse() : Response.error()))
         )
     );
     return;
@@ -101,14 +136,17 @@ self.addEventListener('fetch', (event) => {
   if (isStaticAsset) {
     event.respondWith(
       caches.match(request).then((cachedResponse) => {
-        if (cachedResponse) return cachedResponse;
-        return fetch(request).then((response) => {
-          if (response && response.status === 200 && response.type === 'basic') {
-            const responseClone = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(request, responseClone));
-          }
-          return response;
-        });
+        if (cachedResponse) return cleanResponse(cachedResponse);
+        return fetch(request)
+          .then((response) => {
+            if (response && response.status === 200 && response.type === 'basic') {
+              cleanResponse(response.clone()).then((clean) => {
+                caches.open(CACHE_NAME).then((cache) => cache.put(request, clean)).catch(() => {});
+              }).catch(() => {});
+            }
+            return response;
+          })
+          .catch(() => Response.error());
       })
     );
   }
