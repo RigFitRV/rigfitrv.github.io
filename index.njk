@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RigFitRV - RV Clearance, Loop Fit &amp; Toad Logistics Guides</title>
+  <meta name="description" content="Real-world RV logistics, low clearance warnings, pull-through site specs, and toad maneuverability for campground navigation.">
+  <meta name="p:domain_verify" content="75e72f07642bfb10e2fb113c16106647"/>
+<link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://rigfitrv.com/">
+
+  <!-- Open Graph / Social Sharing Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RigFitRV">
+  <meta property="og:title" content="RigFitRV - Ground-Truth Campground Logistics">
+  <meta property="og:description" content="Real-world RV clearance, loop fit, pull-through site specs, and toad maneuverability for campground navigation.">
+  <meta property="og:url" content="https://rigfitrv.com/">
+  <meta property="og:image" content="https://wadingpines.com/wp-content/uploads/2021/03/hero-bg.jpg">
+
+  <!-- Custom Favicons -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+
+  <!-- Structured Data: WebSite & Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://rigfitrv.com/#website",
+        "url": "https://rigfitrv.com/",
+        "name": "RigFitRV",
+        "description": "Real-world RV logistics, low clearance warnings, pull-through site specs, and toad maneuverability for campground navigation.",
+        "publisher": {
+          "@id": "https://rigfitrv.com/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://rigfitrv.com/#organization",
+        "name": "RigFitRV",
+        "url": "https://rigfitrv.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://rigfitrv.com/favicon-96x96.png"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Leaflet CSS for Map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+
+  <style>
+    /* Map Wrapper to House Minimal Top Bar */
+    .map-wrapper {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      overflow: hidden;
+      margin: 0.25rem 0 0.5rem 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+      background: #ffffff;
+    }
+
+    /* Desktop Single-Line Compact Filter Bar */
+    .map-filter-bar {
+      background-color: #1e293b;
+      color: #ffffff;
+      padding: 0.45rem 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      flex-wrap: nowrap;
+      gap: 0.75rem;
+    }
+
+    .map-filter-title {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      color: #cbd5e1;
+      white-space: nowrap;
+      font-weight: 600;
+    }
+
+    .map-filter-controls {
+      display: flex;
+      gap: 0.85rem;
+      align-items: center;
+      flex-wrap: nowrap;
+    }
+
+    .map-filter-group {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .map-filter-bar label {
+      font-weight: 500;
+      color: #cbd5e1;
+      white-space: nowrap;
+      margin: 0;
+    }
+
+    .map-filter-select {
+      background: #0f172a;
+      color: #ffffff;
+      border: 1px solid #475569;
+      padding: 0.25rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .map-filter-select:hover {
+      border-color: #94a3b8;
+    }
+
+    /* Homepage Map Canvas */
+    #homepage-map {
+      height: 420px;
+      width: 100%;
+      z-index: 1;
+      border: none;
+    }
+
+    .map-legend {
+      font-size: 0.84rem;
+      color: #64748b;
+      margin: 0.45rem 0 1.5rem 0;
+      text-align: right;
+      line-height: 1.45;
+    }
+
+    /* Popup Card Layout */
+    .leaflet-popup-content-wrapper {
+      padding: 0.5rem;
+      border-radius: 8px;
+    }
+    .leaflet-popup-content {
+      margin: 8px 12px;
+      width: 300px !important;
+      max-width: calc(100vw - 85px) !important;
+    }
+    .map-popup-card {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+    .map-popup-thumb {
+      width: 76px;
+      height: 76px;
+      object-fit: cover;
+      border-radius: 6px;
+      flex-shrink: 0;
+      border: 1px solid #cbd5e1;
+    }
+    .map-popup-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .map-popup-info h3 {
+      margin: 0 0 4px 0;
+      font-size: 0.92rem;
+      color: #0f172a;
+      line-height: 1.25;
+    }
+    .map-popup-info p {
+      font-size: 0.78rem;
+      color: #475569;
+      margin: 0 0 8px 0;
+      line-height: 1.3;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .map-popup-info .btn {
+      display: inline-block;
+      padding: 0.25rem 0.55rem;
+      font-size: 0.75rem;
+    }
+
+    /* Intro / Hero Value Prop Block */
+    .home-intro-block {
+      margin: 1.75rem 0 2rem 0;
+    }
+    .home-intro-block h1 {
+      font-size: 1.75rem;
+      color: #0f172a;
+      margin: 0 0 0.65rem 0;
+      line-height: 1.25;
+    }
+    .home-intro-block p {
+      margin: 0;
+      color: #334155;
+      line-height: 1.6;
+    }
+
+    /* Top 3 Featured Campground Cards */
+    .featured-cards-grid {
+      display: grid;
+      gap: 1.35rem;
+      margin-top: 1rem;
+    }
+    .featured-camp-card {
+      border: 1px solid #e2e8f0;
+      padding: 1.35rem;
+      border-radius: 8px;
+      background-color: #ffffff;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+    }
+    .featured-camp-media {
+      position: relative;
+      margin: 0 0 0.95rem 0;
+    }
+    .featured-camp-img {
+      height: 195px;
+      object-fit: cover;
+      width: 100%;
+      border-radius: 6px;
+      display: block;
+    }
+    .featured-camp-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 72px;
+      height: auto;
+      pointer-events: none;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.35));
+    }
+    .featured-camp-updated {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background: rgba(15, 23, 42, 0.88);
+      color: #ffffff;
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+    .featured-camp-card h3 {
+      margin: 0 0 0.45rem 0;
+      font-size: 1.15rem;
+      color: #0f172a;
+      line-height: 1.3;
+    }
+    .featured-camp-card p {
+      color: #334155;
+      line-height: 1.52;
+      margin: 0 0 1rem 0;
+    }
+
+    /* Random Technical Guides Box */
+    .tech-guides-box {
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-left: 4px solid #0d9488;
+      border-radius: 8px;
+      padding: 1.25rem 1.35rem;
+      margin: 2rem 0;
+    }
+    .tech-guides-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.85rem;
+    }
+    .tech-guides-header h2 {
+      margin: 0;
+      font-size: 1.15rem;
+      color: #115e59;
+    }
+    .tech-guides-header span {
+      font-size: 0.82rem;
+      color: #0f766e;
+    }
+    .tech-guides-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.75rem;
+    }
+    .tech-guide-link {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: #ffffff;
+      border: 1px solid #5eead4;
+      border-radius: 6px;
+      padding: 0.75rem 0.95rem;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .tech-guide-link:hover {
+      background: #ccfbf1;
+      border-color: #0d9488;
+    }
+    .tech-guide-title {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: #0f766e;
+      line-height: 1.35;
+      margin-bottom: 0.35rem;
+    }
+    .tech-guide-cta {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #115e59;
+    }
+
+    /* Half-Width Guide Cards Grid (2 most recently published guides) */
+    .half-width-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+    .half-card {
+      border: 1px solid #e2e8f0;
+      padding: 1.15rem;
+      border-radius: 8px;
+      background-color: #ffffff;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+      display: flex;
+      flex-direction: column;
+    }
+    .half-card-img-wrap {
+      position: relative;
+      margin: 0 0 0.85rem 0;
+    }
+    .half-card-img {
+      height: 165px;
+      object-fit: cover;
+      width: 100%;
+      border-radius: 6px;
+      display: block;
+    }
+    .half-card-eyebrow {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #0d9488;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.3rem;
+    }
+    .half-card h3 {
+      margin: 0 0 0.45rem 0;
+      font-size: 1.05rem;
+      color: #0f172a;
+      line-height: 1.32;
+    }
+    .half-card p {
+      color: #334155;
+      font-size: 0.88rem;
+      line-height: 1.48;
+      margin: 0 0 1rem 0;
+      flex: 1;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .half-card .btn {
+      align-self: flex-start;
+      font-size: 0.84rem;
+      padding: 0.45rem 0.85rem;
+    }
+
+    /* Core Ground-Truth Focus Box */
+    .core-focus-box {
+      background-color: #f1f5f9;
+      border-top: 4px solid #2563eb;
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-top: 2.25rem;
+      margin-bottom: 1.75rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    .core-focus-box h2 {
+      margin-top: 0;
+      margin-bottom: 1rem;
+      font-size: 1.25rem;
+      color: #0f172a;
+      text-align: center;
+    }
+    .core-focus-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.15rem;
+    }
+    .core-focus-card {
+      background: #ffffff;
+      padding: 1rem;
+      border-radius: 6px;
+      border: 1px solid #cbd5e1;
+      text-align: center;
+    }
+
+    /* Submit Intelligence Box */
+    .home-submit-banner {
+      background-color: #1e293b;
+      color: #ffffff;
+      padding: 2rem 1.5rem;
+      border-radius: 8px;
+      margin-top: 1.5rem;
+      text-align: center;
+    }
+    .home-submit-banner h2 {
+      color: #ffffff;
+      margin: 0 0 0.5rem 0;
+    }
+    .home-submit-banner p {
+      color: #cbd5e1;
+      margin: 0 0 1.25rem 0;
+    }
+
+    /* Mobile & Tablet Responsive Overrides (Desktop > 768px Unchanged) */
+    @media (max-width: 768px) {
+      .container {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+      }
+      .article-card {
+        padding: 1rem !important;
+      }
+
+      /* Mobile Map Filter Bar: Clean 3-Column Grid so Dropdown Text Never Truncates */
+      .map-filter-bar {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0.6rem 0.7rem;
+        gap: 0.45rem;
+      }
+      .map-filter-title {
+        font-size: 0.78rem;
+      }
+      .map-filter-controls {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.45rem;
+        width: 100%;
+      }
+      .map-filter-group {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.2rem;
+        min-width: 0;
+      }
+      .map-filter-bar label {
+        font-size: 0.7rem;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+        color: #94a3b8;
+      }
+      .map-filter-select {
+        width: 100%;
+        min-width: 0;
+        padding: 0.35rem 0.35rem;
+        font-size: 0.78rem;
+      }
+
+      /* Compact Mobile Map Height so H1 & Content Stay Visible Above/Near Fold */
+      #homepage-map {
+        height: 300px;
+      }
+      .map-legend {
+        text-align: left;
+        font-size: 0.78rem;
+        margin-bottom: 1.25rem;
+      }
+
+      .home-intro-block {
+        margin: 1.25rem 0 1.5rem 0;
+      }
+      .home-intro-block h1 {
+        font-size: 1.45rem;
+      }
+
+      .featured-camp-card {
+        padding: 1rem;
+      }
+      .featured-camp-img {
+        height: 170px;
+      }
+      .featured-camp-card .btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+      }
+
+      .tech-guides-box {
+        padding: 1rem;
+        margin: 1.5rem 0;
+      }
+      .tech-guides-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .half-width-cards-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+      .half-card {
+        padding: 1rem;
+      }
+      .half-card .btn {
+        align-self: stretch;
+        display: block;
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+      }
+
+      .core-focus-box {
+        padding: 1.15rem 1rem;
+        margin-top: 1.75rem;
+      }
+      .core-focus-grid {
+        grid-template-columns: 1fr;
+        gap: 0.85rem;
+      }
+      .core-focus-card {
+        text-align: left;
+        display: flex;
+        align-items: flex-start;
+        gap: 0.85rem;
+        padding: 0.9rem;
+      }
+      .core-focus-icon {
+        font-size: 1.5rem !important;
+        margin-bottom: 0 !important;
+        flex-shrink: 0;
+        line-height: 1.2;
+      }
+
+      .home-submit-banner {
+        padding: 1.5rem 1rem;
+      }
+      .home-submit-banner .btn {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+      }
+    }
+  
+    /* Friendly Offline Fallback Card (replaces red error text) */
+    .rf-offline-feed {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-top: 4px solid #D4A373;
+      border-radius: 12px;
+      padding: 1.25rem 1.25rem 1.15rem 1.25rem;
+      box-shadow: 0 4px 14px rgba(11, 37, 69, 0.06);
+      box-sizing: border-box;
+      text-align: left;
+    }
+    .rf-offline-feed * {
+      box-sizing: border-box;
+    }
+    .rf-offline-feed-title {
+      margin: 0 0 0.35rem 0;
+      color: #0B2545;
+      font-size: 1.05rem;
+      font-weight: 800;
+    }
+    .rf-offline-feed-sub {
+      margin: 0 0 0.9rem 0;
+      color: #475569;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+    .rf-offline-group-label {
+      margin: 0.85rem 0 0.45rem 0;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #64748b;
+    }
+    .rf-offline-link-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+    .rf-offline-link-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.6rem 0.85rem;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+      background: #f8fafc;
+      color: #0B2545;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+    }
+    .rf-offline-link-list a:hover {
+      background: #eff6ff;
+      border-color: #cbd5e1;
+    }
+    .rf-offline-state {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.16rem 0.48rem;
+      border-radius: 5px;
+      background: #eff6ff;
+      color: #1e3a8a;
+      flex-shrink: 0;
+    }
+    .rf-offline-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 0.35rem;
+      padding: 0.62rem 1.15rem;
+      border-radius: 8px;
+      background: #0B2545;
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .rf-offline-btn:hover {
+      background: #13345f;
+    }
+  </style>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TV8S962CRT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-TV8S962CRT');
+  </script>
+
+  <!-- Prevent AI Model Training & Image Scraping -->
+  <meta name="robots" content="noai, noimageai">
+  <meta name="tdm-reservation" content="1">
+
+  {% include "pwa-head.njk" %}
+  
+</head>
+<body>
+
+  {% include "header.njk" %}
+
+  <div class="container">
+    <div class="article-card">
+
+      <!-- SECTION 1: INTERACTIVE MAP (IN FOCUS ON LOAD) -->
+      <section style="margin-top: 0; padding-top: 0;">
+
+        <div class="map-wrapper">
+          <!-- Responsive Filter Bar -->
+          <div class="map-filter-bar">
+            <div class="map-filter-title">
+              <span>📍</span>
+              <span>Filter Map &amp; Guides:</span>
+            </div>
+            
+            <div class="map-filter-controls">
+              <div class="map-filter-group">
+                <label for="owner-filter">Type:</label>
+                <select id="owner-filter" class="map-filter-select">
+                  <option value="ALL">All Types</option>
+                  <option value="Private Campground">Private</option>
+                  <option value="State Park">State Parks</option>
+                  <option value="National Park Service">National Park Service</option>
+                </select>
+              </div>
+
+              <div class="map-filter-group">
+                <label for="state-select">State:</label>
+                <select id="state-select" class="map-filter-select">
+                  <option value="ALL">All States</option>
+                  <!-- Populated dynamically by JavaScript -->
+                </select>
+              </div>
+
+              <div class="map-filter-group">
+                <label for="rig-select">Rig:</label>
+                <select id="rig-select" class="map-filter-select">
+                  <option value="ALL">All Rigs</option>
+                  <option value="BIG">Big-Rig (40ft+)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Map Canvas -->
+          <div id="homepage-map"></div>
+        </div>
+
+        <!-- Map Legend -->
+        <p class="map-legend">Click pins to preview guides (<span style="color: #15803d; font-weight: bold;">■ State Park</span>, <span style="color: #2563eb; font-weight: bold;">■ Private</span>, <span style="color: #e76f51; font-weight: bold;">■ National Park</span>)</p>
+
+      </section>
+
+      <!-- WELCOME TEXT (BETWEEN MAP AND FEATURED CARDS) -->
+      <div class="home-intro-block">
+        <h1>Travel with Confidence, Not Guesswork</h1>
+        <p>Welcome to <strong>RigFitRV</strong>. We provide RV owners—specifically motorhomes and rigs towing vehicles—with exact, verified logistical intelligence before arriving at a campground. Stop worrying about unexpected low branch overhangs, impossible tail-swing turnarounds, or tight loop geometries.</p>
+      </div>
+
+      <!-- SECTION 2: FEATURED FULL-WIDTH CARDS CONTAINER (TOP 3) -->
+      <section style="margin-top: 1.75rem;">
+        <h2>Recently Added &amp; Updated Campground Guides</h2>
+        <div id="featured-cards-container" class="featured-cards-grid">
+          <p style="color: #64748b; font-style: italic;">Loading latest campground guides...</p>
+        </div>
+      </section>
+
+      <!-- SECTION 3: 4 RANDOM TECHNICAL GUIDES LINK BOX (SHUFFLED AT BUILD) -->
+      {% set randomGuides = guides | shuffle %}
+      {% if randomGuides and randomGuides.length > 0 %}
+      <section class="tech-guides-box">
+        <div class="tech-guides-header">
+          <h2>🧭 Regional RV Route &amp; Technical Logistics Guides</h2>
+          <span>Explore curated big-rig corridors, clearance advisories, and systems checklists</span>
+        </div>
+        <div class="tech-guides-grid">
+          {% for guide in randomGuides.slice(0, 4) %}
+          <a href="/g/{{ guide.slug or guide.id }}/" class="tech-guide-link">
+            <span class="tech-guide-title">{{ guide.title }}</span>
+            <span class="tech-guide-cta">Read Logistics Guide &rarr;</span>
+          </a>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+
+      <!-- SECTION 4: 2 MOST RECENTLY PUBLISHED REGIONAL GUIDES (RENDERED AT BUILD) -->
+      {% set latestGuides = guides | sort(true, false, "publishedDate") %}
+      {% if latestGuides and latestGuides.length > 0 %}
+      <section id="latest-guides-section" style="margin-top: 2rem;">
+        <h2>Recently Published Regional RV Guides</h2>
+        <div class="half-width-cards-grid">
+          {% for guide in latestGuides.slice(0, 2) %}
+          <div class="half-card">
+            <div class="half-card-img-wrap">
+              <img src="{{ guide.image or '/favicon-96x96.png' }}" alt="{{ guide.title }}" class="half-card-img" onerror="this.src='favicon-96x96.png'; this.style.objectFit='contain';">
+              {% if guide.publishedDate %}
+              <span style="position: absolute; bottom: 8px; left: 8px; background: rgba(15, 23, 42, 0.88); color: #ffffff; font-size: 0.72rem; font-weight: 600; padding: 2px 7px; border-radius: 4px;">Published {{ guide.publishedDate }}</span>
+              {% endif %}
+            </div>
+            {% if guide.eyebrow %}
+            <span class="half-card-eyebrow">{{ guide.eyebrow }}</span>
+            {% endif %}
+            <h3>{{ guide.title }}</h3>
+            <p>{{ guide.summary or guide.lead }}</p>
+            <a href="/g/{{ guide.slug or guide.id }}/" class="btn">Read Regional Guide &rarr;</a>
+          </div>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+
+      <!-- CORE GROUND-TRUTH FOCUS BOX -->
+      <div class="core-focus-box">
+        <h2>Our Core Ground-Truth Focus</h2>
+        <div class="core-focus-grid">
+          
+          <div class="core-focus-card">
+            <div class="core-focus-icon" style="font-size: 1.8rem; margin-bottom: 0.25rem;">🌲</div>
+            <div>
+              <h3 style="margin: 0 0 0.4rem 0; font-size: 1.05rem; color: #1e293b;">Clearance &amp; Routes</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: #475569; line-height: 1.4;">Verified overhead branch clearance, tree canopy warnings, and big-rig-safe approach routes.</p>
+            </div>
+          </div>
+
+          <div class="core-focus-card">
+            <div class="core-focus-icon" style="font-size: 1.8rem; margin-bottom: 0.25rem;">🚗</div>
+            <div>
+              <h3 style="margin: 0 0 0.4rem 0; font-size: 1.05rem; color: #1e293b;">Toad &amp; Staging</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: #475569; line-height: 1.4;">Practical unhooking locations, front-office bottlenecks, and rear overflow staging areas.</p>
+            </div>
+          </div>
+
+          <div class="core-focus-card">
+            <div class="core-focus-icon" style="font-size: 1.8rem; margin-bottom: 0.25rem;">📐</div>
+            <div>
+              <h3 style="margin: 0 0 0.4rem 0; font-size: 1.05rem; color: #1e293b;">Rig-Fit &amp; Site Selection</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: #475569; line-height: 1.4;">Campsite backup angles, pull-through lengths, hill grades, and turnarounds for large rigs.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- SUBMIT INTELLIGENCE BOX -->
+      <div class="home-submit-banner">
+        <h2>Have Ground-Truth Intelligence?</h2>
+        <p>Don't see a campground listed or have tips on low clearance, toad unhooking, or big-rig sites?</p>
+        <div>
+          <a href="submit/" class="btn">+ Submit a New Campground</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+{% include "footer.njk" %}
+
+  <!-- Leaflet JS Library -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <!-- Unified Script for Map, Dynamic Filters & Featured Cards -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const MAX_HOMEPAGE_CARDS = 3;
+
+      // Format YYYY-MM-DD into "Nov 2026"
+      function formatShortMonthYear(dateStr) {
+        if (!dateStr) return '';
+        const [year, month] = dateStr.split('-');
+        const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+        const mIdx = parseInt(month, 10) - 1;
+        return months[mIdx] ? `${months[mIdx]} ${year}` : dateStr;
+      }
+
+      // 1. Initialize Map
+      const map = L.map('homepage-map').setView([40.25, -74.90], 8);
+
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+      }).addTo(map);
+
+      let markersLayer = L.layerGroup().addTo(map);
+      let allCampgrounds = [];
+
+      // Helper function to create custom colored marker pins
+      function createColoredMarkerIcon(colorHex) {
+        return L.divIcon({
+          className: 'custom-map-pin',
+          html: `<div style="background-color: ${colorHex}; width: 24px; height: 24px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 5px rgba(0,0,0,0.3); border: 2px solid #ffffff;"><div style="width: 8px; height: 8px; background: #ffffff; border-radius: 50%; transform: rotate(45deg);"></div></div>`,
+          iconSize: [24, 24],
+          iconAnchor: [12, 24],
+          popupAnchor: [0, -26]
+        });
+      }
+
+      // 2. Fetch Database once
+      fetch('data/campgrounds.json')
+        .then(response => {
+          if (!response.ok) throw new Error('Database fetch failed');
+          return response.json();
+        })
+        .then(campgrounds => {
+          allCampgrounds = campgrounds;
+
+          // --- AUTOMATICALLY POPULATE STATE DROPDOWN ---
+          const stateSelect = document.getElementById('state-select');
+          const uniqueStates = [...new Set(campgrounds.map(c => c.state))].sort();
+          
+          stateSelect.innerHTML = '<option value="ALL">All States</option>' + 
+            uniqueStates.map(state => `<option value="${state}">${state}</option>`).join('');
+
+          renderUI(); // Initial render with populated states
+        })
+        .catch(error => {
+          console.error('Error loading homepage content:', error);
+          renderOfflineFallback();
+        });
+
+      function formatSlugTitle(slug) {
+        return String(slug || '')
+          .split('-')
+          .filter(Boolean)
+          .map(w => {
+            const lw = w.toLowerCase();
+            if (lw === 'koa' || lw === 'rv' || lw === 'pa' || lw === 'nj' || lw === 'ny' || lw === 'ct' || lw === 'ma' || lw === 'md' || lw === 'va') {
+              return lw.toUpperCase();
+            }
+            return w.charAt(0).toUpperCase() + w.slice(1);
+          })
+          .join(' ');
+      }
+
+      function escHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function renderOfflineFallback() {
+        const container = document.getElementById('featured-cards-container');
+        if (!container) return;
+
+        let saved = [];
+        try {
+          const raw = localStorage.getItem('rigfitrv_saved_campgrounds');
+          const parsed = raw ? JSON.parse(raw) : [];
+          if (Array.isArray(parsed)) saved = parsed;
+        } catch (e) {}
+
+        const savedSlugs = new Set(saved.map(s => s && s.slug).filter(Boolean));
+
+        const cachedPromise = ('caches' in window)
+          ? caches.keys()
+              .then(keys => Promise.all(keys.map(k => caches.open(k).then(c => c.keys()))))
+              .then(lists => {
+                const found = new Map();
+                lists.flat().forEach(req => {
+                  try {
+                    const u = new URL(req.url);
+                    const m = u.pathname.match(/^\/c\/([^\/]+)\/?$/);
+                    if (m && m[1] && !savedSlugs.has(m[1]) && !found.has(m[1])) {
+                      found.set(m[1], {
+                        slug: m[1],
+                        name: formatSlugTitle(m[1]),
+                        url: '/c/' + m[1] + '/'
+                      });
+                    }
+                  } catch (e) {}
+                });
+                return Array.from(found.values());
+              })
+              .catch(() => [])
+          : Promise.resolve([]);
+
+        cachedPromise.then(cachedParks => {
+          if (!saved.length && !cachedParks.length) {
+            container.innerHTML =
+              '<div class="rf-offline-feed">' +
+                '<p class="rf-offline-feed-title">You&rsquo;re offline right now</p>' +
+                '<p class="rf-offline-feed-sub">Any campground guide you open online will be saved here for offline access.</p>' +
+                '<a href="/saved/" class="rf-offline-btn">View Saved Parks</a>' +
+              '</div>';
+            return;
+          }
+
+          let html = '<div class="rf-offline-feed">';
+          html += '<p class="rf-offline-feed-title">You&rsquo;re offline &mdash; showing your saved &amp; cached guides.</p>';
+
+          if (saved.length) {
+            html += '<p class="rf-offline-group-label">&#9733; Saved Parks</p><ul class="rf-offline-link-list">';
+            saved.forEach(item => {
+              const href = item.url ? (item.url.endsWith('/') ? item.url : item.url + '/') : '/c/' + item.slug + '/';
+              html += '<li><a href="' + escHtml(href) + '"><span>' + escHtml(item.name || formatSlugTitle(item.slug)) + '</span>' +
+                (item.state ? '<span class="rf-offline-state">' + escHtml(item.state) + '</span>' : '') +
+                '</a></li>';
+            });
+            html += '</ul>';
+          }
+
+          if (cachedParks.length) {
+            html += '<p class="rf-offline-group-label">Previously Viewed (Available Offline)</p><ul class="rf-offline-link-list">';
+            cachedParks.forEach(park => {
+              html += '<li><a href="' + escHtml(park.url) + '"><span>' + escHtml(park.name) + '</span><span class="rf-offline-state">Cached</span></a></li>';
+            });
+            html += '</ul>';
+          }
+
+          html += '</div>';
+          container.innerHTML = html;
+        });
+      }
+
+      // 3. Render Function (Handles Map Markers & Top 3 Full-Width Cards)
+      function renderUI() {
+        const selectedOwner = document.getElementById('owner-filter').value;
+        const selectedState = document.getElementById('state-select').value;
+        const selectedRig = document.getElementById('rig-select').value;
+
+        // Clear existing map pins
+        markersLayer.clearLayers();
+
+        // Apply filters
+        const filtered = allCampgrounds.filter(c => {
+          if (selectedOwner !== 'ALL' && c.ownertype !== selectedOwner) return false;
+          if (selectedState !== 'ALL' && c.state !== selectedState) return false;
+          if (selectedRig === 'BIG') {
+            const maxLen = c.scorecard?.maxRigLength || '';
+            if (!maxLen.includes('40') && !maxLen.includes('45') && !maxLen.includes('60')) return false;
+          }
+          return true;
+        });
+
+        // --- A. POPULATE MAP MARKERS ---
+        const mapBounds = [];
+        filtered.forEach(c => {
+          if (c.lat && c.lng) {
+            const pinColor = c.ownertype === 'State Park' 
+              ? '#15803d' 
+              : (c.ownertype === 'National Park Service' ? '#e76f51' : '#2563eb');
+            
+            const markerIcon = createColoredMarkerIcon(pinColor);
+            const marker = L.marker([c.lat, c.lng], { icon: markerIcon });
+            const imgPath = c.image || 'favicon-96x96.png';
+            
+            const popupContent = `
+              <div class="map-popup-card">
+                <img src="${imgPath}" alt="${c.name}" class="map-popup-thumb" onerror="this.src='favicon-96x96.png'; this.style.objectFit='contain';">
+                <div class="map-popup-info">
+                  <h3>${c.name} (${c.state})</h3>
+                  <p>${c.summary}</p>
+                  <a href="c/${c.id}/" class="btn">View Full Guide →</a>
+                </div>
+              </div>
+            `;
+            marker.bindPopup(popupContent);
+            markersLayer.addLayer(marker);
+            mapBounds.push([c.lat, c.lng]);
+          }
+        });
+
+        if (mapBounds.length > 0) {
+          map.fitBounds(mapBounds, { padding: [35, 35], maxZoom: 10 });
+        }
+
+        // --- B. POPULATE TOP 3 FULL-WIDTH FEATURED CARDS (Sorted by updatedDate || addedDate) ---
+        const cardsContainer = document.getElementById('featured-cards-container');
+
+        const latestCampgrounds = filtered
+          .filter(c => c.featured !== false)
+          .sort((a, b) => {
+            const dateA = new Date(a.updatedDate || a.addedDate || 0);
+            const dateB = new Date(b.updatedDate || b.addedDate || 0);
+            return dateB - dateA;
+          })
+          .slice(0, MAX_HOMEPAGE_CARDS);
+
+        if (latestCampgrounds.length === 0) {
+          cardsContainer.innerHTML = '<p style="color: #64748b; font-style: italic;">No campgrounds match the selected filter criteria.</p>';
+          return;
+        }
+
+        cardsContainer.innerHTML = latestCampgrounds.map(c => {
+          const verifiedBadgeHtml = c.ownerVerified
+            ? `<img src="images/owner-verified-badge.svg" alt="Owner Verified Campground" class="featured-camp-badge">`
+            : '';
+
+          const updatedPillHtml = c.updatedDate
+            ? `<span class="featured-camp-updated">Updated ${formatShortMonthYear(c.updatedDate)}</span>`
+            : '';
+
+          return `
+            <div class="featured-camp-card">
+              <div class="featured-camp-media">
+                <img src="${c.image}" alt="${c.name}" class="featured-camp-img" onerror="this.src='favicon-96x96.png'; this.style.objectFit='contain';">
+                ${verifiedBadgeHtml}
+                ${updatedPillHtml}
+              </div>
+              <h3>${c.name} (${c.state})</h3>
+              <p>${c.summary}</p>
+              <a href="c/${c.id}/" class="btn">View ${c.name} Guide →</a>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // 4. Attach Event Listeners to Filters
+      document.getElementById('owner-filter').addEventListener('change', renderUI);
+      document.getElementById('state-select').addEventListener('change', renderUI);
+      document.getElementById('rig-select').addEventListener('change', renderUI);
+    });
+  </script>
+
+</body>
+</html>
