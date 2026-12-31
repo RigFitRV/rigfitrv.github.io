@@ -1,0 +1,187 @@
+---
+permalink: 404.html
+eleventyExcludeFromCollections: true
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found - RigFitRV</title>
+  <meta name="description" content="We couldn't find that page on RigFitRV. Head back to the map, browse travel guides, or search campgrounds.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="stylesheet" href="/style.css">
+
+  <!-- Custom Favicons -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+
+  {% include "pwa-head.njk" %}
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TV8S962CRT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TV8S962CRT');
+  </script>
+
+  <style>
+    .rf-404-wrap {
+      max-width: 760px;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem;
+      box-sizing: border-box;
+    }
+    .rf-404-card {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-top: 4px solid #D4A373;
+      border-radius: 14px;
+      box-shadow: 0 8px 28px rgba(11, 37, 69, 0.08);
+      padding: 2.75rem 2rem;
+      text-align: center;
+      box-sizing: border-box;
+    }
+    .rf-404-badge {
+      display: inline-block;
+      background-color: rgba(212, 163, 115, 0.16);
+      color: #0B2545;
+      border: 1px solid rgba(212, 163, 115, 0.55);
+      border-radius: 999px;
+      padding: 0.28rem 0.9rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    .rf-404-img {
+      display: block;
+      max-width: 380px;
+      width: 100%;
+      height: auto;
+      margin: 0 auto 1.25rem auto;
+    }
+    .rf-404-title {
+      color: #0B2545;
+      font-size: 2rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.75rem 0;
+      padding: 0;
+      border: none;
+    }
+    .rf-404-text {
+      color: #475569;
+      font-size: 1.06rem;
+      line-height: 1.6;
+      max-width: 500px;
+      margin: 0 auto 2rem auto;
+    }
+    .rf-404-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+    .rf-404-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.78rem 1.35rem;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: 2px solid transparent;
+      cursor: pointer;
+      box-sizing: border-box;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+    .rf-404-btn-primary {
+      background-color: #0B2545;
+      color: #ffffff;
+      border-color: #0B2545;
+    }
+    .rf-404-btn-primary:hover {
+      background-color: #13345f;
+      border-color: #13345f;
+      color: #ffffff;
+    }
+    .rf-404-btn-gold {
+      background-color: #D4A373;
+      color: #0B2545;
+      border-color: #D4A373;
+    }
+    .rf-404-btn-gold:hover {
+      background-color: #c5915e;
+      border-color: #c5915e;
+      color: #0B2545;
+    }
+    .rf-404-btn-outline {
+      background-color: #ffffff;
+      color: #0B2545;
+      border-color: #0B2545;
+    }
+    .rf-404-btn-outline:hover {
+      background-color: #f1f5f9;
+      color: #0B2545;
+    }
+
+    @media (max-width: 600px) {
+      .rf-404-wrap {
+        margin: 1.5rem auto;
+        padding: 0 0.85rem;
+      }
+      .rf-404-card {
+        padding: 2rem 1.25rem;
+      }
+      .rf-404-title {
+        font-size: 1.55rem;
+      }
+      .rf-404-text {
+        font-size: 0.98rem;
+        margin-bottom: 1.5rem;
+      }
+      .rf-404-actions {
+        flex-direction: column;
+      }
+      .rf-404-btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  {% include "header.njk" %}
+
+  <main class="rf-404-wrap">
+    <section class="rf-404-card" aria-labelledby="rf-404-heading">
+      <span class="rf-404-badge">404 &bull; Off Route</span>
+      <img
+        src="/images/404-lost-rv.jpg"
+        alt="Illustrated RV reading a folded road map with a confused expression"
+        class="rf-404-img"
+      >
+      <h1 id="rf-404-heading" class="rf-404-title">Looks like we missed a turn.</h1>
+      <p class="rf-404-text">
+        We couldn&rsquo;t find that page. Good thing we check our route before we roll.
+      </p>
+      <div class="rf-404-actions">
+        <a href="/" class="rf-404-btn rf-404-btn-primary">Back to the Map</a>
+        <a href="/guides/" class="rf-404-btn rf-404-btn-gold">Travel Guides</a>
+        <a href="/search/" class="rf-404-btn rf-404-btn-outline">Search Campgrounds</a>
+      </div>
+    </section>
+  </main>
+
+  {% include "footer.njk" %}
+
+</body>
+</html>
