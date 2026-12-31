@@ -451,6 +451,14 @@
     }
   }
 
+  // Show floating install banner only on phones & tablets
+  // (Desktop PCs keep the quiet native address-bar install icon without calling e.preventDefault())
+  var ua = window.navigator.userAgent || '';
+  var isMobileOrTablet =
+    /Android|iPhone|iPad|iPod|Mobile/i.test(ua) ||
+    (window.navigator.maxTouchPoints > 1 && window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+  if (!isMobileOrTablet) return;
+
   if (isDismissed()) return;
 
   var banner = document.getElementById('pwaInstallBanner');
@@ -500,7 +508,6 @@
   });
 
   // iPhone / iPad Safari hint (non-standalone, exclude Chrome/Firefox/Edge on iOS)
-  var ua = window.navigator.userAgent || '';
   var isIOS = /iPad|iPhone|iPod/.test(ua) || (window.navigator.platform === 'MacIntel' && window.navigator.maxTouchPoints > 1);
   var isOtherIOSBrowser = /CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
   var isSafari = /Safari/.test(ua) && !isOtherIOSBrowser;
