@@ -30,11 +30,16 @@ eleventyExcludeFromCollections: true
   </script>
 
   <style>
+    .rf-saved-wrap,
+    .rf-saved-wrap *,
+    .rf-saved-wrap *::before,
+    .rf-saved-wrap *::after {
+      box-sizing: border-box;
+    }
     .rf-saved-wrap {
       max-width: 900px;
       margin: 2rem auto;
       padding: 0 1.25rem;
-      box-sizing: border-box;
     }
     .rf-saved-header {
       background: #0B2545;
@@ -42,7 +47,18 @@ eleventyExcludeFromCollections: true
       border-radius: 14px;
       padding: 1.75rem 1.75rem 1.5rem 1.75rem;
       margin-bottom: 1.5rem;
-      border-bottom: 4px solid #D4A373;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 6px 20px rgba(11, 37, 69, 0.14);
+    }
+    .rf-saved-header::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 4px;
+      background: #D4A373;
     }
     .rf-saved-header h1 {
       margin: 0 0 0.4rem 0;
@@ -71,7 +87,7 @@ eleventyExcludeFromCollections: true
     }
     .rf-saved-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(270px, 100%), 1fr));
       gap: 1rem;
     }
     .rf-saved-card {
@@ -84,6 +100,7 @@ eleventyExcludeFromCollections: true
       flex-direction: column;
       justify-content: space-between;
       gap: 0.85rem;
+      max-width: 100%;
     }
     .rf-saved-card-top {
       display: flex;
@@ -96,6 +113,8 @@ eleventyExcludeFromCollections: true
       font-size: 1.05rem;
       font-weight: 700;
       line-height: 1.3;
+      min-width: 0;
+      overflow-wrap: break-word;
     }
     .rf-saved-card-title a {
       color: #0B2545;
@@ -123,36 +142,43 @@ eleventyExcludeFromCollections: true
     }
     .rf-saved-card-actions {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 0.5rem;
       padding-top: 0.65rem;
       border-top: 1px solid #f1f5f9;
+      max-width: 100%;
     }
     .rf-open-btn {
       display: inline-flex;
       align-items: center;
-      padding: 0.42rem 0.85rem;
+      justify-content: center;
+      max-width: 100%;
+      padding: 0.44rem 0.9rem;
       border-radius: 7px;
       background: #0B2545;
       color: #ffffff;
       text-decoration: none;
       font-size: 0.84rem;
       font-weight: 700;
+      white-space: nowrap;
     }
     .rf-open-btn:hover {
       background: #13345f;
     }
     .rf-remove-btn {
+      max-width: 100%;
       background: transparent;
       border: 1px solid #cbd5e1;
       color: #475569;
       border-radius: 7px;
-      padding: 0.4rem 0.75rem;
+      padding: 0.42rem 0.78rem;
       font-size: 0.82rem;
       font-weight: 600;
       cursor: pointer;
       font-family: inherit;
+      white-space: nowrap;
     }
     .rf-remove-btn:hover {
       border-color: #ef4444;
@@ -162,11 +188,22 @@ eleventyExcludeFromCollections: true
     .rf-saved-empty {
       background: #ffffff;
       border: 1px solid #e2e8f0;
-      border-top: 4px solid #D4A373;
       border-radius: 14px;
-      padding: 2.5rem 1.5rem;
+      padding: 2.75rem 1.5rem 2.5rem 1.5rem;
       text-align: center;
       box-shadow: 0 6px 20px rgba(11, 37, 69, 0.06);
+      overflow: hidden;
+      position: relative;
+      max-width: 100%;
+    }
+    .rf-saved-empty::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: #D4A373;
     }
     .rf-saved-empty h2 {
       margin: 0 0 0.55rem 0;
@@ -185,17 +222,23 @@ eleventyExcludeFromCollections: true
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
+      align-items: center;
       gap: 0.75rem;
+      width: 100%;
+      max-width: 100%;
     }
     .rf-empty-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      max-width: 100%;
       padding: 0.72rem 1.3rem;
       border-radius: 8px;
       font-weight: 700;
       font-size: 0.94rem;
       text-decoration: none;
+      text-align: center;
+      white-space: nowrap;
     }
     .rf-empty-btn-navy {
       background: #0B2545;
@@ -211,16 +254,21 @@ eleventyExcludeFromCollections: true
         padding: 0 0.85rem;
       }
       .rf-saved-header {
-        padding: 1.35rem 1.25rem;
+        padding: 1.35rem 1.25rem 1.5rem 1.25rem;
       }
       .rf-saved-header h1 {
         font-size: 1.5rem;
       }
+      .rf-saved-empty {
+        padding: 2.15rem 1.15rem 1.75rem 1.15rem;
+      }
       .rf-saved-empty-actions {
         flex-direction: column;
+        align-items: stretch;
       }
       .rf-empty-btn {
         width: 100%;
+        white-space: normal;
       }
     }
   </style>
