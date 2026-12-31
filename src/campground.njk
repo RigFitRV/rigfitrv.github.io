@@ -748,6 +748,9 @@ permalink: "c/{{ camp.id }}/index.html"
       }
     }
   </style>
+
+  {% include "pwa-head.njk" %}
+  
 </head>
 <body data-campground-id="{{ camp.id }}">
   {% include "header.njk" %}
