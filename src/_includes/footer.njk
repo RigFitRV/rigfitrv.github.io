@@ -202,6 +202,7 @@
           <ul>
             <li><a href="/">Home &amp; Map</a></li>
             <li><a href="/guides/">Travel &amp; Tech Guides</a></li>
+            <li><a href="/saved/">Saved Parks</a></li>
             <li><a href="/submit/">Submit Intelligence</a></li>
           </ul>
         </div>
@@ -335,14 +336,15 @@
     flex: 1;
     text-decoration: none;
     color: #cbd5e1;
-    font-size: 0.7rem;
+    font-size: 0.66rem;
     font-weight: 600;
-    padding: 4px 2px;
+    padding: 4px 1px;
+    min-width: 0;
     -webkit-tap-highlight-color: transparent;
   }
   .pwa-tab-bar a svg {
-    width: 22px;
-    height: 22px;
+    width: 20px;
+    height: 20px;
     stroke: currentColor;
     fill: none;
     stroke-width: 1.9;
@@ -393,6 +395,10 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
     <span>Guides</span>
   </a>
+  <a href="/saved/" data-tab="saved">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+    <span>Saved</span>
+  </a>
   <a href="/search/" data-tab="search">
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
     <span>Search</span>
@@ -414,6 +420,8 @@
     var active = 'map';
     if (path.indexOf('/guides') === 0 || path.indexOf('/g/') === 0) {
       active = 'guides';
+    } else if (path.indexOf('/saved') === 0) {
+      active = 'saved';
     } else if (path.indexOf('/search') === 0) {
       active = 'search';
     } else if (path.indexOf('/submit') === 0) {
