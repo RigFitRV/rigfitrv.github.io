@@ -814,7 +814,7 @@ permalink: "g/{{ guide.slug }}/"
           <h4>{{ item.productName or item.title }}</h4>
           <p>{{ item.description or guide.gearNote or "Essential RV routing and campsite protection gear." }}</p>
         </div>
-        <a href="{{ item.affiliateUrl }}" target="_blank" rel="noopener sponsored" class="guide-gear-btn">Check Price on Amazon &#8599;</a>
+        <a href="{{ item.affiliateUrl }}" target="_blank" rel="nofollow noopener sponsored" class="guide-gear-btn">Check Price on Amazon &#8599;</a>
       </div>
       {% endif %}
     {% endfor %}
