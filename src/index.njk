@@ -554,6 +554,92 @@
         box-sizing: border-box;
       }
     }
+  
+    /* Friendly Offline Fallback Card (replaces red error text) */
+    .rf-offline-feed {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-top: 4px solid #D4A373;
+      border-radius: 12px;
+      padding: 1.25rem 1.25rem 1.15rem 1.25rem;
+      box-shadow: 0 4px 14px rgba(11, 37, 69, 0.06);
+      box-sizing: border-box;
+      text-align: left;
+    }
+    .rf-offline-feed * {
+      box-sizing: border-box;
+    }
+    .rf-offline-feed-title {
+      margin: 0 0 0.35rem 0;
+      color: #0B2545;
+      font-size: 1.05rem;
+      font-weight: 800;
+    }
+    .rf-offline-feed-sub {
+      margin: 0 0 0.9rem 0;
+      color: #475569;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+    .rf-offline-group-label {
+      margin: 0.85rem 0 0.45rem 0;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #64748b;
+    }
+    .rf-offline-link-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+    .rf-offline-link-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.6rem 0.85rem;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+      background: #f8fafc;
+      color: #0B2545;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+    }
+    .rf-offline-link-list a:hover {
+      background: #eff6ff;
+      border-color: #cbd5e1;
+    }
+    .rf-offline-state {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.16rem 0.48rem;
+      border-radius: 5px;
+      background: #eff6ff;
+      color: #1e3a8a;
+      flex-shrink: 0;
+    }
+    .rf-offline-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 0.35rem;
+      padding: 0.62rem 1.15rem;
+      border-radius: 8px;
+      background: #0B2545;
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .rf-offline-btn:hover {
+      background: #13345f;
+    }
   </style>
 
   <!-- Google tag (gtag.js) -->
@@ -793,9 +879,104 @@
         })
         .catch(error => {
           console.error('Error loading homepage content:', error);
-          document.getElementById('featured-cards-container').innerHTML = 
-            '<p style="color: #ef4444;">Unable to load campground content right now.</p>';
+          renderOfflineFallback();
         });
+
+      function formatSlugTitle(slug) {
+        return String(slug || '')
+          .split('-')
+          .filter(Boolean)
+          .map(w => {
+            const lw = w.toLowerCase();
+            if (lw === 'koa' || lw === 'rv' || lw === 'pa' || lw === 'nj' || lw === 'ny' || lw === 'ct' || lw === 'ma' || lw === 'md' || lw === 'va') {
+              return lw.toUpperCase();
+            }
+            return w.charAt(0).toUpperCase() + w.slice(1);
+          })
+          .join(' ');
+      }
+
+      function escHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function renderOfflineFallback() {
+        const container = document.getElementById('featured-cards-container');
+        if (!container) return;
+
+        let saved = [];
+        try {
+          const raw = localStorage.getItem('rigfitrv_saved_campgrounds');
+          const parsed = raw ? JSON.parse(raw) : [];
+          if (Array.isArray(parsed)) saved = parsed;
+        } catch (e) {}
+
+        const savedSlugs = new Set(saved.map(s => s && s.slug).filter(Boolean));
+
+        const cachedPromise = ('caches' in window)
+          ? caches.keys()
+              .then(keys => Promise.all(keys.map(k => caches.open(k).then(c => c.keys()))))
+              .then(lists => {
+                const found = new Map();
+                lists.flat().forEach(req => {
+                  try {
+                    const u = new URL(req.url);
+                    const m = u.pathname.match(/^\/c\/([^\/]+)\/?$/);
+                    if (m && m[1] && !savedSlugs.has(m[1]) && !found.has(m[1])) {
+                      found.set(m[1], {
+                        slug: m[1],
+                        name: formatSlugTitle(m[1]),
+                        url: '/c/' + m[1] + '/'
+                      });
+                    }
+                  } catch (e) {}
+                });
+                return Array.from(found.values());
+              })
+              .catch(() => [])
+          : Promise.resolve([]);
+
+        cachedPromise.then(cachedParks => {
+          if (!saved.length && !cachedParks.length) {
+            container.innerHTML =
+              '<div class="rf-offline-feed">' +
+                '<p class="rf-offline-feed-title">You&rsquo;re offline right now</p>' +
+                '<p class="rf-offline-feed-sub">Any campground guide you open online will be saved here for offline access.</p>' +
+                '<a href="/saved/" class="rf-offline-btn">View Saved Parks</a>' +
+              '</div>';
+            return;
+          }
+
+          let html = '<div class="rf-offline-feed">';
+          html += '<p class="rf-offline-feed-title">You&rsquo;re offline &mdash; showing your saved &amp; cached guides.</p>';
+
+          if (saved.length) {
+            html += '<p class="rf-offline-group-label">&#9733; Saved Parks</p><ul class="rf-offline-link-list">';
+            saved.forEach(item => {
+              const href = item.url ? (item.url.endsWith('/') ? item.url : item.url + '/') : '/c/' + item.slug + '/';
+              html += '<li><a href="' + escHtml(href) + '"><span>' + escHtml(item.name || formatSlugTitle(item.slug)) + '</span>' +
+                (item.state ? '<span class="rf-offline-state">' + escHtml(item.state) + '</span>' : '') +
+                '</a></li>';
+            });
+            html += '</ul>';
+          }
+
+          if (cachedParks.length) {
+            html += '<p class="rf-offline-group-label">Previously Viewed (Available Offline)</p><ul class="rf-offline-link-list">';
+            cachedParks.forEach(park => {
+              html += '<li><a href="' + escHtml(park.url) + '"><span>' + escHtml(park.name) + '</span><span class="rf-offline-state">Cached</span></a></li>';
+            });
+            html += '</ul>';
+          }
+
+          html += '</div>';
+          container.innerHTML = html;
+        });
+      }
 
       // 3. Render Function (Handles Map Markers & Top 3 Full-Width Cards)
       function renderUI() {

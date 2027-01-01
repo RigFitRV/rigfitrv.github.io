@@ -1561,8 +1561,30 @@ permalink: "c/{{ camp.id }}/index.html"
         if (link) link.style.display = isSaved ? 'inline' : 'none';
       }
 
+      function cacheParkImages() {
+        if (!navigator.onLine) return;
+        var imgs = document.querySelectorAll('.camp-hero-img, img[data-lightbox-map]');
+        for (var i = 0; i < imgs.length; i++) {
+          var src = imgs[i].getAttribute('src');
+          if (src && src.charAt(0) === '/') {
+            fetch(src, { credentials: 'same-origin' }).catch(function() {});
+          }
+        }
+      }
+
       var initial = loadSaved();
-      render(initial.some(function(item) { return item && item.slug === slug; }));
+      var initialSaved = initial.some(function(item) { return item && item.slug === slug; });
+      render(initialSaved);
+
+      // Eagerly warm cache for this park's hero & official layout maps in standalone mode
+      // (or if this park is already saved) so lazy-loaded maps work offline even without scrolling.
+      if (isStandalone || initialSaved) {
+        if (document.readyState === 'complete') {
+          cacheParkImages();
+        } else {
+          window.addEventListener('load', cacheParkImages);
+        }
+      }
 
       btn.addEventListener('click', function() {
         var list = loadSaved();
@@ -1589,6 +1611,7 @@ permalink: "c/{{ camp.id }}/index.html"
           });
           writeSaved(list);
           render(true);
+          cacheParkImages();
           if (typeof gtag === 'function') {
             gtag('event', 'save_campground', {
               campground_slug: slug,
